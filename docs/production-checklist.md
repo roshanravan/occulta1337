@@ -3,9 +3,9 @@
 - [x] PC-first content order: tools, slang, strategies, profile.
 - [x] 172-entry shared dictionary and mathematical regression suite.
 - [x] Source audit: no duplicate literal IDs or unresolved literal fragment links.
-- [ ] Latest regression suite passes.
-- [ ] Desktop and mobile Chromium smoke tests pass.
-- [ ] Offline dictionary smoke test passes.
+- [x] Latest 26-test regression suite passes (corrected ID regex).
+- [x] Desktop and mobile Chromium smoke tests pass (run 49883457023).
+- [x] Offline dictionary smoke test passes (run 49883457023).
 - [ ] Verify deployed GitHub Pages under /occulta1337/.
 - [ ] Manual visual review and PWA installation check.
 
