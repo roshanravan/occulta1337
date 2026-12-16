@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.8.3 — Search and appearance integration
+
+Global search supports multiple terms, ranked headings and direct tool destinations. Visual theme selection is available in the appearance view. Previous 4.8.2 dynamic loadout integration passed both automated workflows; latest checks pending.
+
+
 ## 4.8.1 — Personal loadout data foundation
 
 Added downloadable structured class archive with attachment, screenshot, capture date and displayed statistics fields. Historical records preserved; unknown fields remain empty or null. Existing HTML cards are still static and must be synchronized until a dynamic renderer is implemented. Offline cache updated. Latest verification pending.
