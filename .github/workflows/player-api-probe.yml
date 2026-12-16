@@ -1,0 +1,14 @@
+name: Player API feasibility probe
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/player-api-probe.yml'
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check documented public endpoint
+        run: |
+          curl -fsSL --max-time 60 'https://api.gametools.network/bf6/stats/?name=occulta1337&platform=pc' -o response.json
+          python -c 'import json; d=json.load(open("response.json")); print("Response type:",type(d).__name__); print("Top-level fields:",list(d) if isinstance(d,dict) else "array")'
