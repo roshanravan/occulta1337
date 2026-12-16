@@ -39,3 +39,8 @@ test('sample benchmark deviation',()=>assert.deepEqual(summarizeRuns([99,100,101
 test('benchmark percentage change',()=>assert.ok(Math.abs(compareRuns([100,100,100],[120,120,120]).change-20)<1e-9));
 test('insufficient benchmark sample',()=>assert.equal(compareRuns([100],[120,120,120]),null));
 test('invalid benchmark sample',()=>assert.equal(summarizeRuns([100,0,100]),null));
+
+import {validateBenchmarkImport} from '../assets/benchmark-import.mjs';
+test('valid benchmark backup',()=>assert.equal(validateBenchmarkImport([{name:'Run',fps:120,date:'2026-12-16T00:00:00Z'}])[0].fps,120));
+test('invalid benchmark backup',()=>assert.equal(validateBenchmarkImport([{name:'Run',fps:-1,date:'2026-12-16T00:00:00Z'}]),null));
+test('oversized benchmark backup',()=>assert.equal(validateBenchmarkImport(Array(1001).fill({})),null));
