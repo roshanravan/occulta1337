@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.8.1 — Personal loadout data foundation
+
+Added downloadable structured class archive with attachment, screenshot, capture date and displayed statistics fields. Historical records preserved; unknown fields remain empty or null. Existing HTML cards are still static and must be synchronized until a dynamic renderer is implemented. Offline cache updated. Latest verification pending.
+
+
 ## 4.7.0 — Equipment gallery usability
 
 Added equipment search, category visibility, result count, reset and modal viewing of successfully loaded reference photos. Existing illustration fallbacks retained. External image delivery and rights remain unresolved; no new photographs claimed. Browser test added; deployment pending verification.
