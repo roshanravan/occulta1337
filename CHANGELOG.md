@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.6.3 — Training and appearance navigation
+
+- Persistent top navigation UI Settings link.
+- Structured match review with local save and export.
+- Interactive four-sector game HUD direction exercise with score and reset.
+- Browser regression coverage added; latest results and deployment pending.
+
+
 ## 4.6.1 — Integrated website update
 
 Published to the Pages source branch: appearance customization, PC performance workbench, profile and benchmark backups, timing reference, 172-entry dictionary with persistent filter preferences, map catalog and identity-only game encyclopedia. Latest browser and live deployment verification pending. External numerical data, current map imagery, personal configurations and community content remain open. This is a website update, not a GitHub Release tag.
