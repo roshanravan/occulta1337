@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.9.1 — Production release candidate
+
+Expanded production audit passed quality and browser workflows at e88ef6de2afc9fe4dd0b1ebdc5d9b0cc0cea9df2. Version promoted to release candidate. Final live verification and candidate-specific checks pending. External content dependencies remain deferred.
+
+
 ## 4.8.4 — Offline consistency
 
 Synchronize page and cache versions; restrict fallback reads to the current cache and avoid caching cross-origin redirects. Added project-subpath offline loadout regression test. Latest verification pending.
