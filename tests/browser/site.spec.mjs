@@ -44,3 +44,5 @@ test('equipment gallery search and reset',async({page})=>{await page.goto('/?vie
 test('personal class archive search',async({page})=>{await page.goto('/?view=profile#loadouts');await page.locator('#loadout-search').fill('ELR-40');await expect(page.locator('#loadouts .grid > article:visible')).toHaveCount(1);await page.locator('#loadout-clear').click();await expect(page.locator('#loadouts .grid > article:visible')).toHaveCount(4);});
 
 test('personal loadouts render from JSON',async({page})=>{await page.goto('/?view=profile#loadouts');await expect(page.locator('#loadouts .grid')).toHaveAttribute('data-source','json');await expect(page.locator('#loadouts .grid > article')).toHaveCount(4);await expect(page.locator('#loadouts .grid')).toContainText('ELR-40 Single Magazine');});
+
+test('global search finds specific tools and appearance exposes themes',async({page})=>{await page.goto('/');await page.locator('#hq-search').fill('frame analysis');await expect(page.locator('#hq-search-results a').first()).toBeVisible();await page.goto('/?view=appearance#reading-settings');await expect(page.locator('#hq-theme')).toBeVisible();});
