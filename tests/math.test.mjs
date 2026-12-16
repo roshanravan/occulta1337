@@ -44,3 +44,10 @@ import {validateBenchmarkImport} from '../assets/benchmark-import.mjs';
 test('valid benchmark backup',()=>assert.equal(validateBenchmarkImport([{name:'Run',fps:120,date:'2026-12-16T00:00:00Z'}])[0].fps,120));
 test('invalid benchmark backup',()=>assert.equal(validateBenchmarkImport([{name:'Run',fps:-1,date:'2026-12-16T00:00:00Z'}]),null));
 test('oversized benchmark backup',()=>assert.equal(validateBenchmarkImport(Array(1001).fill({})),null));
+
+import {validateProfiles,profileReport} from '../assets/profile-data.mjs';
+const sampleProfile={name:'PC',cpu:'CPU',gpu:'GPU',ram:'RAM',monitor:'Display',settings:'Notes'};
+test('profile backup round trip',()=>assert.deepEqual(validateProfiles([sampleProfile]),[sampleProfile]));
+test('duplicate profile names rejected',()=>assert.equal(validateProfiles([sampleProfile,sampleProfile]),null));
+test('invalid profile field rejected',()=>assert.equal(validateProfiles([{...sampleProfile,cpu:42}]),null));
+test('profile report includes settings',()=>assert.ok(profileReport(sampleProfile).includes('Settings:\nNotes')));
