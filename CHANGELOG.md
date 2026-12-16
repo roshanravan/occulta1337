@@ -1,5 +1,10 @@
 # Changelog
 
+## 5.1.5 — UI consolidation
+
+Dashboard density, eight calculator icons and result panels, primary navigation, gallery grid/list preference, searchable gameplay manual, consistent section styling, landscape navigation and wide-screen layout. Added landscape and ultrawide regression coverage. Final checks pending. Player API research is a separate workstream and does not gate UI completion. External image delivery and physical-device accessibility audit remain outstanding.
+
+
 ## 5.0.0 — Production Edition
 
 Promote the verified v4.9.2 baseline. Quality and browser checks passed at f04b7ec34e167cfbf0434199609f733df28eb0e1; version-aware live verification passed at d572eb69a090233cfbf564b689588e3c454466e5. Core PC tools, slang, strategies, maps, loadout architecture, appearance and offline features are available. External image delivery, verified weapon data, personal screenshots and physical-device accessibility review remain deferred. v5-specific verification pending.
