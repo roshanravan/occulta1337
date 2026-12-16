@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "game": "Battlefield 6",
+  "records": [
+    {
+      "name": "ELR-40",
+      "patch": null,
+      "source": null,
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M277",
+      "patch": null,
+      "source": null,
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "PW5A3",
+      "patch": null,
+      "source": null,
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M4A1",
+      "patch": null,
+      "source": null,
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "GRT-BC",
+      "patch": null,
+      "source": null,
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "BROD 3",
+      "patch": null,
+      "source": null,
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SOR-300SC",
+      "patch": null,
+      "source": null,
+      "verification": "pending",
+      "statistics": null
+    }
+  ],
+  "publicationRule": "Only publish numerical records with patch, source, units, verification and redistribution review."
+}
