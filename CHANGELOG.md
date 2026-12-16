@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.8.4 — Offline consistency
+
+Synchronize page and cache versions; restrict fallback reads to the current cache and avoid caching cross-origin redirects. Added project-subpath offline loadout regression test. Latest verification pending.
+
+
 ## 4.8.3 — Search and appearance integration
 
 Global search supports multiple terms, ranked headings and direct tool destinations. Visual theme selection is available in the appearance view. Previous 4.8.2 dynamic loadout integration passed both automated workflows; latest checks pending.
