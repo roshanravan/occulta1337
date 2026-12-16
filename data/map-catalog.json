@@ -9,7 +9,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": null,
       "imageCredit": null,
-      "overhead": null
+      "overhead": null,
+      "environment": "Casino interiors, balconies and outdoor resort spaces",
+      "gameplay": "Mixed distances",
+      "vehicles": null,
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Vegas Strip",
@@ -18,7 +23,14 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": null,
       "imageCredit": null,
-      "overhead": null
+      "overhead": null,
+      "environment": "Open boulevards, hotels and drainage tunnels",
+      "gameplay": "Mixed distances",
+      "vehicles": [
+        "Ground vehicles"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Area 51",
@@ -27,7 +39,14 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": null,
       "imageCredit": null,
-      "overhead": null
+      "overhead": null,
+      "environment": "Dry lakebed and subterranean research complex",
+      "gameplay": "Mixed distances",
+      "vehicles": [
+        "Ground vehicles"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Blackwell Fields",
@@ -36,7 +55,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/n5zC7AzHHaepNQmyzI2g3/aa3af97848a332aea87f5209bc3e4446/BF6-Map-BlackwellFields-16x9.png",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Military facilities and scattered rural homes",
+      "gameplay": "Large-scale",
+      "vehicles": null,
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "New Sobek City",
@@ -45,7 +69,15 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/3AnIaIVTpSwMAQFFtG8f8Q/07918caeb194a73bd1d2eb3be8a9ade9/battlefield-6-map-new-sobek-city-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Construction yards and dunes outside Cairo",
+      "gameplay": "Large-scale",
+      "vehicles": [
+        "Tanks",
+        "Attack helicopters"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Wake Island",
@@ -54,7 +86,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/5FQXj9qpCTm2Stxcpcuqy8/be0400da05ceefda6ad5b514112fb99c/BF6_S4B1_Vista_Screenshot_WakeIsland_05_1920x1080_NoLogo.png",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Pacific shoreline, bunkers and offshore carrier",
+      "gameplay": "Coastal",
+      "vehicles": null,
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Tsuru Reef",
@@ -63,7 +100,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/26VncxDHwqpREUrND2naMz/bace16d577ad46a9197529650add70d9/BF6_S4B1_Vista_Screenshot_TsuruReef_01_1920x1080_NoLogo.png",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Island chain with resorts and cliffs",
+      "gameplay": "Large-scale",
+      "vehicles": null,
+      "modeCoverage": "EA describes support for all modes; individual playlist layouts not verified",
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Cairo Bazaar",
@@ -72,7 +114,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/4o05OKCBc0vFEiRYCLCYK8/d32f4ebdcd30734e7c18dff889675750/BF6_S3B2_Vista_Screenshot_CairoBazaar_05_1920x1080_NoLogo.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Dense market alleys",
+      "gameplay": "Close quarters",
+      "vehicles": null,
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Railway to Golmud",
@@ -81,7 +128,14 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/59OIVp8IYUELZkcsZSYSVI/ea1344930039434a8b01ccf34e410a25/BF6_S3B1_Vista_Screenshot_RailwayToGolmud_04_1920x1080_NoLogo.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Ruined village, industrial area and moving railway",
+      "gameplay": "Large-scale",
+      "vehicles": [
+        "Tanks"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Contaminated",
@@ -90,7 +144,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/sh0zn9ZdgpM77e4SmEXyQ/7077c8095ab9df01c308592c23bf4008/BF6_S2B1_Vista_Screenshot_Contaminated_03_1920x1080_NoLogo.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Rocky mountainside and German airbase",
+      "gameplay": "Large-scale",
+      "vehicles": null,
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Eastwood",
@@ -99,7 +158,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/6MNrWqyla26wRXRwkxyqeZ/75fec117d2c0c00578b4fabaf6957978/BF6-Map-Eastwood-16x9.png",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Suburban villas, pools and golf courses",
+      "gameplay": "Mixed distances",
+      "vehicles": null,
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Siege of Cairo",
@@ -108,7 +172,14 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/2gaOIu6z6JIJnh46jI3tGR/62da76819b468987bd6c7df80706b972/battlefield-6-map-siege-of-cairo-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Dense central Cairo streets",
+      "gameplay": "Urban",
+      "vehicles": [
+        "Tanks"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Iberian Offensive",
@@ -117,7 +188,14 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/3oAmRCdrSQ654uFt5j62Qf/17eca08599af69206cd55f5f8c8c0d74/battlefield-6-map-iberian-offensive-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Winding Gibraltar streets and buildings",
+      "gameplay": "Urban",
+      "vehicles": [
+        "Tanks"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Liberation Peak",
@@ -126,7 +204,16 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/7pDTq8d8QnXMkDqiZe65x7/3caa1df2efb8a04656d8850d0f3ca475/battlefield-6-map-liberation-peak-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Rocky mountain landscape",
+      "gameplay": "Large-scale",
+      "vehicles": [
+        "Tanks",
+        "Jets",
+        "Helicopters"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Empire State",
@@ -135,7 +222,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/5f0CfcOL9vgGpwKxGUR6hY/d041670499c2a2ca89777d50f4e43a66/battlefield-6-map-operation-empire-state-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Brooklyn streets and rooftops",
+      "gameplay": "Infantry only",
+      "vehicles": [],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Operation Firestorm",
@@ -144,7 +236,16 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/3V3lXmPhgDags1WIUT6FeA/b308db42a568ae17d353b4b7b59301e9/battlefield-6-map-operation-firestorm-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Burning industrial oil field",
+      "gameplay": "Combined arms",
+      "vehicles": [
+        "Tanks",
+        "Helicopters",
+        "Jets"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Saints Quarter",
@@ -153,7 +254,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/6BnXoxhQVxVyPBb85vpvNY/6f784156ab5d9860fed48ad9c2d12950/battlefield-6-map-saints-quarter-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Old Town fountain and surrounding buildings",
+      "gameplay": "Infantry only",
+      "vehicles": [],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Mirak Valley",
@@ -162,7 +268,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/Jh0ZF2620FOI9ZG98PozU/ff6f53f549f1570a1251d998ab39ffb5/battlefield-6-map-mirak-valley-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "Expansive damaged landscape",
+      "gameplay": "Combined arms",
+      "vehicles": null,
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Manhattan Bridge",
@@ -171,7 +282,14 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/2gurRDG7kLT99I1fK9ilS0/825a55bc0b2c82de6466c0c10801d702/battlefield-6-map-manhattan-bridge-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null
+      "overhead": null,
+      "environment": "New York streets and destructible structures",
+      "gameplay": "Urban",
+      "vehicles": [
+        "Attack helicopters"
+      ],
+      "modeCoverage": null,
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     }
   ]
 }
