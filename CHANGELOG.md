@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.6.1 — Integrated website update
+
+Published to the Pages source branch: appearance customization, PC performance workbench, profile and benchmark backups, timing reference, 172-entry dictionary with persistent filter preferences, map catalog and identity-only game encyclopedia. Latest browser and live deployment verification pending. External numerical data, current map imagery, personal configurations and community content remain open. This is a website update, not a GitHub Release tag.
+
+
 ## 4.0.0 — Core web production milestone
 
 Verified on revision 0ae381b8d9def11383664db8906b62fc5eef6faa: 26 regression tests, four local browser smoke tests and one live deployment smoke test passed. Core browser website is released for ordinary use. PWA installation and manual visual review remain unverified. Advanced weapon data, independent pages, additional tools and product photographs remain open roadmap items. This is a documented web milestone, not a GitHub release tag.
