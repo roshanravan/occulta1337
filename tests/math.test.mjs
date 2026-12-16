@@ -20,3 +20,10 @@ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 test('HTML IDs are unique',()=>{const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length)});
 test('literal fragment links resolve',()=>{const ids=new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]));for(const m of html.matchAll(/href="#([^"]+)"/g))assert.ok(ids.has(m[1]),m[1])});
 test('PC-first section order is preserved',()=>{const order=['utilities','comms','doctrine','loadouts'].map(id=>html.indexOf('<section id="'+id+'"'));assert.ok(order.every((n,i)=>n>=0&&(i===0||n>order[i-1])))});
+
+import {sustainedDps,gameTravelMs} from '../assets/math.mjs';
+test('sustained DPS with reload',()=>assert.equal(sustainedDps(20,600,10,1.1),100));
+test('sustained DPS no reload penalty',()=>assert.equal(sustainedDps(20,600,10,0),200));
+test('invalid magazine',()=>assert.equal(sustainedDps(20,600,0,1),null));
+test('game travel constant speed',()=>assert.equal(gameTravelMs(100,500),200));
+test('invalid game speed',()=>assert.equal(gameTravelMs(100,0),null));
