@@ -1,0 +1,3 @@
+# Personal loadout intake
+
+For each screenshot set, record class, configuration label, capture date if known, primary and secondary weapons, gadgets, attachments by slot, displayed point costs and game statistics with units, and personal notes. Preserve original image references only after user supplies them. Mark unreadable or absent fields null; distinguish displayed game values from calculations. Multiple configurations per class are supported conceptually; historical builds remain labeled. Review screenshots for account identifiers or private chat before public publication. No inferred attachments or invented stats.
