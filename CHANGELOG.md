@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.7.0 — Equipment gallery usability
+
+Added equipment search, category visibility, result count, reset and modal viewing of successfully loaded reference photos. Existing illustration fallbacks retained. External image delivery and rights remain unresolved; no new photographs claimed. Browser test added; deployment pending verification.
+
+
 ## 4.6.4 — Community recruitment consolidation
 
 Added expandable community FAQ covering eligibility, fair play and Discord recruitment. Added browser regression coverage. Member profiles, screenshots and live Discord integration remain deferred. Latest deployment verification pending.
