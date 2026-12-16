@@ -103,7 +103,7 @@
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "revision": {
-        "description": "December 2026 map revisions; launch layout may be outdated.",
+        "description": "December 2026: more cover, revised routes and adjusted Breakthrough capture areas.",
         "source": "https://www.ea.com/games/battlefield/battlefield-6/news/map-updates-blackwell-fields-new-sobek-city"
       },
       "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
@@ -136,7 +136,7 @@
         "Tanks",
         "Attack helicopters"
       ],
-      "modeCoverage": null,
+      "modeCoverage": "Conquest — Quicksands (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "revision": {
         "description": "December 2026 map revisions; launch layout may be outdated.",
@@ -156,7 +156,8 @@
       },
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Cairo",
-      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Wake Island",
@@ -232,7 +233,9 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "season": 3,
+      "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-1-3-2-0"
     },
     {
       "name": "Railway to Golmud",
@@ -328,7 +331,7 @@
       "vehicles": [
         "Tanks"
       ],
-      "modeCoverage": "Conquest: Exit Strategy; smaller combat zones include Scarab House, Tajir Alley and Chokepoint. Layouts vary by mode.",
+      "modeCoverage": "Conquest — Exit Strategy (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -365,7 +368,7 @@
       "vehicles": [
         "Tanks"
       ],
-      "modeCoverage": null,
+      "modeCoverage": "Conquest — King’s Battery (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -381,7 +384,8 @@
       },
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Gibraltar",
-      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Liberation Peak",
@@ -403,7 +407,7 @@
         "Jets",
         "Helicopters"
       ],
-      "modeCoverage": null,
+      "modeCoverage": "Conquest — Ridge 13 (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -419,7 +423,8 @@
       },
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Tajikistan",
-      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Empire State",
@@ -437,7 +442,7 @@
       "environment": "Brooklyn streets and rooftops",
       "gameplay": "Infantry only",
       "vehicles": [],
-      "modeCoverage": null,
+      "modeCoverage": "Conquest — Columbia (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -453,7 +458,8 @@
       },
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Brooklyn",
-      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Operation Firestorm",
@@ -475,7 +481,7 @@
         "Helicopters",
         "Jets"
       ],
-      "modeCoverage": null,
+      "modeCoverage": "Conquest / Escalation — Scorched Earth (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -491,7 +497,8 @@
       },
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Legacy",
-      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Saints Quarter",
@@ -509,7 +516,7 @@
       "environment": "Old Town fountain and surrounding buildings",
       "gameplay": "Infantry only",
       "vehicles": [],
-      "modeCoverage": null,
+      "modeCoverage": "Domination — Contact Shot (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -525,7 +532,8 @@
       },
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Gibraltar",
-      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Mirak Valley",
@@ -543,7 +551,7 @@
       "environment": "Expansive damaged landscape",
       "gameplay": "Combined arms",
       "vehicles": null,
-      "modeCoverage": null,
+      "modeCoverage": "Conquest — River’s Edge (launch reference); Rush added in update 1.2.1.0",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -559,7 +567,8 @@
       },
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Tajikistan",
-      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-1-2-1-0"
     },
     {
       "name": "Manhattan Bridge",
@@ -579,7 +588,7 @@
       "vehicles": [
         "Attack helicopters"
       ],
-      "modeCoverage": null,
+      "modeCoverage": "Conquest — Olympia (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -595,7 +604,8 @@
       },
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Brooklyn",
-      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Hagental Base",
