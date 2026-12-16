@@ -124,7 +124,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/3AnIaIVTpSwMAQFFtG8f8Q/07918caeb194a73bd1d2eb3be8a9ade9/battlefield-6-map-new-sobek-city-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/2brMXSKnYoJw4xjBzs5vZR/3ca6ccce2242be33f8671a439e2c4dda/BF6-New-Sobek-City-Quicksands-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "Construction yards and dunes outside Cairo",
       "gameplay": "Large-scale",
       "vehicles": [
@@ -310,7 +315,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/2gaOIu6z6JIJnh46jI3tGR/62da76819b468987bd6c7df80706b972/battlefield-6-map-siege-of-cairo-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/3nd8HWuKP3WRnB0gK6wfvO/e107974f75c7771b8900a961e3728ccb/BF6-Siege-of-Cairo_-Exit_Strategy-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "Dense central Cairo streets",
       "gameplay": "Urban",
       "vehicles": [
@@ -340,7 +350,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/3oAmRCdrSQ654uFt5j62Qf/17eca08599af69206cd55f5f8c8c0d74/battlefield-6-map-iberian-offensive-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/1BqvUEYy1d99SHKdXNfinC/28c2ba5d3e0ead8b8e43ccd9136f8905/BF6-Iberian-Offensive-KingsBattery-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "Winding Gibraltar streets and buildings",
       "gameplay": "Urban",
       "vehicles": [
@@ -369,7 +384,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/7pDTq8d8QnXMkDqiZe65x7/3caa1df2efb8a04656d8850d0f3ca475/battlefield-6-map-liberation-peak-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/3ZpEWwOZnFGZkxGojRJKkU/f1b9f6fa760274c6d0df17df3de04a88/BF6-Liberation-Peak-Ridge13-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "Rocky mountain landscape",
       "gameplay": "Large-scale",
       "vehicles": [
@@ -400,7 +420,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/5f0CfcOL9vgGpwKxGUR6hY/d041670499c2a2ca89777d50f4e43a66/battlefield-6-map-operation-empire-state-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/7iCEnxnXcIZLNrbKyltJoh/6b492af9dad3e4c0e0383e5178486bb5/BF6-Empire-State-Columbia-Heights-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "Brooklyn streets and rooftops",
       "gameplay": "Infantry only",
       "vehicles": [],
@@ -427,7 +452,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/3V3lXmPhgDags1WIUT6FeA/b308db42a568ae17d353b4b7b59301e9/battlefield-6-map-operation-firestorm-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/pWPXzNNjx0iufDyyPqz9/732f1e5ddd2ac6819e061f20e63c01ed/BF6-Operation-Firestorm-Scorched-Earth-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "Burning industrial oil field",
       "gameplay": "Combined arms",
       "vehicles": [
@@ -458,7 +488,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/6BnXoxhQVxVyPBb85vpvNY/6f784156ab5d9860fed48ad9c2d12950/battlefield-6-map-saints-quarter-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/44Kb1cm6J5ms8O0ktDqZmt/194d37bf99acb25dac74be17c9682b24/BF6-Saints-Quarter-Contact-Shot-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "Old Town fountain and surrounding buildings",
       "gameplay": "Infantry only",
       "vehicles": [],
@@ -485,7 +520,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/Jh0ZF2620FOI9ZG98PozU/ff6f53f549f1570a1251d998ab39ffb5/battlefield-6-map-mirak-valley-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/2PFrLwIlG1h1LbbLrq16Bs/ab32773abddcf13a83ff593bed21c525/BF6-Mirak-Valley-Rivers-Edge-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "Expansive damaged landscape",
       "gameplay": "Combined arms",
       "vehicles": null,
@@ -512,7 +552,12 @@
       "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "image": "https://drop-assets.ea.com/images/2gurRDG7kLT99I1fK9ilS0/825a55bc0b2c82de6466c0c10801d702/battlefield-6-map-manhattan-bridge-16x9.jpg",
       "imageCredit": "Electronic Arts — external official directory asset",
-      "overhead": null,
+      "overhead": {
+        "url": "https://drop-assets.ea.com/images/72tXUw6Hx9DIzuRAhThq48/8b9388bd72e6cb1fdbe57ffdff467ba3/BF6-Manhattan-Bridge-Olympia-16x9.png?im=AspectCrop%3D%2816%2C9%29%2CxPosition%3D0.5%2CyPosition%3D0.5",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+        "date": "2025-10-10",
+        "availability": "Referenced by EA; image delivery unverified"
+      },
       "environment": "New York streets and destructible structures",
       "gameplay": "Urban",
       "vehicles": [
