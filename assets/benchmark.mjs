@@ -1,0 +1,2 @@
+export function summarizeRuns(a){if(!Array.isArray(a)||a.length<3||a.length>10000||a.some(x=>!Number.isFinite(x)||x<=0))return null;const mean=a.reduce((s,x)=>s+x,0)/a.length;const sd=Math.sqrt(a.reduce((s,x)=>s+(x-mean)**2,0)/(a.length-1));return Number.isFinite(mean)&&Number.isFinite(sd)?{mean,sd,n:a.length}:null}
+export function compareRuns(a,b){const baseline=summarizeRuns(a),changed=summarizeRuns(b);if(!baseline||!changed)return null;const change=(changed.mean/baseline.mean-1)*100;return Number.isFinite(change)?{baseline,changed,change}:null}
