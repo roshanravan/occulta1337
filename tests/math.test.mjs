@@ -27,3 +27,9 @@ test('sustained DPS no reload penalty',()=>assert.equal(sustainedDps(20,600,10,0
 test('invalid magazine',()=>assert.equal(sustainedDps(20,600,0,1),null));
 test('game travel constant speed',()=>assert.equal(gameTravelMs(100,500),200));
 test('invalid game speed',()=>assert.equal(gameTravelMs(100,0),null));
+
+import {auditCatalog} from '../assets/catalog-audit.mjs';
+const catalog=JSON.parse(readFileSync(new URL('../data/weapon-catalog.json',import.meta.url),'utf8'));
+test('catalog identity integrity',()=>{assert.deepEqual(auditCatalog(catalog),{errors:[],count:72,categories:9})});
+test('duplicate identity rejected',()=>{assert.ok(auditCatalog({records:[catalog.records[0],catalog.records[0]]}).errors.some(x=>x.startsWith('Duplicate')))});
+test('unapproved statistics rejected',()=>{assert.ok(auditCatalog({records:[{...catalog.records[0],statistics:{unverified:true}}]}).errors.length)});
