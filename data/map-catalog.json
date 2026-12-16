@@ -103,9 +103,8 @@
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "revision": {
-        "date": "2026-12-08",
-        "description": "Terrain, traversal and cover revised in update 2.1.3.0.",
-        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0"
+        "description": "December 2026 map revisions; launch layout may be outdated.",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/map-updates-blackwell-fields-new-sobek-city"
       },
       "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
       "practice": {
@@ -135,9 +134,8 @@
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "revision": {
-        "date": "2026-12-08",
-        "description": "Terrain, traversal and cover revised in update 2.1.3.0.",
-        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0"
+        "description": "December 2026 map revisions; launch layout may be outdated.",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/map-updates-blackwell-fields-new-sobek-city"
       },
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
@@ -150,7 +148,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Wake Island",
@@ -252,7 +251,9 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "season": "3",
+      "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/railway-to-golmud-developer-map-guide"
     },
     {
       "name": "Contaminated",
@@ -329,7 +330,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Iberian Offensive",
@@ -357,7 +359,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Liberation Peak",
@@ -387,7 +390,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Empire State",
@@ -413,7 +417,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Operation Firestorm",
@@ -443,7 +448,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Saints Quarter",
@@ -469,7 +475,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Mirak Valley",
@@ -495,7 +502,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Manhattan Bridge",
@@ -523,7 +531,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Hagental Base",
@@ -590,6 +599,61 @@
       "name": "Chokepoint",
       "mode": null,
       "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "New Sobek City",
+      "name": "Quicksands",
+      "mode": "Conquest",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Iberian Offensive",
+      "name": "King’s Battery",
+      "mode": "Conquest",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Saints Quarter",
+      "name": "Contact Shot",
+      "mode": "Domination",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Mirak Valley",
+      "name": "River’s Edge",
+      "mode": "Conquest",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Liberation Peak",
+      "name": "Ridge 13",
+      "mode": "Conquest",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Manhattan Bridge",
+      "name": "Olympia",
+      "mode": "Conquest",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Empire State",
+      "name": "Columbia",
+      "mode": "Conquest",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Operation Firestorm",
+      "name": "Scorched Earth",
+      "mode": "Conquest / Escalation",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     }
-  ]
+  ],
+  "zoneCoverage": {
+    "launchTotal": 25,
+    "documented": 12,
+    "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+    "checked": "2026-12-16",
+    "note": "EA launch guide names these 12 zones and illustrates nine launch layouts. Images are historical; current layouts may differ."
+  }
 }
