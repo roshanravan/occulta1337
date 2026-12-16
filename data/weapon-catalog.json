@@ -1,53 +1,724 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "game": "Battlefield 6",
   "records": [
     {
-      "name": "ELR-40",
+      "name": "AK4D",
+      "category": "Assault Rifle",
       "patch": null,
       "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
       "verification": "pending",
       "statistics": null
     },
     {
-      "name": "M277",
+      "name": "B36A4",
+      "category": "Assault Rifle",
       "patch": null,
       "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
       "verification": "pending",
       "statistics": null
     },
     {
-      "name": "PW5A3",
+      "name": "EF88",
+      "category": "Assault Rifle",
       "patch": null,
       "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
       "verification": "pending",
       "statistics": null
     },
     {
-      "name": "M4A1",
+      "name": "KORD 6P67",
+      "category": "Assault Rifle",
       "patch": null,
       "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
       "verification": "pending",
       "statistics": null
     },
     {
-      "name": "GRT-BC",
+      "name": "L85A3",
+      "category": "Assault Rifle",
       "patch": null,
       "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M16A4",
+      "category": "Assault Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M433",
+      "category": "Assault Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "Mk 24",
+      "category": "Assault Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "NVO-228E",
+      "category": "Assault Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SOR-556 Mk2",
+      "category": "Assault Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "TR-7",
+      "category": "Assault Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "VCR-2",
+      "category": "Assault Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "AK-205",
+      "category": "Carbine",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
       "verification": "pending",
       "statistics": null
     },
     {
       "name": "BROD 3",
+      "category": "Carbine",
       "patch": null,
       "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "GRT-BC",
+      "category": "Carbine",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M277",
+      "category": "Carbine",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M417 A2",
+      "category": "Carbine",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M4A1",
+      "category": "Carbine",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "NSW4",
+      "category": "Carbine",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "QBZ-192",
+      "category": "Carbine",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SG 553R",
+      "category": "Carbine",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
       "verification": "pending",
       "statistics": null
     },
     {
       "name": "SOR-300SC",
+      "category": "Carbine",
       "patch": null,
       "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "CZ3A1",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "KV9",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "PP-19",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "PW5A3",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "PW7A2",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "RSPR",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SCW-10",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SGX",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SL9",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "UMG-40",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "USG-90",
+      "category": "SMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "DRS-IAR",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "KTS100 MK8",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "L110",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M/60",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M121 A2",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M123K",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M240L",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M250",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "RPK-74M",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "RPKM",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "Z84M",
+      "category": "LMG",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "GRT-CPS",
+      "category": "DMR",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "LMR27",
+      "category": "DMR",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M39 EMR",
+      "category": "DMR",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "Mk 1 Mod 0",
+      "category": "DMR",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SVDM",
+      "category": "DMR",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SVK-8.6",
+      "category": "DMR",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "VSSM",
+      "category": "DMR",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "ELR-40",
+      "category": "Sniper Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "Interdictor",
+      "category": "Sniper Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "L115",
+      "category": "Sniper Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M2010 ESR",
+      "category": "Sniper Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "Mini Scout",
+      "category": "Sniper Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "PSR",
+      "category": "Sniper Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "SV-98",
+      "category": "Sniper Rifle",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "18.5KS-K",
+      "category": "Shotgun",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "DB-12",
+      "category": "Shotgun",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M1014",
+      "category": "Shotgun",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M87A1",
+      "category": "Shotgun",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "ES 5.7",
+      "category": "Sidearm",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "GGH-22",
+      "category": "Sidearm",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M357 Trait",
+      "category": "Sidearm",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M44",
+      "category": "Sidearm",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "M45A1",
+      "category": "Sidearm",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "P18",
+      "category": "Sidearm",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "vz. 61",
+      "category": "Sidearm",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "DS-23 Pulse Rifle",
+      "category": "Battle Pickup",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "MP-RMG",
+      "category": "Battle Pickup",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
+      "verification": "pending",
+      "statistics": null
+    },
+    {
+      "name": "Rorsch Mk-2 SMRW",
+      "category": "Battle Pickup",
+      "patch": null,
+      "source": null,
+      "identitySource": "https://battlefield6tracker.com/weapons/",
+      "identityDate": "2026-12-08",
       "verification": "pending",
       "statistics": null
     }
