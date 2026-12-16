@@ -40,3 +40,5 @@ test('four sector practice scores and resets',async({page})=>{await page.goto('/
 test('community FAQ and recruitment link',async({page})=>{await page.goto('/?view=profile#community');const faq=page.locator('#misfits-faq');await faq.getByText('How do I join?',{exact:true}).click();await expect(faq.getByRole('link',{name:'Join Legendary Misfits'})).toHaveAttribute('href','https://discord.gg/xRrCZU8Hd');});
 
 test('equipment gallery search and reset',async({page})=>{await page.goto('/?view=profile#gallery');await page.locator('#gear-search').fill('PowerSpec G913');await expect(page.locator('#gallery .gear-card:visible')).toHaveCount(1);await page.locator('#gear-clear').click();await expect(page.locator('#gallery .gear-card:visible')).toHaveCount(await page.locator('#gallery .gear-card').count());});
+
+test('personal class archive search',async({page})=>{await page.goto('/?view=profile#loadouts');await page.locator('#loadout-search').fill('ELR-40');await expect(page.locator('#loadouts .grid > article:visible')).toHaveCount(1);await page.locator('#loadout-clear').click();await expect(page.locator('#loadouts .grid > article:visible')).toHaveCount(4);});
