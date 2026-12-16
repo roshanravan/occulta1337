@@ -167,7 +167,7 @@
       "image": "https://drop-assets.ea.com/images/5FQXj9qpCTm2Stxcpcuqy8/be0400da05ceefda6ad5b514112fb99c/BF6_S4B1_Vista_Screenshot_WakeIsland_05_1920x1080_NoLogo.png",
       "imageCredit": "Electronic Arts — external official directory asset",
       "overhead": null,
-      "environment": "Pacific shoreline, bunkers and offshore carrier",
+      "environment": "Pacific island with coastal bunkers and offshore carrier",
       "gameplay": "Coastal",
       "vehicles": null,
       "modeCoverage": null,
@@ -196,7 +196,7 @@
       "environment": "Island chain with resorts and cliffs",
       "gameplay": "Large-scale",
       "vehicles": null,
-      "modeCoverage": "EA describes support for all modes; individual playlist layouts not verified",
+      "modeCoverage": "EA directory describes all-mode support; individual layouts not verified",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": 4,
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-community-update-new-maps-features-and-more",
@@ -209,7 +209,8 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
     },
     {
       "name": "Cairo Bazaar",
@@ -403,9 +404,9 @@
       "environment": "Rocky mountain landscape",
       "gameplay": "Large-scale",
       "vehicles": [
-        "Tanks",
         "Jets",
-        "Helicopters"
+        "Helicopters",
+        "Tanks"
       ],
       "modeCoverage": "Conquest — Ridge 13 (launch reference)",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
@@ -568,7 +569,8 @@
       "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "launchTheater": "Tajikistan",
       "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-1-2-1-0"
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-1-2-1-0",
+      "vehicleNote": "EA describes support for every vehicle type at launch."
     },
     {
       "name": "Manhattan Bridge",
