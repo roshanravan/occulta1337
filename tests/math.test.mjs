@@ -33,3 +33,9 @@ const catalog=JSON.parse(readFileSync(new URL('../data/weapon-catalog.json',impo
 test('catalog identity integrity',()=>{assert.deepEqual(auditCatalog(catalog),{errors:[],count:72,categories:9})});
 test('duplicate identity rejected',()=>{assert.ok(auditCatalog({records:[catalog.records[0],catalog.records[0]]}).errors.some(x=>x.startsWith('Duplicate')))});
 test('unapproved statistics rejected',()=>{assert.ok(auditCatalog({records:[{...catalog.records[0],statistics:{unverified:true}}]}).errors.length)});
+
+import {summarizeRuns,compareRuns} from '../assets/benchmark.mjs';
+test('sample benchmark deviation',()=>assert.deepEqual(summarizeRuns([99,100,101]),{mean:100,sd:1,n:3}));
+test('benchmark percentage change',()=>assert.ok(Math.abs(compareRuns([100,100,100],[120,120,120]).change-20)<1e-9));
+test('insufficient benchmark sample',()=>assert.equal(compareRuns([100],[120,120,120]),null));
+test('invalid benchmark sample',()=>assert.equal(summarizeRuns([100,0,100]),null));
