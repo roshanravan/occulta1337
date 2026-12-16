@@ -14,3 +14,9 @@ import {comms} from '../assets/comms-data.mjs';
 test('dictionary retains 172 entries',()=>assert.equal(comms.length,172));
 test('dictionary retains ten categories',()=>assert.equal(new Set(comms.map(x=>x.c)).size,10));
 test('dictionary entries have nonempty fields',()=>assert.ok(comms.every(x=>['c','t','d'].every(k=>typeof x[k]==='string'&&x[k].trim().length>0))));
+
+import {readFileSync} from 'node:fs';
+const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
+test('HTML IDs are unique',()=>{const ids=[...html.matchAll(/\\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(ids).size,ids.length)});
+test('literal fragment links resolve',()=>{const ids=new Set([...html.matchAll(/\\bid="([^"]+)"/g)].map(x=>x[1]));for(const m of html.matchAll(/href="#([^"]+)"/g))assert.ok(ids.has(m[1]),m[1])});
+test('PC-first section order is preserved',()=>{const order=['utilities','comms','doctrine','loadouts'].map(id=>html.indexOf('<section id="'+id+'"'));assert.ok(order.every((n,i)=>n>=0&&(i===0||n>order[i-1])))});
