@@ -1,5 +1,10 @@
 # Changelog
 
+## 5.2.0 — Personal archive navigation
+
+Restored class illustrations, added combined class and text filtering, configuration counts and expandable multiple builds. Quality, browser and live deployment checks passed at d61843741b8ddc5b04ee6824da62cbeba71272b9. Core infrastructure and scoped v5.1 UI release gates are satisfied. Personal screenshots, external media and independent API research remain separate dependencies.
+
+
 ## 5.1.5 — UI consolidation
 
 Dashboard density, eight calculator icons and result panels, primary navigation, gallery grid/list preference, searchable gameplay manual, consistent section styling, landscape navigation and wide-screen layout. Added landscape and ultrawide regression coverage. Final automated quality, browser and live deployment checks passed at 7eed3f346589070e9489221b22392b3d252eb84c. Planned v5.1 UI functionality is closed. Player API research is a separate workstream and does not gate UI completion. External image delivery and physical-device accessibility audit remain outstanding.
