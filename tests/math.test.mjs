@@ -51,3 +51,7 @@ test('profile backup round trip',()=>assert.deepEqual(validateProfiles([samplePr
 test('duplicate profile names rejected',()=>assert.equal(validateProfiles([sampleProfile,sampleProfile]),null));
 test('invalid profile field rejected',()=>assert.equal(validateProfiles([{...sampleProfile,cpu:42}]),null));
 test('profile report includes settings',()=>assert.ok(profileReport(sampleProfile).includes('Settings:\nNotes')));
+
+import {timingReference} from '../assets/timing-reference.mjs';
+test('nominal PC timing intervals',()=>assert.deepEqual(timingReference(1000,240,120),{pollInterval:1,refreshInterval:1000/240,frameInterval:1000/120,meanPollWait:.5}));
+test('invalid timing rates',()=>assert.equal(timingReference(0,240,120),null));
