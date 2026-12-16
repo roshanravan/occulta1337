@@ -10,6 +10,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/math.test.mjs
-      - run: node --check assets/math.mjs
+      - run: node --test tests/*.test.mjs
+      - run: for f in assets/*.mjs sw.js; do node --check "$f" || exit 1; done
       - run: node -e "JSON.parse(require('fs').readFileSync('data/weapon-catalog.json','utf8'))"
