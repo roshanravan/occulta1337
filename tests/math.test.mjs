@@ -9,3 +9,8 @@ test('constant frame duration',()=>assert.equal(analyzeFrames(Array(100).fill(5)
 test('slow frame tail',()=>assert.equal(analyzeFrames([...Array(99).fill(5),20]).onePercentLow,50));
 test('short sample',()=>assert.equal(analyzeFrames([5]).onePercentLow,null));
 test('invalid frame',()=>assert.equal(analyzeFrames([0,5]),null));
+
+import {comms} from '../assets/comms-data.mjs';
+test('dictionary retains 172 entries',()=>assert.equal(comms.length,172));
+test('dictionary retains ten categories',()=>assert.equal(new Set(comms.map(x=>x.c)).size,10));
+test('dictionary entries have nonempty fields',()=>assert.ok(comms.every(x=>['c','t','d'].every(k=>typeof x[k]==='string'&&x[k].trim().length>0))));
