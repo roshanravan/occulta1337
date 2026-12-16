@@ -16,7 +16,16 @@
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": 5,
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Vegas Strip",
@@ -40,7 +49,16 @@
         "description": "Snow-covered event variant introduced.",
         "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0"
       },
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Area 51",
@@ -60,7 +78,16 @@
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": 5,
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare vehicle and infantry rounds using objective score and squad contribution.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Blackwell Fields",
@@ -80,7 +107,16 @@
         "description": "Terrain, traversal and cover revised in update 2.1.3.0.",
         "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0"
       },
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare class performance across available large-map playlists and record match results.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "New Sobek City",
@@ -105,7 +141,16 @@
       },
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Wake Island",
@@ -122,7 +167,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": 4,
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-community-update-new-maps-features-and-more",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare available land and water gameplay modes and record objective participation.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Tsuru Reef",
@@ -139,7 +193,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": 4,
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-community-update-new-maps-features-and-more",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare available land and water gameplay modes and record objective participation.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Cairo Bazaar",
@@ -154,7 +217,16 @@
       "vehicles": null,
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Railway to Golmud",
@@ -171,7 +243,16 @@
       ],
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare class performance across available large-map playlists and record match results.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Contaminated",
@@ -186,7 +267,16 @@
       "vehicles": null,
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare infantry and vehicle roles across available playlists.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Eastwood",
@@ -201,7 +291,16 @@
       "vehicles": null,
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Siege of Cairo",
@@ -221,7 +320,16 @@
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
       "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Iberian Offensive",
@@ -240,7 +348,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Liberation Peak",
@@ -261,7 +378,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare infantry and vehicle roles across available playlists.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Empire State",
@@ -278,7 +404,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Try different infantry classes and compare objective score, revives and match enjoyment."
+      "playNotes": "Try different infantry classes and compare objective score, revives and match enjoyment.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Operation Firestorm",
@@ -299,7 +434,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare vehicle and infantry rounds using objective score and squad contribution.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Saints Quarter",
@@ -316,7 +460,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Try different infantry classes and compare objective score, revives and match enjoyment."
+      "playNotes": "Try different infantry classes and compare objective score, revives and match enjoyment.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Mirak Valley",
@@ -333,7 +486,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare class performance across available large-map playlists and record match results.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Manhattan Bridge",
@@ -352,7 +514,16 @@
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "season": "Launch",
       "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
-      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode."
+      "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
+      "practice": {
+        "focus": "Compare objective-focused infantry rounds with different classes; record capture score and squad revives.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     },
     {
       "name": "Hagental Base",
@@ -366,7 +537,16 @@
       "image": null,
       "overhead": null,
       "season": 2,
-      "playNotes": "Try different infantry classes and compare objective score, revives and match enjoyment."
+      "playNotes": "Try different infantry classes and compare objective score, revives and match enjoyment.",
+      "practice": {
+        "focus": "Compare infantry class gadgets and squad support scores in enclosed game environments.",
+        "metrics": [
+          "Objective score",
+          "Squad support score",
+          "Match result"
+        ],
+        "sourceType": "Editorial gameplay practice, not official map statistics"
+      }
     }
   ],
   "redsec": [
@@ -384,6 +564,32 @@
       "name": "Gauntlet",
       "description": "Historical mode removed from regular lineup October 13, 2026; later availability not verified",
       "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-season-5-roadmap"
+    }
+  ],
+  "combatZones": [
+    {
+      "map": "Siege of Cairo",
+      "name": "Exit Strategy",
+      "mode": "Conquest",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Siege of Cairo",
+      "name": "Scarab House",
+      "mode": null,
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Siege of Cairo",
+      "name": "Tajir Alley",
+      "mode": null,
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+    },
+    {
+      "map": "Siege of Cairo",
+      "name": "Chokepoint",
+      "mode": null,
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     }
   ]
 }
