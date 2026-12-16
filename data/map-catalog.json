@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-16",
-  "scope": "EA official multiplayer map directory; variants and REDSEC separate",
+  "scope": "Official directory plus additional officially documented multiplayer maps; not exhaustive",
   "maps": [
     {
       "name": "European Casino",
@@ -14,7 +14,8 @@
       "gameplay": "Mixed distances",
       "vehicles": null,
       "modeCoverage": null,
-      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "season": 5
     },
     {
       "name": "Vegas Strip",
@@ -27,10 +28,12 @@
       "environment": "Open boulevards, hotels and drainage tunnels",
       "gameplay": "Mixed distances",
       "vehicles": [
-        "Ground vehicles"
+        "Ground vehicles",
+        "Helicopters"
       ],
       "modeCoverage": null,
-      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "season": 5
     },
     {
       "name": "Area 51",
@@ -43,10 +46,13 @@
       "environment": "Dry lakebed and subterranean research complex",
       "gameplay": "Mixed distances",
       "vehicles": [
-        "Ground vehicles"
+        "Tanks",
+        "Helicopters",
+        "Jets"
       ],
       "modeCoverage": null,
-      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "season": 5
     },
     {
       "name": "Blackwell Fields",
@@ -60,7 +66,12 @@
       "gameplay": "Large-scale",
       "vehicles": null,
       "modeCoverage": null,
-      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "revision": {
+        "date": "2026-12-08",
+        "description": "Season 5 phase 3 map revision announced",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-community-update-more-to-season-5"
+      }
     },
     {
       "name": "New Sobek City",
@@ -77,7 +88,12 @@
         "Attack helicopters"
       ],
       "modeCoverage": null,
-      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "revision": {
+        "date": "2026-12-08",
+        "description": "Season 5 phase 3 map revision announced",
+        "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-community-update-more-to-season-5"
+      }
     },
     {
       "name": "Wake Island",
@@ -290,6 +306,36 @@
       ],
       "modeCoverage": null,
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Hagental Base",
+      "terrain": "Underground",
+      "description": "Infantry-focused underground facility",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-and-redsec-season-2-roadmap-everything-you-need-to-know",
+      "environment": "Enclosed facility",
+      "gameplay": "Infantry only",
+      "vehicles": [],
+      "modeCoverage": "Infantry-only modes; individual layouts not verified",
+      "image": null,
+      "overhead": null,
+      "season": 2
+    }
+  ],
+  "redsec": [
+    {
+      "name": "Fort Lyndon",
+      "description": "Battle Royale environment; underground Defense Testing Complex 3 added in Season 2",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-and-redsec-season-2-roadmap-everything-you-need-to-know"
+    },
+    {
+      "name": "Rapid Royale",
+      "description": "Season 5 mode with smaller matches and earned redeploys; Vegas Strip and Mirak Valley documented at launch",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-1-0"
+    },
+    {
+      "name": "Gauntlet",
+      "description": "Historical mode removed from regular lineup October 13, 2026; later availability not verified",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-season-5-roadmap"
     }
   ]
 }
