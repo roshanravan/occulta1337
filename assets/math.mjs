@@ -8,3 +8,7 @@ export function edpi(dpi,multiplier){return positive(dpi)&&positive(multiplier)?
 export function kd(k,d){return Number.isSafeInteger(k)&&k>=0&&count(d)?k/d:null}
 export function kpm(k,m){return Number.isSafeInteger(k)&&k>=0&&positive(m)?k/m:null}
 export function magazine(capacity,shots){return count(capacity)&&count(shots)?Math.floor(capacity/shots):null}
+
+// Game simulation only: sustained cyclic damage includes one reload per magazine.
+export function sustainedDps(damage,rpm,capacity,reloadSeconds){if(!positive(damage)||!positive(rpm)||!count(capacity)||!Number.isFinite(reloadSeconds)||reloadSeconds<0)return null;const cycle=(capacity-1)*60/rpm+Math.max(reloadSeconds,60/rpm);return capacity*damage/cycle}
+export function gameTravelMs(distance,speed){return Number.isFinite(distance)&&distance>=0&&positive(speed)?1000*distance/speed:null}
