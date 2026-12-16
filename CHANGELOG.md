@@ -2,7 +2,7 @@
 
 ## 5.1.5 — UI consolidation
 
-Dashboard density, eight calculator icons and result panels, primary navigation, gallery grid/list preference, searchable gameplay manual, consistent section styling, landscape navigation and wide-screen layout. Added landscape and ultrawide regression coverage. Final checks pending. Player API research is a separate workstream and does not gate UI completion. External image delivery and physical-device accessibility audit remain outstanding.
+Dashboard density, eight calculator icons and result panels, primary navigation, gallery grid/list preference, searchable gameplay manual, consistent section styling, landscape navigation and wide-screen layout. Added landscape and ultrawide regression coverage. Final automated quality, browser and live deployment checks passed at 7eed3f346589070e9489221b22392b3d252eb84c. Planned v5.1 UI functionality is closed. Player API research is a separate workstream and does not gate UI completion. External image delivery and physical-device accessibility audit remain outstanding.
 
 
 ## 5.0.0 — Production Edition
