@@ -1,6 +1,9 @@
 name: Live website verification
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/live-site.yml'
   schedule:
     - cron: '17 10 * * 1'
 jobs:
