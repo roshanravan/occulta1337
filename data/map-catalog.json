@@ -5,116 +5,173 @@
     {
       "name": "European Casino",
       "terrain": "Urban",
-      "description": "Infantry-only resort",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "description": "Casino resort with destructible buildings and varied indoor and outdoor gameplay",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": null,
+      "imageCredit": null,
+      "overhead": null
     },
     {
       "name": "Vegas Strip",
       "terrain": "Urban",
       "description": "Hotels and city streets",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": null,
+      "imageCredit": null,
+      "overhead": null
     },
     {
       "name": "Area 51",
       "terrain": "Desert",
       "description": "Surface and underground areas",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": null,
+      "imageCredit": null,
+      "overhead": null
     },
     {
       "name": "Blackwell Fields",
       "terrain": "Rural",
       "description": "Southern California oil fields",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/n5zC7AzHHaepNQmyzI2g3/aa3af97848a332aea87f5209bc3e4446/BF6-Map-BlackwellFields-16x9.png",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "New Sobek City",
       "terrain": "Urban",
       "description": "Construction sites and dunes",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/3AnIaIVTpSwMAQFFtG8f8Q/07918caeb194a73bd1d2eb3be8a9ade9/battlefield-6-map-new-sobek-city-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Wake Island",
       "terrain": "Coastal",
       "description": "Pacific island",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/5FQXj9qpCTm2Stxcpcuqy8/be0400da05ceefda6ad5b514112fb99c/BF6_S4B1_Vista_Screenshot_WakeIsland_05_1920x1080_NoLogo.png",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Tsuru Reef",
       "terrain": "Coastal",
       "description": "Tropical archipelago",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/26VncxDHwqpREUrND2naMz/bace16d577ad46a9197529650add70d9/BF6_S4B1_Vista_Screenshot_TsuruReef_01_1920x1080_NoLogo.png",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Cairo Bazaar",
       "terrain": "Urban",
       "description": "Marketplace",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/4o05OKCBc0vFEiRYCLCYK8/d32f4ebdcd30734e7c18dff889675750/BF6_S3B2_Vista_Screenshot_CairoBazaar_05_1920x1080_NoLogo.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Railway to Golmud",
       "terrain": "Rural",
       "description": "Railway and industrial landscape",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/59OIVp8IYUELZkcsZSYSVI/ea1344930039434a8b01ccf34e410a25/BF6_S3B1_Vista_Screenshot_RailwayToGolmud_04_1920x1080_NoLogo.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Contaminated",
       "terrain": "Mountain",
       "description": "German airbase",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/sh0zn9ZdgpM77e4SmEXyQ/7077c8095ab9df01c308592c23bf4008/BF6_S2B1_Vista_Screenshot_Contaminated_03_1920x1080_NoLogo.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Eastwood",
       "terrain": "Urban",
       "description": "California suburban resort",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/6MNrWqyla26wRXRwkxyqeZ/75fec117d2c0c00578b4fabaf6957978/BF6-Map-Eastwood-16x9.png",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Siege of Cairo",
       "terrain": "Urban",
       "description": "Central Cairo",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/2gaOIu6z6JIJnh46jI3tGR/62da76819b468987bd6c7df80706b972/battlefield-6-map-siege-of-cairo-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Iberian Offensive",
       "terrain": "Urban",
       "description": "Gibraltar streets",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/3oAmRCdrSQ654uFt5j62Qf/17eca08599af69206cd55f5f8c8c0d74/battlefield-6-map-iberian-offensive-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Liberation Peak",
       "terrain": "Mountain",
       "description": "Tajikistan mountains",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/7pDTq8d8QnXMkDqiZe65x7/3caa1df2efb8a04656d8850d0f3ca475/battlefield-6-map-liberation-peak-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Empire State",
       "terrain": "Urban",
       "description": "Infantry-only Brooklyn",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/5f0CfcOL9vgGpwKxGUR6hY/d041670499c2a2ca89777d50f4e43a66/battlefield-6-map-operation-empire-state-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Operation Firestorm",
       "terrain": "Desert",
       "description": "Industrial oil field",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/3V3lXmPhgDags1WIUT6FeA/b308db42a568ae17d353b4b7b59301e9/battlefield-6-map-operation-firestorm-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Saints Quarter",
       "terrain": "Urban",
       "description": "Infantry-only Gibraltar",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/6BnXoxhQVxVyPBb85vpvNY/6f784156ab5d9860fed48ad9c2d12950/battlefield-6-map-saints-quarter-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Mirak Valley",
       "terrain": "Rural",
       "description": "Large combined-arms landscape",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/Jh0ZF2620FOI9ZG98PozU/ff6f53f549f1570a1251d998ab39ffb5/battlefield-6-map-mirak-valley-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     },
     {
       "name": "Manhattan Bridge",
       "terrain": "Urban",
       "description": "New York streets",
-      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
+      "image": "https://drop-assets.ea.com/images/2gurRDG7kLT99I1fK9ilS0/825a55bc0b2c82de6466c0c10801d702/battlefield-6-map-manhattan-bridge-16x9.jpg",
+      "imageCredit": "Electronic Arts — external official directory asset",
+      "overhead": null
     }
   ]
 }
