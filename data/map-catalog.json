@@ -1,0 +1,120 @@
+{
+  "checked": "2026-12-16",
+  "scope": "EA official multiplayer map directory; variants and REDSEC separate",
+  "maps": [
+    {
+      "name": "European Casino",
+      "terrain": "Urban",
+      "description": "Infantry-only resort",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Vegas Strip",
+      "terrain": "Urban",
+      "description": "Hotels and city streets",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Area 51",
+      "terrain": "Desert",
+      "description": "Surface and underground areas",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Blackwell Fields",
+      "terrain": "Rural",
+      "description": "Southern California oil fields",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "New Sobek City",
+      "terrain": "Urban",
+      "description": "Construction sites and dunes",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Wake Island",
+      "terrain": "Coastal",
+      "description": "Pacific island",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Tsuru Reef",
+      "terrain": "Coastal",
+      "description": "Tropical archipelago",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Cairo Bazaar",
+      "terrain": "Urban",
+      "description": "Marketplace",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Railway to Golmud",
+      "terrain": "Rural",
+      "description": "Railway and industrial landscape",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Contaminated",
+      "terrain": "Mountain",
+      "description": "German airbase",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Eastwood",
+      "terrain": "Urban",
+      "description": "California suburban resort",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Siege of Cairo",
+      "terrain": "Urban",
+      "description": "Central Cairo",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Iberian Offensive",
+      "terrain": "Urban",
+      "description": "Gibraltar streets",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Liberation Peak",
+      "terrain": "Mountain",
+      "description": "Tajikistan mountains",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Empire State",
+      "terrain": "Urban",
+      "description": "Infantry-only Brooklyn",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Operation Firestorm",
+      "terrain": "Desert",
+      "description": "Industrial oil field",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Saints Quarter",
+      "terrain": "Urban",
+      "description": "Infantry-only Gibraltar",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Mirak Valley",
+      "terrain": "Rural",
+      "description": "Large combined-arms landscape",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    },
+    {
+      "name": "Manhattan Bridge",
+      "terrain": "Urban",
+      "description": "New York streets",
+      "source": "https://www.ea.com/games/battlefield/battlefield-6/features/maps"
+    }
+  ]
+}
