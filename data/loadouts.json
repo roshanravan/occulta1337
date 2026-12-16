@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "classes": [
+    {
+      "class": "Assault",
+      "role": "Objective pressure and adaptable infantry gameplay",
+      "configs": [
+        {
+          "name": "Signature single-shot configuration",
+          "primary": "ELR-40 Single Magazine",
+          "gadgets": "M277 carbine gadget · grenade launcher",
+          "notes": "Mobile overwatch and controlled aggression",
+          "status": "Previously used",
+          "attachments": [],
+          "screenshots": [],
+          "captureDate": null,
+          "displayedStats": [],
+          "secondary": null
+        }
+      ]
+    },
+    {
+      "class": "Engineer",
+      "role": "Vehicle support and counter-vehicle gameplay",
+      "configs": [
+        {
+          "name": "PW5A3 configuration",
+          "primary": "PW5A3",
+          "notes": "Close-range objective support",
+          "status": "Previously mastered",
+          "attachments": [],
+          "screenshots": [],
+          "captureDate": null,
+          "displayedStats": [],
+          "secondary": null
+        }
+      ]
+    },
+    {
+      "class": "Support",
+      "role": "Revives, ammunition and squad sustainability",
+      "configs": []
+    },
+    {
+      "class": "Recon",
+      "role": "Spotting, information and precision gameplay",
+      "configs": []
+    }
+  ]
+}
