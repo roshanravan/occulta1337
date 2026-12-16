@@ -154,7 +154,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Cairo",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Wake Island",
@@ -341,7 +343,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Cairo",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Iberian Offensive",
@@ -375,7 +379,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Gibraltar",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Liberation Peak",
@@ -411,7 +417,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Tajikistan",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Empire State",
@@ -443,7 +451,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Brooklyn",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Operation Firestorm",
@@ -479,7 +489,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Legacy",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Saints Quarter",
@@ -511,7 +523,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Gibraltar",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Mirak Valley",
@@ -543,7 +557,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Tajikistan",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Manhattan Bridge",
@@ -577,7 +593,9 @@
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
       },
-      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
+      "layoutReference": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+      "launchTheater": "Brooklyn",
+      "launchTheaterSource": "https://www.ea.com/games/battlefield/battlefield-6/news/maps"
     },
     {
       "name": "Hagental Base",
@@ -700,5 +718,12 @@
     "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
     "checked": "2026-12-16",
     "note": "EA launch guide names these 12 zones and illustrates nine launch layouts. Images are historical; current layouts may differ."
+  },
+  "launchReference": {
+    "date": "2025-10-10",
+    "source": "https://www.ea.com/games/battlefield/battlefield-6/news/maps",
+    "mapCount": 9,
+    "zoneCount": 25,
+    "namedZoneCount": 12
   }
 }
