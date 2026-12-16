@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.6.4 — Community recruitment consolidation
+
+Added expandable community FAQ covering eligibility, fair play and Discord recruitment. Added browser regression coverage. Member profiles, screenshots and live Discord integration remain deferred. Latest deployment verification pending.
+
+
 ## 4.6.3 — Training and appearance navigation
 
 - Persistent top navigation UI Settings link.
