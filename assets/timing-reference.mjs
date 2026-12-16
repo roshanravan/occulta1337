@@ -1,0 +1,1 @@
+export function timingReference(poll,hz,fps){if([poll,hz,fps].some(v=>!Number.isFinite(v)||v<=0))return null;const a=1000/poll,b=1000/hz,c=1000/fps;if(![a,b,c].every(Number.isFinite))return null;return {pollInterval:a,refreshInterval:b,frameInterval:c,meanPollWait:a/2}}
