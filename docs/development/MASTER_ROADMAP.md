@@ -1,0 +1,151 @@
+# Roadmap to v6
+
+Use APPROVED_SCOPE.md for acceptance requirements and SESSION_TRACKER.json for execution evidence.
+
+## CP01
+
+- S01 Repository audit and tracker
+
+## CP02
+
+- S02 Training explanations
+- S03 Journal examples
+- S04 Journal data model
+- S05 Journal interface
+- S06 Journal history
+- S07 Journal backup and reports
+- S08 Journal QA
+
+## CP03
+
+- S09 Research methodology
+- S10 Official Battlefield research
+- S11 Reddit infantry
+- S12 Reddit vehicles
+- S13 YouTube infantry
+- S14 YouTube vehicles and gadgets
+- S15 Steam and communities
+- S16 Previous Battlefield titles
+- S17 Comparable games
+- S18 Consolidation
+- S19 Verification
+- S20 Research audit
+
+## CP04
+
+- S21 Database architecture
+- S22 Core interface
+- S23 Universal gameplay
+- S24 Assault
+- S25 Engineer
+- S26 Support
+- S27 Recon
+- S28 IFV and tank
+- S29 Aircraft
+- S30 Gadgets
+- S31 Objectives
+- S32 Awareness and mistakes
+- S33 Filters
+- S34 Favorites and random tips
+- S35 Tip of day
+- S36 Related tips and references
+- S37 Offline
+- S38 Fieldcraft QA
+
+## CP05
+
+- S39 Mobile Overwatch
+- S40 OCCULTA doctrine
+- S41 Gameplay styles
+- S42 Class priorities
+- S43 Objective decisions
+- S44 Four-sector awareness
+- S45 OODA
+- S46 Gaming psychology
+- S47 Quizzes
+- S48 Academy organization
+- S49 Academy integration
+- S50 Academy QA
+
+## CP06
+
+- S51 Map audit
+- S52 Zones and modes
+- S53 Vehicles
+- S54 Photographs
+- S55 Overhead layouts
+- S56 Map knowledge
+- S57 Map QA
+
+## CP07
+
+- S58 Weapon source research
+- S59 Catalog audit
+- S60 Numerical verification
+- S61 Database
+- S62 TTK and STK
+- S63 DPS and magazine
+- S64 Falloff
+- S65 Comparison
+- S66 Attachment builder
+- S67 Projectile travel
+- S68 Recoil and spread
+- S69 Mathematical testing
+- S70 Weapon QA
+
+## CP08
+
+- S71 Loadout architecture
+- S72 Screenshots
+- S73 Attachments and stats
+- S74 Galleries
+- S75 Comparison and favorites
+- S76 Gaming history
+- S77 Articles
+- S78 Profile QA
+
+## CP09
+
+- S79 PC calculator audit
+- S80 Optimization research
+- S81 NVIDIA and AMD
+- S82 Input display audio
+- S83 Personal settings
+- S84 Hardware photographs
+- S85 Media galleries
+- S86 PC QA
+
+## CP10
+
+- S87 Community HQ
+- S88 Founding story and rules
+- S89 Profiles and hall of fame
+- S90 Media and expressions
+- S91 Recruitment and Discord
+- S92 Community QA
+
+## CP11
+
+- S93 EA API
+- S94 Tracker API
+- S95 Alternative providers
+- S96 Authentication and validation
+- S97 Caching
+- S98 Dashboard prototype
+- S99 Feasibility report
+
+## CP12
+
+- S100 Navigation and search
+- S101 UI consistency
+- S102 Mobile tablet
+- S103 Desktop ultrawide
+- S104 Accessibility
+- S105 Performance
+- S106 Offline PWA
+- S107 Persistence
+- S108 Regression
+- S109 Domain deployment
+- S110 Documentation
+- S111 Roadmap audit
+- S112 v6 milestone
