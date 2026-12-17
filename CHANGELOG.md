@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.5.0 — Training and journal
+
+Added training examples, eight read-only sample reviews, map suggestions, optional stats, goal tracking, searchable history, validated backup imports and filtered print and text reports. Existing entries stay in place.
+
 ## 5.2.0 — Personal archive navigation
 
 Restored class illustrations, added combined class and text filtering, configuration counts and expandable multiple builds. Quality, browser and live deployment checks passed at d61843741b8ddc5b04ee6824da62cbeba71272b9. Core infrastructure and scoped v5.1 UI release gates are satisfied. Personal screenshots, external media and independent API research remain separate dependencies.
