@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "approvedItems": 185,
+  "totalSessions": 112,
+  "current": "S01",
+  "microCheckpoint": "CP01.2",
+  "sessions": [
+    {
+      "id": "S01",
+      "checkpoint": "CP01",
+      "title": "Repository audit and tracker",
+      "status": "in_progress"
+    },
+    {
+      "id": "S02",
+      "checkpoint": "CP02",
+      "title": "Training explanations",
+      "status": "pending"
+    },
+    {
+      "id": "S03",
+      "checkpoint": "CP02",
+      "title": "Journal examples",
+      "status": "pending"
+    },
+    {
+      "id": "S04",
+      "checkpoint": "CP02",
+      "title": "Journal data model",
+      "status": "pending"
+    },
+    {
+      "id": "S05",
+      "checkpoint": "CP02",
+      "title": "Journal interface",
+      "status": "pending"
+    },
+    {
+      "id": "S06",
+      "checkpoint": "CP02",
+      "title": "Journal history",
+      "status": "pending"
+    },
+    {
+      "id": "S07",
+      "checkpoint": "CP02",
+      "title": "Journal backup and reports",
+      "status": "pending"
+    },
+    {
+      "id": "S08",
+      "checkpoint": "CP02",
+      "title": "Journal QA",
+      "status": "pending"
+    },
+    {
+      "id": "S09",
+      "checkpoint": "CP03",
+      "title": "Research methodology",
+      "status": "pending"
+    },
+    {
+      "id": "S10",
+      "checkpoint": "CP03",
+      "title": "Official Battlefield research",
+      "status": "pending"
+    },
+    {
+      "id": "S11",
+      "checkpoint": "CP03",
+      "title": "Reddit infantry",
+      "status": "pending"
+    },
+    {
+      "id": "S12",
+      "checkpoint": "CP03",
+      "title": "Reddit vehicles",
+      "status": "pending"
+    },
+    {
+      "id": "S13",
+      "checkpoint": "CP03",
+      "title": "YouTube infantry",
+      "status": "pending"
+    },
+    {
+      "id": "S14",
+      "checkpoint": "CP03",
+      "title": "YouTube vehicles and gadgets",
+      "status": "pending"
+    },
+    {
+      "id": "S15",
+      "checkpoint": "CP03",
+      "title": "Steam and communities",
+      "status": "pending"
+    },
+    {
+      "id": "S16",
+      "checkpoint": "CP03",
+      "title": "Previous Battlefield titles",
+      "status": "pending"
+    },
+    {
+      "id": "S17",
+      "checkpoint": "CP03",
+      "title": "Comparable games",
+      "status": "pending"
+    },
+    {
+      "id": "S18",
+      "checkpoint": "CP03",
+      "title": "Consolidation",
+      "status": "pending"
+    },
+    {
+      "id": "S19",
+      "checkpoint": "CP03",
+      "title": "Verification",
+      "status": "pending"
+    },
+    {
+      "id": "S20",
+      "checkpoint": "CP03",
+      "title": "Research audit",
+      "status": "pending"
+    },
+    {
+      "id": "S21",
+      "checkpoint": "CP04",
+      "title": "Database architecture",
+      "status": "pending"
+    },
+    {
+      "id": "S22",
+      "checkpoint": "CP04",
+      "title": "Core interface",
+      "status": "pending"
+    },
+    {
+      "id": "S23",
+      "checkpoint": "CP04",
+      "title": "Universal gameplay",
+      "status": "pending"
+    },
+    {
+      "id": "S24",
+      "checkpoint": "CP04",
+      "title": "Assault",
+      "status": "pending"
+    },
+    {
+      "id": "S25",
+      "checkpoint": "CP04",
+      "title": "Engineer",
+      "status": "pending"
+    },
+    {
+      "id": "S26",
+      "checkpoint": "CP04",
+      "title": "Support",
+      "status": "pending"
+    },
+    {
+      "id": "S27",
+      "checkpoint": "CP04",
+      "title": "Recon",
+      "status": "pending"
+    },
+    {
+      "id": "S28",
+      "checkpoint": "CP04",
+      "title": "IFV and tank",
+      "status": "pending"
+    },
+    {
+      "id": "S29",
+      "checkpoint": "CP04",
+      "title": "Aircraft",
+      "status": "pending"
+    },
+    {
+      "id": "S30",
+      "checkpoint": "CP04",
+      "title": "Gadgets",
+      "status": "pending"
+    },
+    {
+      "id": "S31",
+      "checkpoint": "CP04",
+      "title": "Objectives",
+      "status": "pending"
+    },
+    {
+      "id": "S32",
+      "checkpoint": "CP04",
+      "title": "Awareness and mistakes",
+      "status": "pending"
+    },
+    {
+      "id": "S33",
+      "checkpoint": "CP04",
+      "title": "Filters",
+      "status": "pending"
+    },
+    {
+      "id": "S34",
+      "checkpoint": "CP04",
+      "title": "Favorites and random tips",
+      "status": "pending"
+    },
+    {
+      "id": "S35",
+      "checkpoint": "CP04",
+      "title": "Tip of day",
+      "status": "pending"
+    },
+    {
+      "id": "S36",
+      "checkpoint": "CP04",
+      "title": "Related tips and references",
+      "status": "pending"
+    },
+    {
+      "id": "S37",
+      "checkpoint": "CP04",
+      "title": "Offline",
+      "status": "pending"
+    },
+    {
+      "id": "S38",
+      "checkpoint": "CP04",
+      "title": "Fieldcraft QA",
+      "status": "pending"
+    },
+    {
+      "id": "S39",
+      "checkpoint": "CP05",
+      "title": "Mobile Overwatch",
+      "status": "pending"
+    },
+    {
+      "id": "S40",
+      "checkpoint": "CP05",
+      "title": "OCCULTA doctrine",
+      "status": "pending"
+    },
+    {
+      "id": "S41",
+      "checkpoint": "CP05",
+      "title": "Gameplay styles",
+      "status": "pending"
+    },
+    {
+      "id": "S42",
+      "checkpoint": "CP05",
+      "title": "Class priorities",
+      "status": "pending"
+    },
+    {
+      "id": "S43",
+      "checkpoint": "CP05",
+      "title": "Objective decisions",
+      "status": "pending"
+    },
+    {
+      "id": "S44",
+      "checkpoint": "CP05",
+      "title": "Four-sector awareness",
+      "status": "pending"
+    },
+    {
+      "id": "S45",
+      "checkpoint": "CP05",
+      "title": "OODA",
+      "status": "pending"
+    },
+    {
+      "id": "S46",
+      "checkpoint": "CP05",
+      "title": "Gaming psychology",
+      "status": "pending"
+    },
+    {
+      "id": "S47",
+      "checkpoint": "CP05",
+      "title": "Quizzes",
+      "status": "pending"
+    },
+    {
+      "id": "S48",
+      "checkpoint": "CP05",
+      "title": "Academy organization",
+      "status": "pending"
+    },
+    {
+      "id": "S49",
+      "checkpoint": "CP05",
+      "title": "Academy integration",
+      "status": "pending"
+    },
+    {
+      "id": "S50",
+      "checkpoint": "CP05",
+      "title": "Academy QA",
+      "status": "pending"
+    },
+    {
+      "id": "S51",
+      "checkpoint": "CP06",
+      "title": "Map audit",
+      "status": "pending"
+    },
+    {
+      "id": "S52",
+      "checkpoint": "CP06",
+      "title": "Zones and modes",
+      "status": "pending"
+    },
+    {
+      "id": "S53",
+      "checkpoint": "CP06",
+      "title": "Vehicles",
+      "status": "pending"
+    },
+    {
+      "id": "S54",
+      "checkpoint": "CP06",
+      "title": "Photographs",
+      "status": "pending"
+    },
+    {
+      "id": "S55",
+      "checkpoint": "CP06",
+      "title": "Overhead layouts",
+      "status": "pending"
+    },
+    {
+      "id": "S56",
+      "checkpoint": "CP06",
+      "title": "Map knowledge",
+      "status": "pending"
+    },
+    {
+      "id": "S57",
+      "checkpoint": "CP06",
+      "title": "Map QA",
+      "status": "pending"
+    },
+    {
+      "id": "S58",
+      "checkpoint": "CP07",
+      "title": "Weapon source research",
+      "status": "pending"
+    },
+    {
+      "id": "S59",
+      "checkpoint": "CP07",
+      "title": "Catalog audit",
+      "status": "pending"
+    },
+    {
+      "id": "S60",
+      "checkpoint": "CP07",
+      "title": "Numerical verification",
+      "status": "pending"
+    },
+    {
+      "id": "S61",
+      "checkpoint": "CP07",
+      "title": "Database",
+      "status": "pending"
+    },
+    {
+      "id": "S62",
+      "checkpoint": "CP07",
+      "title": "TTK and STK",
+      "status": "pending"
+    },
+    {
+      "id": "S63",
+      "checkpoint": "CP07",
+      "title": "DPS and magazine",
+      "status": "pending"
+    },
+    {
+      "id": "S64",
+      "checkpoint": "CP07",
+      "title": "Falloff",
+      "status": "pending"
+    },
+    {
+      "id": "S65",
+      "checkpoint": "CP07",
+      "title": "Comparison",
+      "status": "pending"
+    },
+    {
+      "id": "S66",
+      "checkpoint": "CP07",
+      "title": "Attachment builder",
+      "status": "pending"
+    },
+    {
+      "id": "S67",
+      "checkpoint": "CP07",
+      "title": "Projectile travel",
+      "status": "pending"
+    },
+    {
+      "id": "S68",
+      "checkpoint": "CP07",
+      "title": "Recoil and spread",
+      "status": "pending"
+    },
+    {
+      "id": "S69",
+      "checkpoint": "CP07",
+      "title": "Mathematical testing",
+      "status": "pending"
+    },
+    {
+      "id": "S70",
+      "checkpoint": "CP07",
+      "title": "Weapon QA",
+      "status": "pending"
+    },
+    {
+      "id": "S71",
+      "checkpoint": "CP08",
+      "title": "Loadout architecture",
+      "status": "pending"
+    },
+    {
+      "id": "S72",
+      "checkpoint": "CP08",
+      "title": "Screenshots",
+      "status": "pending"
+    },
+    {
+      "id": "S73",
+      "checkpoint": "CP08",
+      "title": "Attachments and stats",
+      "status": "pending"
+    },
+    {
+      "id": "S74",
+      "checkpoint": "CP08",
+      "title": "Galleries",
+      "status": "pending"
+    },
+    {
+      "id": "S75",
+      "checkpoint": "CP08",
+      "title": "Comparison and favorites",
+      "status": "pending"
+    },
+    {
+      "id": "S76",
+      "checkpoint": "CP08",
+      "title": "Gaming history",
+      "status": "pending"
+    },
+    {
+      "id": "S77",
+      "checkpoint": "CP08",
+      "title": "Articles",
+      "status": "pending"
+    },
+    {
+      "id": "S78",
+      "checkpoint": "CP08",
+      "title": "Profile QA",
+      "status": "pending"
+    },
+    {
+      "id": "S79",
+      "checkpoint": "CP09",
+      "title": "PC calculator audit",
+      "status": "pending"
+    },
+    {
+      "id": "S80",
+      "checkpoint": "CP09",
+      "title": "Optimization research",
+      "status": "pending"
+    },
+    {
+      "id": "S81",
+      "checkpoint": "CP09",
+      "title": "NVIDIA and AMD",
+      "status": "pending"
+    },
+    {
+      "id": "S82",
+      "checkpoint": "CP09",
+      "title": "Input display audio",
+      "status": "pending"
+    },
+    {
+      "id": "S83",
+      "checkpoint": "CP09",
+      "title": "Personal settings",
+      "status": "pending"
+    },
+    {
+      "id": "S84",
+      "checkpoint": "CP09",
+      "title": "Hardware photographs",
+      "status": "pending"
+    },
+    {
+      "id": "S85",
+      "checkpoint": "CP09",
+      "title": "Media galleries",
+      "status": "pending"
+    },
+    {
+      "id": "S86",
+      "checkpoint": "CP09",
+      "title": "PC QA",
+      "status": "pending"
+    },
+    {
+      "id": "S87",
+      "checkpoint": "CP10",
+      "title": "Community HQ",
+      "status": "pending"
+    },
+    {
+      "id": "S88",
+      "checkpoint": "CP10",
+      "title": "Founding story and rules",
+      "status": "pending"
+    },
+    {
+      "id": "S89",
+      "checkpoint": "CP10",
+      "title": "Profiles and hall of fame",
+      "status": "pending"
+    },
+    {
+      "id": "S90",
+      "checkpoint": "CP10",
+      "title": "Media and expressions",
+      "status": "pending"
+    },
+    {
+      "id": "S91",
+      "checkpoint": "CP10",
+      "title": "Recruitment and Discord",
+      "status": "pending"
+    },
+    {
+      "id": "S92",
+      "checkpoint": "CP10",
+      "title": "Community QA",
+      "status": "pending"
+    },
+    {
+      "id": "S93",
+      "checkpoint": "CP11",
+      "title": "EA API",
+      "status": "pending"
+    },
+    {
+      "id": "S94",
+      "checkpoint": "CP11",
+      "title": "Tracker API",
+      "status": "pending"
+    },
+    {
+      "id": "S95",
+      "checkpoint": "CP11",
+      "title": "Alternative providers",
+      "status": "pending"
+    },
+    {
+      "id": "S96",
+      "checkpoint": "CP11",
+      "title": "Authentication and validation",
+      "status": "pending"
+    },
+    {
+      "id": "S97",
+      "checkpoint": "CP11",
+      "title": "Caching",
+      "status": "pending"
+    },
+    {
+      "id": "S98",
+      "checkpoint": "CP11",
+      "title": "Dashboard prototype",
+      "status": "pending"
+    },
+    {
+      "id": "S99",
+      "checkpoint": "CP11",
+      "title": "Feasibility report",
+      "status": "pending"
+    },
+    {
+      "id": "S100",
+      "checkpoint": "CP12",
+      "title": "Navigation and search",
+      "status": "pending"
+    },
+    {
+      "id": "S101",
+      "checkpoint": "CP12",
+      "title": "UI consistency",
+      "status": "pending"
+    },
+    {
+      "id": "S102",
+      "checkpoint": "CP12",
+      "title": "Mobile tablet",
+      "status": "pending"
+    },
+    {
+      "id": "S103",
+      "checkpoint": "CP12",
+      "title": "Desktop ultrawide",
+      "status": "pending"
+    },
+    {
+      "id": "S104",
+      "checkpoint": "CP12",
+      "title": "Accessibility",
+      "status": "pending"
+    },
+    {
+      "id": "S105",
+      "checkpoint": "CP12",
+      "title": "Performance",
+      "status": "pending"
+    },
+    {
+      "id": "S106",
+      "checkpoint": "CP12",
+      "title": "Offline PWA",
+      "status": "pending"
+    },
+    {
+      "id": "S107",
+      "checkpoint": "CP12",
+      "title": "Persistence",
+      "status": "pending"
+    },
+    {
+      "id": "S108",
+      "checkpoint": "CP12",
+      "title": "Regression",
+      "status": "pending"
+    },
+    {
+      "id": "S109",
+      "checkpoint": "CP12",
+      "title": "Domain deployment",
+      "status": "pending"
+    },
+    {
+      "id": "S110",
+      "checkpoint": "CP12",
+      "title": "Documentation",
+      "status": "pending"
+    },
+    {
+      "id": "S111",
+      "checkpoint": "CP12",
+      "title": "Roadmap audit",
+      "status": "pending"
+    },
+    {
+      "id": "S112",
+      "checkpoint": "CP12",
+      "title": "v6 milestone",
+      "status": "pending"
+    }
+  ]
+}
