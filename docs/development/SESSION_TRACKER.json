@@ -2,16 +2,16 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S02",
-  "microCheckpoint": "CP01.3",
+  "current": "S09",
+  "microCheckpoint": "CP02.8",
   "sessions": [
     {
       "id": "S01",
       "checkpoint": "CP01",
       "title": "Repository audit and tracker",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Repository audit and tracker",
-      "implementation": "Synchronized main, audited files, workflows, public versions and tracker.",
+      "implementation": "Baseline audit and persistent records",
       "files": [
         "docs/development",
         "playwright.config.mjs"
@@ -21,13 +21,14 @@
       ],
       "commits": [
         "7155c93",
-        "138aaac"
+        "138aaac",
+        "09dbf8e"
       ],
       "tests": [
-        "53 Node tests passed",
-        "Both routes HTTP 200 v5.4.5"
+        "56 Node and 51 local Chromium passed, live smoke separately passed",
+        "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md."
       ],
-      "remaining": "Local browser verification",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Repository audit and tracker against CP01 in APPROVED_SCOPE.md and record evidence."
     },
@@ -35,14 +36,24 @@
       "id": "S02",
       "checkpoint": "CP02",
       "title": "Training explanations",
-      "status": "pending",
+      "status": "completed",
       "objective": "Training explanations",
-      "implementation": "",
-      "files": [],
+      "implementation": "Practice help for six training components",
+      "files": [
+        "index.html",
+        "assets/journal.mjs",
+        "assets/journal-data.mjs",
+        "sw.js"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Training explanations",
+      "commits": [
+        "4b1b49c"
+      ],
+      "tests": [
+        "56 Node and 51 local Chromium passed, live smoke separately passed",
+        "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Training explanations against CP02 in APPROVED_SCOPE.md and record evidence."
     },
@@ -50,14 +61,24 @@
       "id": "S03",
       "checkpoint": "CP02",
       "title": "Journal examples",
-      "status": "pending",
+      "status": "completed",
       "objective": "Journal examples",
-      "implementation": "",
-      "files": [],
+      "implementation": "Eight isolated read-only examples",
+      "files": [
+        "index.html",
+        "assets/journal.mjs",
+        "assets/journal-data.mjs",
+        "sw.js"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Journal examples",
+      "commits": [
+        "4b1b49c"
+      ],
+      "tests": [
+        "56 Node and 51 local Chromium passed, live smoke separately passed",
+        "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Journal examples against CP02 in APPROVED_SCOPE.md and record evidence."
     },
@@ -65,14 +86,24 @@
       "id": "S04",
       "checkpoint": "CP02",
       "title": "Journal data model",
-      "status": "pending",
+      "status": "completed",
       "objective": "Journal data model",
-      "implementation": "",
-      "files": [],
+      "implementation": "Backward-compatible journal records and optional statistics",
+      "files": [
+        "index.html",
+        "assets/journal.mjs",
+        "assets/journal-data.mjs",
+        "sw.js"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Journal data model",
+      "commits": [
+        "4b1b49c"
+      ],
+      "tests": [
+        "56 Node and 51 local Chromium passed, live smoke separately passed",
+        "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Journal data model against CP02 in APPROVED_SCOPE.md and record evidence."
     },
@@ -80,14 +111,24 @@
       "id": "S05",
       "checkpoint": "CP02",
       "title": "Journal interface",
-      "status": "pending",
+      "status": "completed",
       "objective": "Journal interface",
-      "implementation": "",
-      "files": [],
+      "implementation": "Map suggestions and structured after action review",
+      "files": [
+        "index.html",
+        "assets/journal.mjs",
+        "assets/journal-data.mjs",
+        "sw.js"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Journal interface",
+      "commits": [
+        "4b1b49c"
+      ],
+      "tests": [
+        "56 Node and 51 local Chromium passed, live smoke separately passed",
+        "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Journal interface against CP02 in APPROVED_SCOPE.md and record evidence."
     },
@@ -95,14 +136,24 @@
       "id": "S06",
       "checkpoint": "CP02",
       "title": "Journal history",
-      "status": "pending",
+      "status": "completed",
       "objective": "Journal history",
-      "implementation": "",
-      "files": [],
+      "implementation": "Search, result filters and goal tracking",
+      "files": [
+        "index.html",
+        "assets/journal.mjs",
+        "assets/journal-data.mjs",
+        "sw.js"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Journal history",
+      "commits": [
+        "4b1b49c"
+      ],
+      "tests": [
+        "56 Node and 51 local Chromium passed, live smoke separately passed",
+        "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Journal history against CP02 in APPROVED_SCOPE.md and record evidence."
     },
@@ -110,14 +161,24 @@
       "id": "S07",
       "checkpoint": "CP02",
       "title": "Journal backup and reports",
-      "status": "pending",
+      "status": "completed",
       "objective": "Journal backup and reports",
-      "implementation": "",
-      "files": [],
+      "implementation": "Validated JSON backups and filtered text and print reports",
+      "files": [
+        "index.html",
+        "assets/journal.mjs",
+        "assets/journal-data.mjs",
+        "sw.js"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Journal backup and reports",
+      "commits": [
+        "4b1b49c"
+      ],
+      "tests": [
+        "56 Node and 51 local Chromium passed, live smoke separately passed",
+        "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Journal backup and reports against CP02 in APPROVED_SCOPE.md and record evidence."
     },
@@ -125,14 +186,24 @@
       "id": "S08",
       "checkpoint": "CP02",
       "title": "Journal QA",
-      "status": "pending",
+      "status": "completed",
       "objective": "Journal QA",
-      "implementation": "",
-      "files": [],
+      "implementation": "Journal regression tests and Windows server teardown",
+      "files": [
+        "tests/browser",
+        "tests/journal.test.mjs"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Journal QA",
+      "commits": [
+        "4b1b49c",
+        "71e8371"
+      ],
+      "tests": [
+        "56 Node and 51 local Chromium passed, live smoke separately passed",
+        "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md.",
+        "3 targeted Node, 2 local and 4 live browser cases passed"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Journal QA against CP02 in APPROVED_SCOPE.md and record evidence."
     },
@@ -140,14 +211,18 @@
       "id": "S09",
       "checkpoint": "CP03",
       "title": "Research methodology",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Research methodology",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Initial review protocol drafted before hold.",
+      "files": [
+        "docs/development/RESEARCH_REGISTER.md"
+      ],
+      "research": [
+        "EA Help class and mode guides"
+      ],
       "commits": [],
       "tests": [],
-      "remaining": "Research methodology",
+      "remaining": "On RESUME OCCULTA1337, integrate the checkpoint branch into main after checking for divergence, then resume S09 by defining the Fieldcraft evidence schema from RESEARCH_REGISTER.md and entering the two EA sources already reviewed.",
       "blockers": [],
       "completionCriteria": "Verify Research methodology against CP03 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1696,5 +1771,8 @@
       "blockers": [],
       "completionCriteria": "Verify v6 milestone against CP12 in APPROVED_SCOPE.md and record evidence."
     }
-  ]
+  ],
+  "executionStatus": "temporary_hold",
+  "nextAction": "On RESUME OCCULTA1337, integrate the checkpoint branch into main after checking for divergence, then resume S09 by defining the Fieldcraft evidence schema from RESEARCH_REGISTER.md and entering the two EA sources already reviewed.",
+  "productionCommit": "4b1b49c"
 }
