@@ -38,3 +38,28 @@ test('journal examples, local persistence, safe imports and report',async({page}
     expect(await journal.evaluate(el=>el.scrollWidth<=el.clientWidth+1),String(width)).toBe(true)
   }
 })
+
+test('journal restores a full backup and tracks reviewed goals', async ({page}) => {
+  await page.goto('/occulta1337/?view=strategies#journal')
+  await page.fill('#journal-map','Practice round')
+  await page.selectOption('#journal-form [name=progress]','Met')
+  await page.fill('#journal-note','First round')
+  await page.click('#journal-save')
+  await expect(page.locator('#journal-count')).toContainText('Goals met 1/1')
+  await page.fill('#journal-search','unmatched')
+  await page.locator('#journal details').filter({has:page.locator('#journal-export')}).locator('summary').click()
+  const download = page.waitForEvent('download')
+  await page.click('#journal-export')
+  const path = await (await download).path()
+  await page.evaluate(()=>localStorage.removeItem('occulta-journal'))
+  await page.reload()
+  await expect(page.locator('#journal-list details')).toHaveCount(0)
+  await page.setInputFiles('#journal-import',path)
+  await expect(page.locator('#journal-count')).toContainText('Goals met 1/1')
+  await expect(page.locator('#journal-list')).toContainText('First round')
+  await page.setInputFiles('#journal-import',{
+    name:'large.json', mimeType:'application/json',buffer:Buffer.alloc(2*1024*1024+1)
+  })
+  await expect(page.locator('#journal-status')).toContainText('File too large')
+  await expect(page.locator('#journal-list details')).toHaveCount(1)
+})
