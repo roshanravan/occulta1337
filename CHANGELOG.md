@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.6.1 — Academy practice
+
+Filter quiz questions by topic, see explanations and review mistakes after a set. Practice spotting scoreboard fixation and record decisions in the journal.
+
 ## 5.6.0 — My Strategies
 
 Practice six Battlefield 6 flag decisions with a compass diagram, solo or squad prompts, difficulty filters and local review progress. Compare eight play styles and continue into training or the journal. Includes offline drills.
