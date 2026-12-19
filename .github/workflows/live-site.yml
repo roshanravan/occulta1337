@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-24.04
     env:
       LIVE_SITE: https://roshanravan.github.io/occulta1337/
-      EXPECTED_VERSION: 5.5.0
+      EXPECTED_VERSION: 5.6.0
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

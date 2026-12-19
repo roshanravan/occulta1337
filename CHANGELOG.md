@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.6.0 — My Strategies
+
+Practice six Battlefield 6 flag decisions with a compass diagram, solo or squad prompts, difficulty filters and local review progress. Compare eight play styles and continue into training or the journal. Includes offline drills.
+
 ## 5.5.0 — Training and journal
 
 Added training examples, eight read-only sample reviews, map suggestions, optional stats, goal tracking, searchable history, validated backup imports and filtered print and text reports. Existing entries stay in place.

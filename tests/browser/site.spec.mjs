@@ -79,7 +79,7 @@ test('gameplay academy offers eight practical lessons',async({page})=>{await pag
 
 test('academy objective quiz scores and advances',async({page})=>{await page.goto('/?view=strategies');await page.locator('#academy-answers').getByRole('button',{name:'Flags controlled'}).click();await expect(page.locator('#academy-score')).toHaveText('1 / 1 correct');await page.locator('#academy-next').click();await expect(page.locator('#academy-question')).toContainText('Rush');});
 
-test('academy cover and style guide',async({page})=>{await page.goto('/?view=strategies');await expect(page.locator('#academy-cover svg')).toBeVisible();await page.locator('#academy-cover summary').filter({hasText:'Hard cover'}).click();await expect(page.locator('#academy-cover details[open]')).toHaveCount(1);await expect(page.locator('#academy-styles article')).toHaveCount(6);});
+test('academy cover and style guide',async({page})=>{await page.goto('/?view=strategies');await expect(page.locator('#academy-cover svg')).toBeVisible();await page.locator('#academy-cover summary').filter({hasText:'Hard cover'}).click();await expect(page.locator('#academy-cover details[open]')).toHaveCount(1);await expect(page.locator('#academy-styles article')).toHaveCount(8);});
 
 test('class review validates squad size',async({page})=>{await page.goto('/?view=strategies');await expect(page.locator('#academy-classes article')).toHaveCount(4);await expect(page.locator('#academy-composition-result')).toContainText('4 distinct classes');await page.locator('#academy-composition input').first().fill('2');await expect(page.locator('#academy-composition-result')).toContainText('Recorded 5 players');});
 
