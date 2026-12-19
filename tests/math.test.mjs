@@ -55,3 +55,12 @@ test('profile report includes settings',()=>assert.ok(profileReport(sampleProfil
 import {timingReference} from '../assets/timing-reference.mjs';
 test('nominal PC timing intervals',()=>assert.deepEqual(timingReference(1000,240,120),{pollInterval:1,refreshInterval:1000/240,frameInterval:1000/120,meanPollWait:.5}));
 test('invalid timing rates',()=>assert.equal(timingReference(0,240,120),null));
+
+test('identity-only audit rejects invalid dates, malformed rows and unsupported numerical metadata',()=>{
+ const base=catalog.records[0]
+ for(const row of [null,[],{...base,identityDate:'2026-02-29'},{...base,identityDate:'2026-1-1'},
+   {...base,patch:'unverified'},{...base,source:'https://example.org/'}]){
+   assert.ok(auditCatalog({records:[row]}).errors.length)
+ }
+ assert.deepEqual(auditCatalog({records:[{...base,identityDate:'2024-02-29'}]}).errors,[])
+})
