@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S39",
-  "microCheckpoint": "CP05.1",
+  "current": "S46",
+  "microCheckpoint": "CP05.2",
   "sessions": [
     {
       "id": "S01",
@@ -665,14 +665,24 @@
       "id": "S39",
       "checkpoint": "CP05",
       "title": "Mobile Overwatch",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Mobile Overwatch",
-      "implementation": "Audited existing doctrine, academy and training. Add scenarios without replacing the journal.",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Mobile Overwatch",
+      "implementation": "Personal Mobile Overwatch drill with a historical ELR-40 and M277 decision, solo and squad alternatives.",
+      "files": [
+        "index.html",
+        "assets/strategy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md CP05"
+      ],
+      "commits": [
+        "6d63ce2"
+      ],
+      "tests": [
+        "Strategy interactions passed for all six choices, keyboard, responsive layout, persistence and offline use. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Mobile Overwatch against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -680,14 +690,24 @@
       "id": "S40",
       "checkpoint": "CP05",
       "title": "OCCULTA doctrine",
-      "status": "pending",
+      "status": "completed",
       "objective": "OCCULTA doctrine",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "OCCULTA doctrine",
+      "implementation": "Seven OCCULTA steps applied to a changing flag and linked to practice.",
+      "files": [
+        "index.html",
+        "assets/strategy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md CP05"
+      ],
+      "commits": [
+        "6d63ce2"
+      ],
+      "tests": [
+        "Strategy interactions passed for all six choices, keyboard, responsive layout, persistence and offline use. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify OCCULTA doctrine against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -695,14 +715,24 @@
       "id": "S41",
       "checkpoint": "CP05",
       "title": "Gameplay styles",
-      "status": "pending",
+      "status": "completed",
       "objective": "Gameplay styles",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Gameplay styles",
+      "implementation": "Eight style profiles including aggressive assault and flexible all-rounder with tradeoffs and mistakes.",
+      "files": [
+        "index.html",
+        "assets/strategy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md CP05"
+      ],
+      "commits": [
+        "6d63ce2"
+      ],
+      "tests": [
+        "Strategy interactions passed for all six choices, keyboard, responsive layout, persistence and offline use. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Gameplay styles against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -710,14 +740,24 @@
       "id": "S42",
       "checkpoint": "CP05",
       "title": "Class priorities",
-      "status": "pending",
+      "status": "completed",
       "objective": "Class priorities",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Class priorities",
+      "implementation": "Assault capture, Engineer repair, Support revive and Recon spotting in context.",
+      "files": [
+        "index.html",
+        "assets/strategy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md CP05"
+      ],
+      "commits": [
+        "6d63ce2"
+      ],
+      "tests": [
+        "Strategy interactions passed for all six choices, keyboard, responsive layout, persistence and offline use. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Class priorities against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -725,14 +765,24 @@
       "id": "S43",
       "checkpoint": "CP05",
       "title": "Objective decisions",
-      "status": "pending",
+      "status": "completed",
       "objective": "Objective decisions",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Objective decisions",
+      "implementation": "Push, hold and reset coaching for fictional Conquest situations on two map settings.",
+      "files": [
+        "index.html",
+        "assets/strategy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md CP05"
+      ],
+      "commits": [
+        "6d63ce2"
+      ],
+      "tests": [
+        "Strategy interactions passed for all six choices, keyboard, responsive layout, persistence and offline use. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Objective decisions against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -740,14 +790,24 @@
       "id": "S44",
       "checkpoint": "CP05",
       "title": "Four-sector awareness",
-      "status": "pending",
+      "status": "completed",
       "objective": "Four-sector awareness",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Four-sector awareness",
+      "implementation": "North-up accessible compass with text alternatives and existing avatar-relative exercise.",
+      "files": [
+        "index.html",
+        "assets/strategy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md CP05"
+      ],
+      "commits": [
+        "6d63ce2"
+      ],
+      "tests": [
+        "Strategy interactions passed for all six choices, keyboard, responsive layout, persistence and offline use. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Four-sector awareness against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -755,14 +815,24 @@
       "id": "S45",
       "checkpoint": "CP05",
       "title": "OODA",
-      "status": "pending",
+      "status": "completed",
       "objective": "OODA",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "OODA",
+      "implementation": "Observe, orient, decide and act with feedback and a new flag check.",
+      "files": [
+        "index.html",
+        "assets/strategy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md CP05"
+      ],
+      "commits": [
+        "6d63ce2"
+      ],
+      "tests": [
+        "Strategy interactions passed for all six choices, keyboard, responsive layout, persistence and offline use. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify OODA against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -830,14 +900,22 @@
       "id": "S50",
       "checkpoint": "CP05",
       "title": "Academy QA",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Academy QA",
-      "implementation": "",
-      "files": [],
+      "implementation": "Local strategy acceptance checks passed.",
+      "files": [
+        "tests/browser/strategy.spec.mjs",
+        "tests/browser/site.spec.mjs"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Academy QA",
+      "commits": [
+        "6d63ce2"
+      ],
+      "tests": [
+        "7 Chromium, 4 production integrity checks passed",
+        "Four live checks passed across both routes. GitHub Actions all green for 6d63ce2."
+      ],
+      "remaining": "Follow-up training regression and Fieldcraft connections.",
       "blockers": [],
       "completionCriteria": "Verify Academy QA against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1773,6 +1851,6 @@
     }
   ],
   "executionStatus": "active",
-  "nextAction": "Build and test the strategy decision board on codex/strategy-first.",
-  "productionCommit": "4b1b49c"
+  "nextAction": "Add scoreboard and objective focus practice, then expand the mode quiz and link the academy to scenario practice and the journal.",
+  "productionCommit": "6d63ce2"
 }

@@ -1,6 +1,12 @@
 ## Current checkpoint
 
-CP05.1 active on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. Next build and test S39 scenario board. Use the explicit Windows runner because default shutdown is unresolved.
+CP05.2 active on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. Release 6d63ce2f2f83ce80e2a8017b3956e693a30a3fad pushed to main for v5.6.0. S39–S45 implemented. S46–S49 and final S50 academy QA remain. No changes to journal storage, weapon data or calculators.
+
+2026-12-19 local evidence • node --check for strategy and worker, 4 production integrity checks and 7 targeted Chromium tests passed. Covered all six decisions, filters, solo switch, keyboard, text alternative, progress after reload, 320/390/768/1440/3440 px, journal navigation, offline restart, academy styles, manual search, relative sector scoring and focused navigation. All three new source URLs opened. No manual screen-reader verification. Explicit server teardown ended normally despite WinError 10054 after browser disconnect. Use the explicit Windows runner because default shutdown is unresolved.
+
+### Strategy release accepted • December 19
+
+Both https://roshanravan.omg.lol/occulta1337/?view=strategies and https://roshanravan.github.io/occulta1337/?view=strategies served 5.6.0. Four live Chromium checks passed including offline. GitHub runs succeeded for quality 50548377049, browser 50548377062, Pages 50548375390 and live smoke 50548377089. Next S46–S49 training. Fieldcraft connections depend on CP04.
 
 ## Saved evidence
 

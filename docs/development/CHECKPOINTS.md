@@ -8,7 +8,7 @@ Owner approved all 185 roadmap items and 112 planned sessions. Execute one bound
 | CP02 | S02–S08 | Training and match journal | Completed |
 | CP03 | S09–S20 | Fieldcraft research and verification | Paused |
 | CP04 | S21–S38 | Fieldcraft database and interface | Pending |
-| CP05 | S39–S50 | Gameplay academy and strategies | Pending |
+| CP05 | S39–S50 | Gameplay academy and strategies | In progress |
 | CP06 | S51–S57 | Map encyclopedia | Pending |
 | CP07 | S58–S70 | Weapon intelligence lab | Pending |
 | CP08 | S71–S78 | Personal loadouts and profile | Pending |
@@ -24,9 +24,9 @@ Owner approved all 185 roadmap items and 112 planned sessions. Execute one bound
 - Defer missing personal screenshots, restricted datasets and unavailable APIs without blocking unrelated work.
 - No paid services or unrelated repository changes.
 - Completion requires applicable tests and documented evidence. Distinguish source commits from verified live deployment.
-- Preferred public address: https://roshanravan.omg.lol/occulta1337/ (v5.5.0 verified 2026-12-16).
+- Preferred public address: https://roshanravan.omg.lol/occulta1337/ (v5.6.0 verified 2026-12-16).
 
 ## Current checkpoint
 
-CP05.1 active on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. Next build and test S39 scenario board. Use the explicit Windows runner because default shutdown is unresolved.
+CP05.2 active on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. S39–S45 implemented at 6d63ce2. Strategy release accepted on both routes. Next S46 training. S50 remains open for academy integration. Use the explicit Windows runner because default shutdown is unresolved.
 
