@@ -63,3 +63,46 @@ test('journal restores a full backup and tracks reviewed goals', async ({page}) 
   await expect(page.locator('#journal-status')).toContainText('File too large')
   await expect(page.locator('#journal-list details')).toHaveCount(1)
 })
+
+test('journal preserves unreadable history and prevents editing it', async ({page})=>{
+  await page.addInitScript(()=>localStorage.setItem('occulta-journal','[invalid'))
+  await page.goto('/occulta1337/?view=strategies#journal')
+  await expect(page.locator('#journal-status')).toContainText('protect existing data')
+  await expect(page.locator('#journal-save')).toBeDisabled()
+  await expect(page.locator('#journal-import')).toBeDisabled()
+  expect(await page.evaluate(()=>localStorage.getItem('occulta-journal'))).toBe('[invalid')
+})
+
+test('journal print view contains only filtered text and preserves the draft on conflict',async({page})=>{
+  await page.goto('/occulta1337/?view=strategies#journal')
+  const map = page.locator('#journal-map')
+  for(const name of ['Cairo','Empire State']){
+    await map.fill(name)
+    await page.fill('#journal-note','<img src=x>')
+    await page.click('#journal-save')
+  }
+  await page.fill('#journal-search','Cairo')
+  await page.evaluate(()=>{
+    const open = window.open.bind(window)
+    window.open = (...args)=>{
+      const child = open(...args)
+      child.print = ()=>child.document.body.dataset.printed = 'yes'
+      return child
+    }
+  })
+  const pending = page.waitForEvent('popup')
+  await page.click('#journal-print')
+  const child = await pending
+  await expect(child.locator('body')).toHaveAttribute('data-printed','yes')
+  await expect(child.locator('body')).toContainText('Cairo')
+  await expect(child.locator('body')).not.toContainText('Empire State')
+  await expect(child.locator('body')).toContainText('<img src=x>')
+  await expect(child.locator('img')).toHaveCount(0)
+  await child.close()
+  await map.fill('Unsaved draft')
+  await page.evaluate(()=>localStorage.setItem('occulta-journal','[]'))
+  await page.click('#journal-save')
+  await expect(page.locator('#journal-status')).toContainText('another tab')
+  await expect(map).toHaveValue('Unsaved draft')
+  expect(await page.evaluate(()=>localStorage.getItem('occulta-journal'))).toBe('[]')
+})
