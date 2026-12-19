@@ -1,12 +1,20 @@
-## Current checkpoint
+## Current checkpoint • CP07.1 • 2026-12-19
 
-CP05.2 active on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. Release 6d63ce2f2f83ce80e2a8017b3956e693a30a3fad pushed to main for v5.6.0. S39–S45 implemented. S46–S49 and final S50 academy QA remain. No changes to journal storage, weapon data or calculators.
+Development branch `codex/strategy-first`. Production main `a73734d` includes release `4e4499f` and a concurrent Gear layout change preserved by fast-forward. The first academy Pages run was cancelled. Superseding Pages 50548722910, browser 50548724051 and quality 50548724102 passed. Academy live smoke 50548695528 and browser 50548695523 passed. Both public strategy URLs returned 5.6.1 and passed topic selection, feedback, missed-answer review and journal navigation. Seven targeted local academy tests passed. S49–S50 still need CP04 Fieldcraft integration.
+
+Branch follow-ups • `6f6f311` adds two passing journal checks covering unreadable storage, concurrent edits and print popup content. Native printing is unverified. `bbee0e6` strengthens identity validation. Four targeted Node checks passed. No new weapon statistics. No reliable quota telemetry. Use bounded checkpoints. Windows managed teardown remains the documented workaround.
+
+S58: check for documented BF6 data access and redistribution terms, then identify an independent patch-matched source for one candidate record. Keep numerical publication disabled pending evidence. If blocked, continue S09 evidence schema.
+
+## Strategy milestone history
+
+CP05.2 on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. Release 6d63ce2f2f83ce80e2a8017b3956e693a30a3fad pushed to main for v5.6.0. S39–S45 implemented. S46–S50 tracked below in the session register. No changes to journal storage, weapon data or calculators.
 
 2026-12-19 local evidence • node --check for strategy and worker, 4 production integrity checks and 7 targeted Chromium tests passed. Covered all six decisions, filters, solo switch, keyboard, text alternative, progress after reload, 320/390/768/1440/3440 px, journal navigation, offline restart, academy styles, manual search, relative sector scoring and focused navigation. All three new source URLs opened. No manual screen-reader verification. Explicit server teardown ended normally despite WinError 10054 after browser disconnect. Use the explicit Windows runner because default shutdown is unresolved.
 
 ### Strategy release accepted • December 19
 
-Both https://roshanravan.omg.lol/occulta1337/?view=strategies and https://roshanravan.github.io/occulta1337/?view=strategies served 5.6.0. Four live Chromium checks passed including offline. GitHub runs succeeded for quality 50548377049, browser 50548377062, Pages 50548375390 and live smoke 50548377089. Next S46–S49 training. Fieldcraft connections depend on CP04.
+Both https://roshanravan.omg.lol/occulta1337/?view=strategies and https://roshanravan.github.io/occulta1337/?view=strategies served 5.6.0. Four live Chromium checks passed including offline. GitHub runs succeeded for quality 50548377049, browser 50548377062, Pages 50548375390 and live smoke 50548377089. Training followed in 5.6.1. Fieldcraft connections depend on CP04.
 
 ## Saved evidence
 

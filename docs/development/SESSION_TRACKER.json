@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S46",
-  "microCheckpoint": "CP05.2",
+  "current": "S58",
+  "microCheckpoint": "CP07.1",
   "sessions": [
     {
       "id": "S01",
@@ -196,12 +196,14 @@
       "research": [],
       "commits": [
         "4b1b49c",
-        "71e8371"
+        "71e8371",
+        "6f6f311"
       ],
       "tests": [
         "56 Node and 51 local Chromium passed, live smoke separately passed",
         "Verified production 4b1b49c on both routes. See DEVELOPMENT_STATUS.md.",
-        "3 targeted Node, 2 local and 4 live browser cases passed"
+        "3 targeted Node, 2 local and 4 live browser cases passed",
+        "2 Chromium tests passed for filtered print popup, malformed history and conflict handling. Native print dialog intercepted."
       ],
       "remaining": "",
       "blockers": [],
@@ -840,14 +842,24 @@
       "id": "S46",
       "checkpoint": "CP05",
       "title": "Gaming psychology",
-      "status": "pending",
+      "status": "completed",
       "objective": "Gaming psychology",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Gaming psychology",
+      "implementation": "Scoreboard fixation, objective focus and session reflection.",
+      "files": [
+        "index.html",
+        "assets/academy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "4e4499f"
+      ],
+      "tests": [
+        "7 local targeted checks, 2 public training checks, browser workflow 50548695523 passed."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Gaming psychology against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -855,14 +867,24 @@
       "id": "S47",
       "checkpoint": "CP05",
       "title": "Quizzes",
-      "status": "pending",
+      "status": "completed",
       "objective": "Quizzes",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Quizzes",
+      "implementation": "Seven questions with topic selection, contextual explanations, missed topics and repeatable sets.",
+      "files": [
+        "index.html",
+        "assets/academy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "4e4499f"
+      ],
+      "tests": [
+        "7 local targeted checks, 2 public training checks, browser workflow 50548695523 passed."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Quizzes against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -870,14 +892,24 @@
       "id": "S48",
       "checkpoint": "CP05",
       "title": "Academy organization",
-      "status": "pending",
+      "status": "completed",
       "objective": "Academy organization",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Academy organization",
+      "implementation": "Connected practice path to compass drills, objective quiz and reflection.",
+      "files": [
+        "index.html",
+        "assets/academy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "4e4499f"
+      ],
+      "tests": [
+        "7 local targeted checks, 2 public training checks, browser workflow 50548695523 passed."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Academy organization against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -885,14 +917,24 @@
       "id": "S49",
       "checkpoint": "CP05",
       "title": "Academy integration",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Academy integration",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Academy integration",
+      "implementation": "Linked academy practice to journal and strategies.",
+      "files": [
+        "index.html",
+        "assets/academy.mjs",
+        "tests/browser/strategy.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "4e4499f"
+      ],
+      "tests": [
+        "7 local targeted checks, 2 public training checks, browser workflow 50548695523 passed."
+      ],
+      "remaining": "Connect to dedicated Fieldcraft entries after CP04.",
       "blockers": [],
       "completionCriteria": "Verify Academy integration against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -909,13 +951,15 @@
       ],
       "research": [],
       "commits": [
-        "6d63ce2"
+        "6d63ce2",
+        "4e4499f"
       ],
       "tests": [
         "7 Chromium, 4 production integrity checks passed",
-        "Four live checks passed across both routes. GitHub Actions all green for 6d63ce2."
+        "Four live checks passed across both routes. GitHub Actions all green for 6d63ce2.",
+        "Academy regression and both live topic flows passed at 5.6.1."
       ],
-      "remaining": "Follow-up training regression and Fieldcraft connections.",
+      "remaining": "Regression check future Fieldcraft links.",
       "blockers": [],
       "completionCriteria": "Verify Academy QA against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1028,14 +1072,22 @@
       "id": "S58",
       "checkpoint": "CP07",
       "title": "Weapon source research",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Weapon source research",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Weapon source research",
+      "implementation": "Initial Sym.gg and simulator provenance review. Shared upstream data.",
+      "files": [
+        "docs/development/RESEARCH_REGISTER.md"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "b7cb32e"
+      ],
+      "tests": [
+        "Five public resource pages accessible. No bulk rights assumed."
+      ],
+      "remaining": "S58: check for documented BF6 data access and redistribution terms, then identify an independent patch-matched source for one candidate record. Keep numerical publication disabled pending evidence. If blocked, continue S09 evidence schema.",
       "blockers": [],
       "completionCriteria": "Verify Weapon source research against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1043,14 +1095,23 @@
       "id": "S59",
       "checkpoint": "CP07",
       "title": "Catalog audit",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Catalog audit",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Catalog audit",
+      "implementation": "Audited 72 records, nine categories. Added strict date, row and pending metadata validation.",
+      "files": [
+        "assets/catalog-audit.mjs",
+        "tests/math.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "bbee0e6"
+      ],
+      "tests": [
+        "4 targeted catalog tests passed."
+      ],
+      "remaining": "Compare identities with a second source before claiming coverage.",
       "blockers": [],
       "completionCriteria": "Verify Catalog audit against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1851,6 +1912,7 @@
     }
   ],
   "executionStatus": "active",
-  "nextAction": "Add scoreboard and objective focus practice, then expand the mode quiz and link the academy to scenario practice and the journal.",
-  "productionCommit": "6d63ce2"
+  "nextAction": "S58: check for documented BF6 data access and redistribution terms, then identify an independent patch-matched source for one candidate record. Keep numerical publication disabled pending evidence. If blocked, continue S09 evidence schema.",
+  "productionCommit": "a73734d",
+  "branch": "codex/strategy-first"
 }

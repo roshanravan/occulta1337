@@ -8,9 +8,9 @@ Owner approved all 185 roadmap items and 112 planned sessions. Execute one bound
 | CP02 | S02–S08 | Training and match journal | Completed |
 | CP03 | S09–S20 | Fieldcraft research and verification | Paused |
 | CP04 | S21–S38 | Fieldcraft database and interface | Pending |
-| CP05 | S39–S50 | Gameplay academy and strategies | In progress |
+| CP05 | S39–S50 | Gameplay academy and strategies | Strategy live, Fieldcraft integration pending |
 | CP06 | S51–S57 | Map encyclopedia | Pending |
-| CP07 | S58–S70 | Weapon intelligence lab | Pending |
+| CP07 | S58–S70 | Weapon intelligence lab | Source audit in progress |
 | CP08 | S71–S78 | Personal loadouts and profile | Pending |
 | CP09 | S79–S86 | PC gaming and hardware | Pending |
 | CP10 | S87–S92 | Legendary Misfits HQ | Pending |
@@ -28,5 +28,6 @@ Owner approved all 185 roadmap items and 112 planned sessions. Execute one bound
 
 ## Current checkpoint
 
-CP05.2 active on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. S39–S45 implemented at 6d63ce2. Strategy release accepted on both routes. Next S46 training. S50 remains open for academy integration. Use the explicit Windows runner because default shutdown is unresolved.
+CP07.1 on codex/strategy-first. Strategy and academy v5.6.1 verified. Journal regression checks saved. See DEVELOPMENT_STATUS.md for release and test commits.
 
+S58: check for documented BF6 data access and redistribution terms, then identify an independent patch-matched source for one candidate record. Keep numerical publication disabled pending evidence. If blocked, continue S09 evidence schema.

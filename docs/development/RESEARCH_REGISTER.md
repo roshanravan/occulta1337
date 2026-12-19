@@ -80,3 +80,11 @@ Future data integration requirements:
 ## CP05 • 2026-12-19
 
 [EA launch map guide](https://www.ea.com/games/battlefield/battlefield-6/news/maps) describes Siege of Cairo and Empire State. Launch context only. The board uses invented flag states, not actual layouts. Use the previously reviewed EA mode and class sources above. ELR-40 and M277 are owner history, not verified current availability.
+
+## Source review • 2026-12-19
+
+EA Help mode guide above confirms consecutive Breakthrough sectors and Rush M-COM interactions. The training advice is editorial.
+
+Opened all five CP07 URLs above. The Sym.gg legacy views exposed navigation, insufficient to establish a versioned dataset or rights. [Dr. Smiley Henry’s simulator README](https://github.com/DrSmileyHenry/Dr.-Smiley-Henry-BF6-ADS-Spread-Simulator) attributes values to Sym.gg. The simulator is useful for understanding moving and stationary comparisons but shares upstream data. Neither serves as independent corroboration of the other. Access to a public page does not establish redistribution rights. No code or numerical tables imported.
+
+Local catalog inspection found 72 identities across nine categories with a single identity source and date (2026-12-08). All patch, numerical source and statistics fields remain null. No claim of completeness.
