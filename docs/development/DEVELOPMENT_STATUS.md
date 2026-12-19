@@ -1,8 +1,6 @@
-# Temporary hold • CP02.8 • 2026-12-16 Eastern
+## Current checkpoint
 
-Recovery branch `codex/occulta1337-hold-cp02`. No automatic restart. All 185 requirements, 112 sessions and 12 checkpoints remain authorized.
-
-On RESUME OCCULTA1337, integrate the checkpoint branch into main after checking for divergence, then resume S09 by defining the Fieldcraft evidence schema from RESEARCH_REGISTER.md and entering the two EA sources already reviewed.
+CP05.1 active on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. Next build and test S39 scenario board. Use the explicit Windows runner because default shutdown is unresolved.
 
 ## Saved evidence
 

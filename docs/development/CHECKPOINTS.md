@@ -28,6 +28,5 @@ Owner approved all 185 roadmap items and 112 planned sessions. Execute one bound
 
 ## Current checkpoint
 
-CP02.8 is on temporary hold at owner request. S01–S08 complete. Production v5.5.0 verified at 4b1b49c. Recovery branch `codex/occulta1337-hold-cp02` includes test follow-up 71e8371 and partial research notes. See DEVELOPMENT_STATUS.md for evidence and Windows teardown workaround.
+CP05.1 active on codex/strategy-first, merged 75ea786 and ba56092 at 1817bb1. Strategy first. S09 deferred. Next build and test S39 scenario board. Use the explicit Windows runner because default shutdown is unresolved.
 
-On RESUME OCCULTA1337, integrate the checkpoint branch into main after checking for divergence, then resume S09 by defining the Fieldcraft evidence schema from RESEARCH_REGISTER.md and entering the two EA sources already reviewed.

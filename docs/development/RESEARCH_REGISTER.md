@@ -16,3 +16,67 @@ Record each claim with its game, mode, platform if relevant, build if known, URL
 ### Independent research request for Gemini
 
 Compare BF6 objective and squad interface tips in official EA guides and dated patch notes against original Reddit, Steam and creator reports. Return JSON records with claim, URL, publication date, platform, build, mode, timestamp for video, evidence type, conflicting evidence and reproduction steps. Reject undated numerical assertions and distinguish older titles from BF6. Flag unresolved differences for playtesting.
+
+## CP07 • owner-supplied leads, 2026-12-19
+
+Deferred. No license, API or accuracy assumptions. Simulator link already credited on main at ba56092.
+
+Treat Sym.gg as a primary reference and potential
+data source for future Battlefield 6 research:
+
+https://sym.gg/
+
+Relevant research resources:
+
+https://sym.gg/legacy/index.html?game=bf6&page=charts
+
+https://sym.gg/legacy/index.html?game=bf6&page=comparison
+
+https://sym.gg/games/bf6/weapon-mechanics
+
+Also preserve and reference:
+
+BF6 ADS Spread Simulator by Dr. Smiley Henry:
+
+https://drsmileyhenry.github.io/Dr.-Smiley-Henry-BF6-ADS-Spread-Simulator/
+
+Investigate these resources during the appropriate
+future Weapon Intelligence Lab checkpoint.
+
+Potential research categories:
+
+- Weapon damage profiles.
+- Distance-dependent TTK.
+- Bullets to kill.
+- ADS spread.
+- Hip-fire spread.
+- Spread accumulation and decay.
+- Movement accuracy penalties.
+- Recoil magnitude, direction and recovery.
+- Attachment modifiers and tier mechanics.
+- Projectile velocity.
+- Weapon handling.
+- Reload and ADS timing.
+- Burst and automatic fire mechanics.
+- Game balancing and patch history.
+- Weapon comparison methodology.
+
+Future data integration requirements:
+
+- Investigate publicly available datasets and APIs.
+- Identify applicable licenses and redistribution rights.
+- Respect website access restrictions and terms.
+- Obtain permission where required.
+- Preserve source attribution.
+- Record game patch versions and source dates.
+- Cross-reference numerical data.
+- Document units and calculation assumptions.
+- Maintain a normalized, patch-versioned data structure.
+- Never fabricate missing weapon statistics.
+- Develop original calculators and visualizations.
+- Do not copy proprietary source code or interfaces.
+
+
+## CP05 • 2026-12-19
+
+[EA launch map guide](https://www.ea.com/games/battlefield/battlefield-6/news/maps) describes Siege of Cairo and Empire State. Launch context only. The board uses invented flag states, not actual layouts. Use the previously reviewed EA mode and class sources above. ELR-40 and M277 are owner history, not verified current availability.

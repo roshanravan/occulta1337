@@ -1,3 +1,14 @@
+# Execution order • 2026-12-19
+
+P0: Checkpoint recovery and repository integrity.
+P1: Complete the My Strategies section.
+P2: Complete tactical training and gameplay guides.
+P3: Resume journal implementation.
+P4: Weapon Intelligence Lab and data research.
+P5: Continue remaining approved v6 requirements.
+
+CP07 research queue — Sym.gg charts, comparison and mechanics plus the credited Dr. Smiley Henry simulator. See RESEARCH_REGISTER.md for URLs and data conditions. Start after My Strategies passes production acceptance.
+
 # Roadmap to v6
 
 Use APPROVED_SCOPE.md for acceptance requirements and SESSION_TRACKER.json for execution evidence.
