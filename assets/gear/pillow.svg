@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="800" height="600">
+<defs>
+<linearGradient id="steel" x2=".38" y2="1"><stop stop-color="#748592"/><stop offset=".35" stop-color="#384957"/><stop offset="1" stop-color="#16222b"/></linearGradient>
+<linearGradient id="panel" x2="1" y2=".4"><stop stop-color="#172e46"/><stop offset=".53" stop-color="#539ab6"/><stop offset="1" stop-color="#ef9459"/></linearGradient>
+<pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#25323d"/><circle cx="2" cy="2" r="1.4" fill="#081216"/></pattern>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#42505a"/></pattern>
+</defs>
+<rect width="400" height="300" fill="#101921"/><rect width="400" height="300" fill="url(#dots)"/>
+<path stroke="#526a79" fill="none" d="M20 40V20H40M360 20H380V40M20 260V280H40M360 280H380V260"/>
+<ellipse cx="200" cy="254" rx="130" ry="9" fill="#070f17" opacity=".7"/>
+<g stroke="#94aab6" stroke-linejoin="round" stroke-width="1.3" transform=""><path d="M104 61Q200 91 296 61C314 85 281 142 318 212Q312 251 237 230H163Q88 251 82 212C119 142 86 85 104 61Z" fill="url(#mesh)"/><path d="M138 87Q158 136 118 207Q200 180 282 207Q242 136 262 87Q200 117 138 87Z" fill="url(#steel)"/><path d="M151 92Q200 193 249 92" fill="none"/></g></svg>

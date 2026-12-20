@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.9.0 — Equipment gallery and historical loadouts
+
+All 23 equipment cards now use local media with enlargement, source attribution and offline support. The Xbox One reference photo is public domain. The other 22 visuals are labeled illustrations. Compare two archived configurations, save favorites and view previously reported mastery separately from live stats.
+
 ## 5.8.0 — Map practice
 
 Filter the 20-map catalog by vehicle references and documented combat-zone modes. Open related Fieldcraft drills from each map. Added season sources for seven maps and corrected three missing season assignments.

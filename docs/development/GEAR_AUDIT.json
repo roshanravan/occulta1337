@@ -1,0 +1,166 @@
+{
+  "checked": "2026-12-20",
+  "items": [
+    {
+      "model": "PowerSpec G913",
+      "previous": "https://adimages.microcenter.com/images_specs_pc_g913.png",
+      "asset": "assets/gear/tower.svg",
+      "source": "https://powerspec.com/product/700439",
+      "assessment": "Micro Center image returned 403. Manufacturer identifies the G913. No reuse grant verified."
+    },
+    {
+      "model": "PNY GeForce RTX 5080",
+      "previous": "https://api.pcmix.com/uploads/pny-geforce-rtx-5080-triple-fan-16gb-gddr7-reflex-2-rtx-ai-dlss4-vcg508016tfxpb1.webp",
+      "asset": "assets/gear/gpu.svg",
+      "source": "https://www.pny.com/geforce-rtx-5080-models",
+      "assessment": "PCMix image showed a particular triple-fan retail variant. Exact board SKU unconfirmed."
+    },
+    {
+      "model": "MSI MAG X870E TOMAHAWK WIFI",
+      "previous": "https://storage-asset.msi.com/global/picture/image/feature/mb/X870/mag-x870e-tomahawk-wifi/msi-x870e-tomahawk-wifi-with-msi-components.png",
+      "asset": "assets/gear/board.svg",
+      "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-WIFI/Specification",
+      "assessment": "MSI image included a whole component bundle. No standalone reproduction grant verified."
+    },
+    {
+      "model": "2 TB internal SSD",
+      "previous": "category icon",
+      "asset": "assets/gear/ssd.svg",
+      "source": null,
+      "assessment": "Capacity known. Model, vendor and form factor unconfirmed."
+    },
+    {
+      "model": "Crucial P3 4 TB",
+      "previous": "category icon",
+      "asset": "assets/gear/p3.svg",
+      "source": "https://www.scan.co.uk/products/4tb-crucial-p3-m2-22x80-pcie-30-x4-nvme-ssd-3d-nand-3500mb-s-read-3000mb-s-write",
+      "assessment": "Retailer CT4000P3SSD8 reference only. No photo reuse grant verified."
+    },
+    {
+      "model": "SABRENT Rocket Q 8 TB",
+      "previous": "category icon",
+      "asset": "assets/gear/rocket.svg",
+      "source": "https://sabrent.com/products/sb-rktq-8tb",
+      "assessment": "Sabrent product reference. No photo reuse grant verified."
+    },
+    {
+      "model": "ASUS TUF Gaming A1",
+      "previous": "category icon",
+      "asset": "assets/gear/tuf.svg",
+      "source": "https://www.asus.com/motherboards-components/data-storage/tuf-gaming/tuf-gaming-a1/",
+      "assessment": "ASUS product reference. No photo reuse grant verified."
+    },
+    {
+      "model": "WD My Cloud Home 4 TB",
+      "previous": "category icon",
+      "asset": "assets/gear/cloud.svg",
+      "source": "https://www.westerndigital.com/products/cloud-storage/wd-my-cloud-home",
+      "assessment": "WD product family. No photo reuse grant verified."
+    },
+    {
+      "model": "ASUS ROG Swift PG32UCDM",
+      "previous": "https://press.asus.com/assets/w_1200%2Ch_630/2c7d3286-d717-426c-8137-af1592bbd873/ROG%20Swift%20OLED%20PG32UCDM%20_%20front%20%281%29.png",
+      "asset": "assets/gear/display.svg",
+      "source": "https://rog.asus.com/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm/",
+      "assessment": "Old ASUS image showed a monitor but the URL did not identify the revision. No reuse grant verified."
+    },
+    {
+      "model": "ROG Falchion Ace 75 HE",
+      "previous": "https://dlcdnwebimgs.asus.com/files/media/9eb69219-b891-4995-ab27-74733b5ed08c/v1/img/pd/hfx/rog-falchion-ace-75-he.png",
+      "asset": "assets/gear/keyboard.svg",
+      "source": "https://rog.asus.com/keyboards/keyboards/aura-rgb/rog-falchion-ace-75-he/",
+      "assessment": "Old ASUS press image included two colorways. Owner color unconfirmed. No reuse grant verified."
+    },
+    {
+      "model": "Razer Viper V4 Pro",
+      "previous": "category icon",
+      "asset": "assets/gear/mouse.svg",
+      "source": "https://www.razer.com/gaming-mice/razer-viper-v4-pro",
+      "assessment": "Razer product reference. No photo reuse grant verified."
+    },
+    {
+      "model": "Razer Sphex V3 Large",
+      "previous": "category icon",
+      "asset": "assets/gear/mat.svg",
+      "source": "https://www.razer.com/gaming-mouse-mats/razer-sphex-v3",
+      "assessment": "Razer product reference. No photo reuse grant verified."
+    },
+    {
+      "model": "Beyerdynamic MMX 330 PRO",
+      "previous": "https://img.audiomania.ru/pics/goods/original/b/beyerdynamic_mmx_330_pro1.jpg",
+      "asset": "assets/gear/mmx.svg",
+      "source": "https://north-america.beyerdynamic.com/p/mmx-330-pro",
+      "assessment": "Audiomania retailer image. No photo reuse grant verified."
+    },
+    {
+      "model": "Razer Kraken V4",
+      "previous": "https://www.awd-it.co.uk/media/catalog/product/r/a/raz-073-sep_05.jpg",
+      "asset": "assets/gear/kraken.svg",
+      "source": "https://www.razer.com/gaming-headsets/razer-kraken-v4",
+      "assessment": "AWD-IT URL returned JPEG but failed to display in Chromium. Exact variant unverified."
+    },
+    {
+      "model": "GameSir G7 HE",
+      "previous": "https://cdn.idealo.com/folder/Product/204735/3/204735397/s2_produktbild_max/gamesir-g7-he-weiss.jpg",
+      "asset": "assets/gear/gamesir.svg",
+      "source": "https://gamesir.com/products/gamesir-g7-he-xbox-controller/buy",
+      "assessment": "Idealo image showed white controller. Exact color unconfirmed. No reuse grant verified."
+    },
+    {
+      "model": "Xbox One Controller",
+      "previous": "category icon",
+      "asset": "assets/gear/xbox-one.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-controller.jpg",
+      "assessment": "Public domain by Evan-Amos. Xbox One family reference, not a claim about the owner's color or revision."
+    },
+    {
+      "model": "Elgato Stream Deck Pedal",
+      "previous": "category icon",
+      "asset": "assets/gear/pedal.svg",
+      "source": "https://www.elgato.com/us/en/p/stream-deck-pedal",
+      "assessment": "Elgato product reference. No photo reuse grant verified."
+    },
+    {
+      "model": "Huuger 6-Drawer RGB Gaming Desk",
+      "previous": "category icon",
+      "asset": "assets/gear/desk.svg",
+      "source": null,
+      "assessment": "Huuger offers several sizes and finishes. Exact SKU missing."
+    },
+    {
+      "model": "La-Z-Boy Manager’s Chair",
+      "previous": "category icon",
+      "asset": "assets/gear/chair.svg",
+      "source": null,
+      "assessment": "La-Z-Boy model number and upholstery unknown."
+    },
+    {
+      "model": "QυτοOL Lumbar Support Pillow",
+      "previous": "category icon",
+      "asset": "assets/gear/pillow.svg",
+      "source": null,
+      "assessment": "Exact brand spelling and variant unconfirmed."
+    },
+    {
+      "model": "Memory-foam gel wrist rests",
+      "previous": "category icon",
+      "asset": "assets/gear/rests.svg",
+      "source": null,
+      "assessment": "No brand, size or model provided."
+    },
+    {
+      "model": "Coca-Cola 4L Retro Mini Fridge",
+      "previous": "category icon",
+      "asset": "assets/gear/fridge.svg",
+      "source": null,
+      "assessment": "Multiple licensed 4 L designs exist. Brand artwork and model unconfirmed."
+    },
+    {
+      "model": "Star Wars Count Dooku curved-hilt lightsaber",
+      "previous": "category icon",
+      "asset": "assets/gear/hilt.svg",
+      "source": "https://www.starwars.com/databank/count-dookus-lightsaber",
+      "assessment": "Design background only. Replica maker and edition unknown."
+    }
+  ]
+}
