@@ -103,3 +103,17 @@ Local catalog inspection found 72 identities across nine categories with a singl
 [Vehicle deployment discussion](https://www.reddit.com/r/Battlefield6/comments/1ouy19h) reports different results by vehicle and squad membership. Replies disagree about settings and include no controlled build-matched reproduction. The EA guide supports checking seats, not a universal deployment entitlement. For S12 compare identical vehicle, map, mode, available seats and squad membership in the same build. Record actual deploy-screen eligibility.
 
 [Revive discussion](https://www.reddit.com/r/Battlefield6/comments/1tjr3tk/question_concerning_revives/) could not be read. No advice inferred from its title. S11 needs a dated PC account with build, interaction bindings and observed outcome.
+
+## December 20 • S11–S15 and S58 follow-up
+
+- [Steam discussion, October 28–29, 2025](https://steamcommunity.com/app/2807960/discussions/0/599667545349609362/) describes unexpected kit pickup and drag interaction on PC. Replies suggest binding conflicts. [EA new player guide](https://www.ea.com/games/battlefield/battlefield-6/news/new-player-guide-to-battlefield-6) describes the displayed interaction prompt. No matching current build or controlled reproduction. Avoid publishing a universal key or settings fix.
+- [Additional player reports on vehicle access](https://www.reddit.com/r/Battlefield6/comments/1sroevx/joining_vehicles_of_other_squads/) suggest non-squad IFV access, with differing experience across vehicles. Uncontrolled map and playlist, no verified build. No change to the existing seat guidance.
+- [Revive video lead](https://www.youtube.com/watch?v=HajTLY010ZY) identified through search only. No timed observation, transcript or version verification. S13 and S14 remain open.
+- [BF6 Weapon Analyzer](https://raymdl.github.io/BF6-Weapon-Analyzer/) reports Frosty 2.1.3.0 and a Sym.gg baseline of 1.4.2.0. Neither matches the AK4D 1.3.3.0 patch. Sym.gg charts and mechanics pages yielded no explicit permission for bulk redistribution. No third-party data ingested. A repository software license alone does not establish permission for third-party data.
+
+## December 20 • CP06
+
+- [EA Season 1 preview](https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-season-1-roadmap-preview) supports Blackwell Fields and Eastwood release season, combat sizes and vehicle references.
+- [EA update 1.2.1.0](https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-2-1-0) identifies Contaminated, ground vehicles and helicopters.
+- [EA Season 2 roadmap](https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-and-redsec-season-2-roadmap-everything-you-need-to-know) supports Hagental Base. [EA Season 5 roadmap](https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-season-5-roadmap) supports Vegas Strip, Area 51 and European Casino. Infantry focus alone does not establish exclusion of vehicles.
+- The mode selector uses named launch zones with explicitly documented modes. No inference about current playlists or unnamed layouts.

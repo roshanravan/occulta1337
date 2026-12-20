@@ -1,0 +1,35 @@
+import {test,expect} from '@playwright/test'
+
+test('historical comparison and local favorites preserve filters',async({page})=>{
+  const errors=[]
+  page.on('pageerror',e=>errors.push(e.message))
+  await page.goto('/occulta1337/?view=profile#loadouts')
+  const star=page.getByRole('button',{name:/Favorite ELR/})
+  await star.click()
+  await page.reload()
+  await expect(star).toHaveAttribute('aria-pressed','true')
+  await page.click('#archive-only')
+  await expect(page.locator('#loadout-count')).toHaveText('1 / 4 class cards')
+  await page.selectOption('#loadout-class','Engineer')
+  await expect(page.locator('#loadout-count')).toHaveText('0 / 4 class cards')
+  await page.click('#loadout-clear')
+  await page.getByRole('button',{name:/Compare ELR/}).press('Enter')
+  await page.getByRole('button',{name:/Compare PW5A3/}).click()
+  const table=page.locator('#archive-compare table')
+  await expect(table.getByRole('columnheader')).toHaveCount(3)
+  await expect(table).toContainText('Previously reported level 165')
+  await expect(table).toContainText('Previously mastered')
+  await expect(table).toContainText('Not recorded')
+  for(const width of [320,390,768,1440,3440]){
+    await page.setViewportSize({width,height:820})
+    expect(await table.evaluate(t=>t.getBoundingClientRect().right<=innerWidth+1 && t.scrollWidth<=t.clientWidth+2),String(width)).toBe(true)
+  }
+  await page.getByText('Clear comparison',{exact:true}).click()
+  await expect(table).toHaveCount(0)
+  await expect(star).toHaveAttribute('aria-pressed','true')
+  await page.click('#archive-only')
+  await star.click()
+  await expect(page.locator('#archive-only')).toBeFocused()
+  await expect(page.locator('#loadout-count')).toHaveText('0 / 4 class cards')
+  expect(errors).toEqual([])
+})

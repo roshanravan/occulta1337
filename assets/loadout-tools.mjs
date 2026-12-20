@@ -1,0 +1,134 @@
+const el = id => document.getElementById('archive-' + id)
+const key = 'occulta-loadout-favorites-v1'
+
+function value(data) {
+  if (!Array.isArray(data)) return data || 'Not recorded'
+  return data.map(item => typeof item === 'string' ? item :
+    Object.entries(item).map(([k,v])=>k+' '+v).join(' · ')).join(', ') || 'Not recorded'
+}
+
+function compare(selected) {
+  const panel = el('compare')
+  panel.replaceChildren()
+  if (!selected.size) return
+  const table = document.createElement('table')
+  table.createCaption().textContent = selected.size===1 ? 'Select another setup to compare' : 'Archived configurations'
+  const add = (tag,row,text,scope) => {
+    const cell = document.createElement(tag)
+    if (scope) cell.scope = scope
+    cell.textContent = text
+    row.append(cell)
+  }
+  const header = table.createTHead().insertRow()
+  add('th',header,'Setup','col')
+  for (const item of selected.values()) add('th',header,item.name,'col')
+  const body = table.createTBody()
+  for (const [field,label] of Object.entries({
+    role:'Class',primary:'Primary',secondary:'Secondary',gadgets:'Gadgets',attachments:'Attachments',
+    displayedStats:'Recorded stats',mastery:'Mastery history',captureDate:'Captured',notes:'Play style'
+  })) {
+    const row=body.insertRow()
+    add('th',row,label,'row')
+    for(const item of selected.values()) add('td',row,value(item[field]))
+  }
+  const clear=document.createElement('button')
+  clear.textContent='Clear comparison'
+  clear.onclick=()=>{
+    selected.clear()
+    document.querySelectorAll('#loadouts [data-compare]').forEach(b=>b.setAttribute('aria-pressed','false'))
+    panel.replaceChildren()
+    el('status').textContent='Comparison cleared.'
+    el('only').focus()
+  }
+  panel.append(table,clear)
+}
+
+export function enableArchive(classes,grid,render) {
+  const favorites = new Set()
+  const selected = new Map()
+  let writable = true
+  try {
+    const stored=JSON.parse(localStorage.getItem(key) ?? '[]')
+    if (!Array.isArray(stored) || !stored.every(id=>typeof id==='string')) throw Error()
+    stored.forEach(id=>favorites.add(id))
+  } catch { writable=false }
+  const only=el('only')
+  const entries=[]
+  function update() {
+    render()
+    const filtered=only.getAttribute('aria-pressed')==='true'
+    for (const {card,details,id,star} of entries) {
+      star.setAttribute('aria-pressed',String(favorites.has(id)))
+      details.hidden=filtered && !favorites.has(id)
+    }
+    for(const card of grid.children) {
+      if (filtered && !entries.some(x=>x.card===card && !x.details.hidden)) card.hidden=true
+    }
+    document.getElementById('loadout-count').textContent =
+      [...grid.children].filter(c=>!c.hidden).length+' / '+grid.children.length+' class cards'
+    el('status').textContent=entries.filter(e=>favorites.has(e.id)).length+' favorites • '+selected.size+
+      ' of 2 selected'+(writable?'':' • Favorites available for this tab only.')
+  }
+  classes.forEach((group,index)=>{
+    const card=grid.children[index]
+    const panels=card.querySelectorAll('details')
+    group.configs.forEach((item,i)=>{
+      const id=item.id || group.class+'/'+item.name
+      const details=panels[i]
+      const bar=document.createElement('div')
+      bar.className='hq-controls'
+      const button = label=>{
+        const b=document.createElement('button')
+        b.type='button'
+        b.textContent=label
+        b.setAttribute('aria-label',label+' '+item.primary)
+        b.setAttribute('aria-pressed','false')
+        bar.append(b)
+        return b
+      }
+      const star=button('Favorite')
+      const toggle=button('Compare')
+      toggle.dataset.compare=id
+      entries.push({card,details,id,star})
+      star.onclick=()=>{
+        if(favorites.has(id)) favorites.delete(id)
+        else favorites.add(id)
+        if(writable) {
+          try { localStorage.setItem(key,JSON.stringify([...favorites])) }
+          catch { writable=false }
+        }
+        update()
+        if(details.hidden) only.focus()
+      }
+      toggle.onclick=()=>{
+        if(selected.has(id)) selected.delete(id)
+        else if(selected.size<2) selected.set(id,{...item,role:group.class})
+        else {
+          el('status').textContent='Remove a setup before adding another.'
+          return
+        }
+        toggle.setAttribute('aria-pressed',String(selected.has(id)))
+        compare(selected)
+        update()
+      }
+      if(item.mastery) {
+        const note=document.createElement('p')
+        note.textContent='Historical mastery — '+item.mastery
+        details.append(note)
+      }
+      details.append(bar)
+    })
+  })
+  only.onclick=()=>{
+    only.setAttribute('aria-pressed',String(only.getAttribute('aria-pressed')!=='true'))
+    update()
+  }
+  document.getElementById('loadout-search').addEventListener('input',update)
+  document.getElementById('loadout-class').addEventListener('change',update)
+  document.getElementById('loadout-clear').addEventListener('click',()=>{
+    only.setAttribute('aria-pressed','false')
+    update()
+  })
+  el('tools').hidden=false
+  update()
+}
