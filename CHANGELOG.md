@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.8.0 — Map practice
+
+Filter the 20-map catalog by vehicle references and documented combat-zone modes. Open related Fieldcraft drills from each map. Added season sources for seven maps and corrected three missing season assignments.
+
 ## 5.7.1 — Vehicle practice
 
 Two new Fieldcraft cards cover tank and IFV seat selection and helicopter roles. Each links to a related decision drill.

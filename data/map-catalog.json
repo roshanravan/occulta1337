@@ -25,7 +25,9 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-season-5-roadmap",
+      "reviewed": "2026-12-20"
     },
     {
       "name": "Vegas Strip",
@@ -58,7 +60,9 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-season-5-roadmap",
+      "reviewed": "2026-12-20"
     },
     {
       "name": "Area 51",
@@ -87,7 +91,9 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-season-5-roadmap",
+      "reviewed": "2026-12-20"
     },
     {
       "name": "Blackwell Fields",
@@ -99,8 +105,11 @@
       "overhead": null,
       "environment": "Military facilities and scattered rural homes",
       "gameplay": "Large-scale",
-      "vehicles": null,
-      "modeCoverage": null,
+      "vehicles": [
+        "Ground vehicles",
+        "Air vehicles"
+      ],
+      "modeCoverage": "All combat sizes at introduction. Individual modes and layouts not verified.",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "revision": {
         "description": "December 2026: more cover, revised routes and adjusted Breakthrough capture areas.",
@@ -115,7 +124,12 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "season": 1,
+      "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-season-1-roadmap-preview",
+      "vehicleSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-season-1-roadmap-preview",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-season-1-roadmap-preview",
+      "reviewed": "2026-12-20"
     },
     {
       "name": "New Sobek City",
@@ -276,8 +290,11 @@
       "overhead": null,
       "environment": "Rocky mountainside and German airbase",
       "gameplay": "Large-scale",
-      "vehicles": null,
-      "modeCoverage": null,
+      "vehicles": [
+        "Ground vehicles",
+        "Helicopters"
+      ],
+      "modeCoverage": "All combat sizes at introduction. Individual modes and layouts not verified.",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
       "practice": {
@@ -288,7 +305,12 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "season": 2,
+      "seasonSource": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-2-1-0",
+      "vehicleSource": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-2-1-0",
+      "modeSource": "https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-2-1-0",
+      "reviewed": "2026-12-20"
     },
     {
       "name": "Eastwood",
@@ -300,8 +322,11 @@
       "overhead": null,
       "environment": "Suburban villas, pools and golf courses",
       "gameplay": "Mixed distances",
-      "vehicles": null,
-      "modeCoverage": null,
+      "vehicles": [
+        "Ground vehicles",
+        "Helicopters"
+      ],
+      "modeCoverage": "All combat sizes at introduction. Individual modes and layouts not verified.",
       "profileSource": "https://www.ea.com/games/battlefield/battlefield-6/features/maps",
       "playNotes": "Compare class choices by objective score, squad support and match enjoyment; adjust to the selected game mode.",
       "practice": {
@@ -312,7 +337,12 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "season": 1,
+      "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-season-1-roadmap-preview",
+      "vehicleSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-season-1-roadmap-preview",
+      "modeSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-season-1-roadmap-preview",
+      "reviewed": "2026-12-20"
     },
     {
       "name": "Siege of Cairo",
@@ -630,7 +660,9 @@
           "Match result"
         ],
         "sourceType": "Editorial gameplay practice, not official map statistics"
-      }
+      },
+      "seasonSource": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-and-redsec-season-2-roadmap-everything-you-need-to-know",
+      "reviewed": "2026-12-20"
     }
   ],
   "redsec": [
