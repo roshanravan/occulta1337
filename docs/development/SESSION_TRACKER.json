@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S11",
-  "microCheckpoint": "CP04.2",
+  "current": "S84",
+  "microCheckpoint": "CP09.2",
   "sessions": [
     {
       "id": "S01",
@@ -263,16 +263,19 @@
       "title": "Reddit infantry",
       "status": "in_progress",
       "objective": "Reddit infantry",
-      "implementation": "Reviewed a community damage test as a provenance example. Revive discussion access was limited.",
+      "implementation": "Reviewed a community damage test as a provenance example. Revive discussion access was limited. PC revive interaction report found on Steam, with no current build verification.",
       "files": [
         "docs/development/RESEARCH_REGISTER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • community notes"
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
       ],
-      "commits": [],
+      "commits": [
+        "abd9770"
+      ],
       "tests": [
-        "Checked source limitations against the EA guides. No reproduction or patch match claimed."
+        "Checked source limitations against the EA guides. No reproduction or patch match claimed.",
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
       ],
       "remaining": "S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.",
       "blockers": [],
@@ -284,16 +287,19 @@
       "title": "Reddit vehicles",
       "status": "in_progress",
       "objective": "Reddit vehicles",
-      "implementation": "Reviewed non-squad vehicle spawning discussion. Unverified and conflicting claims excluded.",
+      "implementation": "Reviewed non-squad vehicle spawning discussion. Unverified and conflicting claims excluded. Reviewed a second account of non-squad IFV access. Build and seat conditions unconfirmed.",
       "files": [
         "docs/development/RESEARCH_REGISTER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • community notes"
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
       ],
-      "commits": [],
+      "commits": [
+        "abd9770"
+      ],
       "tests": [
-        "Checked source limitations against the EA guides. No reproduction or patch match claimed."
+        "Checked source limitations against the EA guides. No reproduction or patch match claimed.",
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
       ],
       "remaining": "S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.",
       "blockers": [],
@@ -303,13 +309,21 @@
       "id": "S13",
       "checkpoint": "CP03",
       "title": "YouTube infantry",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "YouTube infantry",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
+      "implementation": " Identified a revive video lead. No transcript or timestamp claim.",
+      "files": [
+        "docs/development/RESEARCH_REGISTER.md"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
+      ],
+      "commits": [
+        "abd9770"
+      ],
+      "tests": [
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
+      ],
       "remaining": "YouTube infantry",
       "blockers": [],
       "completionCriteria": "Verify YouTube infantry against CP03 in APPROVED_SCOPE.md and record evidence."
@@ -333,13 +347,21 @@
       "id": "S15",
       "checkpoint": "CP03",
       "title": "Steam and communities",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Steam and communities",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
+      "implementation": " Reviewed October 2025 Steam discussion about overlapping key bindings.",
+      "files": [
+        "docs/development/RESEARCH_REGISTER.md"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
+      ],
+      "commits": [
+        "abd9770"
+      ],
+      "tests": [
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
+      ],
       "remaining": "Steam and communities",
       "blockers": [],
       "completionCriteria": "Verify Steam and communities against CP03 in APPROVED_SCOPE.md and record evidence."
@@ -1293,14 +1315,25 @@
       "id": "S51",
       "checkpoint": "CP06",
       "title": "Map audit",
-      "status": "pending",
+      "status": "completed",
       "objective": "Map audit",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Map audit",
+      "implementation": "Audited all 20 entries and filled seven missing season links.",
+      "files": [
+        "data/map-catalog.json",
+        "assets/maps.mjs",
+        "tests/map-evidence.test.mjs",
+        "tests/browser/maps-evidence.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "1074dd8"
+      ],
+      "tests": [
+        "Five Node checks, five local browser cases and two public checks passed."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Map audit against CP06 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1308,14 +1341,25 @@
       "id": "S52",
       "checkpoint": "CP06",
       "title": "Zones and modes",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Zones and modes",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Zones and modes",
+      "implementation": "Added named combat zone filters and linked sourced zones to map cards.",
+      "files": [
+        "data/map-catalog.json",
+        "assets/maps.mjs",
+        "tests/map-evidence.test.mjs",
+        "tests/browser/maps-evidence.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "1074dd8"
+      ],
+      "tests": [
+        "Five Node checks, five local browser cases and two public checks passed."
+      ],
+      "remaining": "13 launch zone names and current playlist coverage unresolved.",
       "blockers": [],
       "completionCriteria": "Verify Zones and modes against CP06 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1323,14 +1367,25 @@
       "id": "S53",
       "checkpoint": "CP06",
       "title": "Vehicles",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Vehicles",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Vehicles",
+      "implementation": "Added vehicle group filters and three sourced map updates.",
+      "files": [
+        "data/map-catalog.json",
+        "assets/maps.mjs",
+        "tests/map-evidence.test.mjs",
+        "tests/browser/maps-evidence.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "1074dd8"
+      ],
+      "tests": [
+        "Five Node checks, five local browser cases and two public checks passed."
+      ],
+      "remaining": "Verify remaining unspecified records by mode.",
       "blockers": [],
       "completionCriteria": "Verify Vehicles against CP06 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1368,14 +1423,25 @@
       "id": "S56",
       "checkpoint": "CP06",
       "title": "Map knowledge",
-      "status": "pending",
+      "status": "completed",
       "objective": "Map knowledge",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Map knowledge",
+      "implementation": "Connected all map cards with relevant Fieldcraft practice links.",
+      "files": [
+        "data/map-catalog.json",
+        "assets/maps.mjs",
+        "tests/map-evidence.test.mjs",
+        "tests/browser/maps-evidence.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "1074dd8"
+      ],
+      "tests": [
+        "Five Node checks, five local browser cases and two public checks passed."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Map knowledge against CP06 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1383,14 +1449,25 @@
       "id": "S57",
       "checkpoint": "CP06",
       "title": "Map QA",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Map QA",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Map QA",
+      "implementation": "Tested filters, personal notes, layout links, reset and responsive navigation.",
+      "files": [
+        "data/map-catalog.json",
+        "assets/maps.mjs",
+        "tests/map-evidence.test.mjs",
+        "tests/browser/maps-evidence.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "1074dd8"
+      ],
+      "tests": [
+        "Five Node checks, five local browser cases and two public checks passed."
+      ],
+      "remaining": "Retest missing images and layouts when evidence arrives.",
       "blockers": [],
       "completionCriteria": "Verify Map QA against CP06 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1400,20 +1477,22 @@
       "title": "Weapon source research",
       "status": "in_progress",
       "objective": "Weapon source research",
-      "implementation": "Identified an AK4D historical patch candidate. Confirmed the secondary balance log transcribes EA. No independent measurement or license grant established.",
+      "implementation": "Identified an AK4D historical patch candidate. Confirmed the secondary balance log transcribes EA. No independent measurement or license grant established. Additional analyzer uses incompatible builds. No independent match for patch 1.3.3.0 or license grant.",
       "files": [
-        "docs/development/RESEARCH_REGISTER.md",
-        "docs/development/WEAPON_EVIDENCE.json"
+        "docs/development/WEAPON_EVIDENCE.json",
+        "docs/development/RESEARCH_REGISTER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md"
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
       ],
       "commits": [
         "b7cb32e",
-        "ca2b09b"
+        "ca2b09b",
+        "abd9770"
       ],
       "tests": [
-        "Reviewed source attribution and limitations. Fieldcraft integrity test passed."
+        "Reviewed source attribution and limitations. Fieldcraft integrity test passed.",
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
       ],
       "remaining": "Obtain documented permissions and a matching independent measurement. Do not populate live statistics.",
       "blockers": [],
@@ -1612,14 +1691,27 @@
       "id": "S71",
       "checkpoint": "CP08",
       "title": "Loadout architecture",
-      "status": "pending",
+      "status": "completed",
       "objective": "Loadout architecture",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Loadout architecture",
+      "implementation": "Stable configuration identifiers and reusable history fields.",
+      "files": [
+        "assets/loadout-tools.mjs",
+        "assets/loadouts.mjs",
+        "data/loadouts.json",
+        "tests/browser/archive.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "abd9770",
+        "8b14094"
+      ],
+      "tests": [
+        "Five Chromium archive checks and four Node production checks passed.",
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Loadout architecture against CP08 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1672,14 +1764,27 @@
       "id": "S75",
       "checkpoint": "CP08",
       "title": "Comparison and favorites",
-      "status": "pending",
+      "status": "completed",
       "objective": "Comparison and favorites",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Comparison and favorites",
+      "implementation": "Two-column comparison with local favorites, class filters and accessible controls.",
+      "files": [
+        "assets/loadout-tools.mjs",
+        "assets/loadouts.mjs",
+        "data/loadouts.json",
+        "tests/browser/archive.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "abd9770",
+        "8b14094"
+      ],
+      "tests": [
+        "Five Chromium archive checks and four Node production checks passed.",
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Comparison and favorites against CP08 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1687,14 +1792,27 @@
       "id": "S76",
       "checkpoint": "CP08",
       "title": "Gaming history",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Gaming history",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Gaming history",
+      "implementation": "Historical ELR-40 level and PW5A3 mastery displayed separately from live data.",
+      "files": [
+        "assets/loadout-tools.mjs",
+        "assets/loadouts.mjs",
+        "data/loadouts.json",
+        "tests/browser/archive.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "abd9770",
+        "8b14094"
+      ],
+      "tests": [
+        "Five Chromium archive checks and four Node production checks passed.",
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "Add dated history when supplied.",
       "blockers": [],
       "completionCriteria": "Verify Gaming history against CP08 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1717,14 +1835,27 @@
       "id": "S78",
       "checkpoint": "CP08",
       "title": "Profile QA",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Profile QA",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Profile QA",
+      "implementation": "Validated both recorded setups, empty classes, fallback and persistence.",
+      "files": [
+        "assets/loadout-tools.mjs",
+        "assets/loadouts.mjs",
+        "data/loadouts.json",
+        "tests/browser/archive.spec.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "abd9770",
+        "8b14094"
+      ],
+      "tests": [
+        "Five Chromium archive checks and four Node production checks passed.",
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "Validate future owner screenshot sets.",
       "blockers": [],
       "completionCriteria": "Verify Profile QA against CP08 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1807,29 +1938,61 @@
       "id": "S84",
       "checkpoint": "CP09",
       "title": "Hardware photographs",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Hardware photographs",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Hardware photographs",
-      "blockers": [],
+      "implementation": "Audited 23 items and eight previous remote photo links. One public domain photo and 22 original illustrations local.",
+      "files": [
+        "assets/gear",
+        "index.html",
+        "sw.js",
+        "tests/gear-media.test.mjs",
+        "tests/browser/gear-media.spec.mjs",
+        "docs/development/GEAR_AUDIT.json"
+      ],
+      "research": [
+        "GEAR_MEDIA.md",
+        "GEAR_AUDIT.json"
+      ],
+      "commits": [
+        "8b14094"
+      ],
+      "tests": [
+        "Five Node checks, four gallery and regression checks and one offline test passed.",
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "Replace illustrations only as exact rights-cleared references become available.",
+      "blockers": [
+        "Model identification or photo permissions outstanding on 22 items."
+      ],
       "completionCriteria": "Verify Hardware photographs against CP09 in APPROVED_SCOPE.md and record evidence."
     },
     {
       "id": "S85",
       "checkpoint": "CP09",
       "title": "Media galleries",
-      "status": "pending",
+      "status": "completed",
       "objective": "Media galleries",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Media galleries",
+      "implementation": "Offline media, 4:3 containment, accessible enlargement, list and grid layouts, descriptive alternatives, product sources and attribution.",
+      "files": [
+        "assets/gear",
+        "index.html",
+        "sw.js",
+        "tests/gear-media.test.mjs",
+        "tests/browser/gear-media.spec.mjs",
+        "docs/development/GEAR_AUDIT.json"
+      ],
+      "research": [
+        "GEAR_MEDIA.md",
+        "GEAR_AUDIT.json"
+      ],
+      "commits": [
+        "8b14094"
+      ],
+      "tests": [
+        "Five Node checks, four gallery and regression checks and one offline test passed.",
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Media galleries against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1837,14 +2000,29 @@
       "id": "S86",
       "checkpoint": "CP09",
       "title": "PC QA",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "PC QA",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "PC QA",
+      "implementation": "Targeted gallery checks passed.",
+      "files": [
+        "assets/gear",
+        "index.html",
+        "sw.js",
+        "tests/gear-media.test.mjs",
+        "tests/browser/gear-media.spec.mjs",
+        "docs/development/GEAR_AUDIT.json"
+      ],
+      "research": [
+        "GEAR_MEDIA.md",
+        "GEAR_AUDIT.json"
+      ],
+      "commits": [
+        "8b14094"
+      ],
+      "tests": [
+        "Five Node checks, four gallery and regression checks and one offline test passed.",
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+      ],
+      "remaining": "Finish wider PC validation and photo checks after outstanding dependencies.",
       "blockers": [],
       "completionCriteria": "Verify PC QA against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2240,7 +2418,7 @@
     }
   ],
   "executionStatus": "active",
-  "nextAction": "S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.",
-  "productionCommit": "5fbb2e0",
+  "nextAction": "S84: review exact-model, reuse-cleared photography against GEAR_AUDIT.json, starting with the G913 and Kraken V4. Keep the local illustrations when evidence is missing. Continue S13–S15 source verification while awaiting rights. Do not begin another major milestone before the gallery priority is resolved.",
+  "productionCommit": "8b140945a35b15f96208a8bb372b1756b86a5c35",
   "branch": "codex/strategy-first"
 }

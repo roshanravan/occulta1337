@@ -117,3 +117,7 @@ Local catalog inspection found 72 identities across nine categories with a singl
 - [EA update 1.2.1.0](https://www.ea.com/games/battlefield/redsec/news/battlefield-6-game-update-1-2-1-0) identifies Contaminated, ground vehicles and helicopters.
 - [EA Season 2 roadmap](https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-and-redsec-season-2-roadmap-everything-you-need-to-know) supports Hagental Base. [EA Season 5 roadmap](https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-season-5-roadmap) supports Vegas Strip, Area 51 and European Casino. Infantry focus alone does not establish exclusion of vehicles.
 - The mode selector uses named launch zones with explicitly documented modes. No inference about current playlists or unnamed layouts.
+
+## CP09 hardware sources • 2026-12-20
+
+[Per-model audit](GEAR_AUDIT.json) and [media rights and delivery checks](GEAR_MEDIA.md). Evan-Amos released the Xbox image into the public domain. All other local visuals are original SVG diagrams.

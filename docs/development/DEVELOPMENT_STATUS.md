@@ -1,4 +1,16 @@
-## Current checkpoint • CP04.2 • 2026-12-20
+## Current checkpoint • CP09.2 • 2026-12-20
+
+Production main `8b140945a35b15f96208a8bb372b1756b86a5c35` (5.9.0). Recovery branch `codex/strategy-first`. Hardware photography is the priority. The UI and offline gallery are deployed. Photography remains partial.
+
+- `1074dd8` • 5.8.0 map season evidence, vehicle and named zone filters, practice links. Five Node tests and five targeted Chromium cases passed. Both public entry routes passed responsive filtering and navigation. GitHub quality, browser, live and Pages succeeded. Map coverage limits are in ../map-coverage-audit.md.
+- `abd9770` • stable loadout IDs, historical mastery labels, two-setup comparison and favorites. Five local browser tests and four integrity checks passed. No attachments or current statistics inferred.
+- `8b14094` • 23 Gear cards, one public-domain photo and 22 original illustrations, totaling 184,538 bytes. See GEAR_MEDIA.md and GEAR_AUDIT.json for original sources, licensing and missing identification. No third-party photo with ambiguous rights was cached. The owner’s equipment list and independent Gear layout remain intact.
+- Five local media and integrity checks and five local Chromium checks passed, including all 23 assets offline, keyboard enlargement and grid/list layouts at 320, 390, 768, 1440 and 3440 pixels. Both https://roshanravan.github.io/occulta1337/ and https://roshanravan.omg.lol/occulta1337/ returned 5.9.0. Six targeted production tests passed across both entry routes, including offline Gear and loadout comparison. Offline checks use the installed origin after redirection. GitHub quality 50659813847, browser 50659813841, live smoke 50659813811 and Pages 50659813118 passed.
+- S11–S15 community observations lack reproducible build information. S58 still lacks an independent patch match and explicit reuse terms. No numerical publication. The default Windows runner shutdown issue remains mitigated by tests/browser/run_local.py. Quota telemetry was unavailable.
+
+Next action • S84: review exact-model, reuse-cleared photography against GEAR_AUDIT.json, starting with the G913 and Kraken V4. Keep the local illustrations when evidence is missing. Continue S13–S15 source verification while awaiting rights. Do not begin another major milestone before the gallery priority is resolved.
+
+## Previous checkpoint • CP04.2 • 2026-12-20
 
 Production main `5fbb2e040188db83e05f7e62814bf2fa3a80ce5e` (5.7.1). Development branch `codex/strategy-first`. Merge 550705c includes GTFO cb8126c and Gear a73734d. Integration 77ec5d6 added eight Fieldcraft cards, academy links, six practice destinations, search, filters, daily rotation, random selection, offline favorites and validated backup transfer. The visible and tested dictionary count is 173. Vehicle follow-up 5fbb2e0 added two cards. S49–S50 complete. Broader community research remains open.
 

@@ -1,3 +1,7 @@
+# Priority update • December 20, 2026
+
+Hardware photography remains the priority. S84: review exact-model, reuse-cleared photography against GEAR_AUDIT.json, starting with the G913 and Kraken V4. Keep the local illustrations when evidence is missing. Continue S13–S15 source verification while awaiting rights. Do not begin another major milestone before the gallery priority is resolved.
+
 # Execution order • 2026-12-19
 
 P0: Checkpoint recovery and repository integrity.
@@ -7,7 +11,7 @@ P3: Resume journal implementation.
 P4: Weapon Intelligence Lab and data research.
 P5: Continue remaining approved v6 requirements.
 
-CP07 research queue — Sym.gg charts, comparison and mechanics plus the credited Dr. Smiley Henry simulator. See RESEARCH_REGISTER.md for URLs and data conditions. Initial source review started after strategy acceptance. See WEAPON_EVIDENCE.json for the held S58 candidate. CP04 integration delivered. Next continue community evidence review at S11 while redistribution remains unresolved.
+CP07 research queue — Sym.gg charts, comparison and mechanics plus the credited Dr. Smiley Henry simulator. See RESEARCH_REGISTER.md for URLs and data conditions. Initial source review started after strategy acceptance. See WEAPON_EVIDENCE.json for the held S58 candidate. CP04 integration delivered. See S11–S15 follow-up in the research register.
 
 # Roadmap to v6
 
