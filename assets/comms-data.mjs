@@ -86,6 +86,11 @@ export const comms = [
   },
   {
     "c": "Objective callouts",
+    "t": "GTFO",
+    "d": "Go to the fucking objective — a Battlefield squad callout urging teammates to move to the objective; in general gaming slang, also means get the fuck out."
+  },
+  {
+    "c": "Objective callouts",
     "t": "Protect the fucking objective",
     "d": "Stop chasing kills and defend the flag."
   },
