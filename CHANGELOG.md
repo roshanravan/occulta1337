@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.7.1 — Vehicle practice
+
+Two new Fieldcraft cards cover tank and IFV seat selection and helicopter roles. Each links to a related decision drill.
+
 ## 5.7.0 — Battlefield Fieldcraft
 
 Eight sourced cards connect the academy, six strategy drills and match journal. Filter by class, topic and difficulty, open a daily tip, or transfer offline favorites. Dictionary totals now include GTFO.
