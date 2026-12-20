@@ -4,4 +4,4 @@
 - CP10 needs permission for member submissions.
 - CP11 needs a verified provider and redistribution terms. Keep profile links.
 
-- CP07 needs source rights and independent patch-matched values. The simulator shares Sym.gg data. CP05 cross-links await CP04.
+- CP07 needs source rights and independent patch-matched values. The simulator shares Sym.gg data. CP05 cross-links resolved at 77ec5d6. No independent AK4D measurement or explicit Sym.gg reuse terms found. External permission requests have not been sent.

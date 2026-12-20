@@ -6,9 +6,9 @@ Owner approved all 185 roadmap items and 112 planned sessions. Execute one bound
 |---|---|---|---|
 | CP01 | S01 | Repository audit and persistent tracker | Completed |
 | CP02 | S02–S08 | Training and match journal | Completed |
-| CP03 | S09–S20 | Fieldcraft research and verification | Paused |
-| CP04 | S21–S38 | Fieldcraft database and interface | Pending |
-| CP05 | S39–S50 | Gameplay academy and strategies | Strategy live, Fieldcraft integration pending |
+| CP03 | S09–S20 | Fieldcraft research and verification | In progress |
+| CP04 | S21–S38 | Fieldcraft database and interface | Implemented, expanding evidence |
+| CP05 | S39–S50 | Gameplay academy and strategies | Integrated, tested |
 | CP06 | S51–S57 | Map encyclopedia | Pending |
 | CP07 | S58–S70 | Weapon intelligence lab | Source audit in progress |
 | CP08 | S71–S78 | Personal loadouts and profile | Pending |
@@ -24,10 +24,8 @@ Owner approved all 185 roadmap items and 112 planned sessions. Execute one bound
 - Defer missing personal screenshots, restricted datasets and unavailable APIs without blocking unrelated work.
 - No paid services or unrelated repository changes.
 - Completion requires applicable tests and documented evidence. Distinguish source commits from verified live deployment.
-- Preferred public address: https://roshanravan.omg.lol/occulta1337/ (v5.6.0 verified 2026-12-16).
+- Preferred public address: https://roshanravan.omg.lol/occulta1337/ (v5.7.1 verified 2026-12-16).
 
 ## Current checkpoint
 
-CP07.1 on codex/strategy-first. Strategy and academy v5.6.1 verified. Journal regression checks saved. See DEVELOPMENT_STATUS.md for release and test commits.
-
-S58: check for documented BF6 data access and redistribution terms, then identify an independent patch-matched source for one candidate record. Keep numerical publication disabled pending evidence. If blocked, continue S09 evidence schema.
+CP04.2 • codex/strategy-first. Strategy and Fieldcraft integrated, CP03 research continues. Production 5fbb2e0. Next S11–S12. S58 candidate remains held. See DEVELOPMENT_STATUS.md for release commits, tests and blockers.

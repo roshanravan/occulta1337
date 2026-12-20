@@ -1,4 +1,15 @@
-## Current checkpoint • CP07.1 • 2026-12-19
+## Current checkpoint • CP04.2 • 2026-12-20
+
+Production main `5fbb2e040188db83e05f7e62814bf2fa3a80ce5e` (5.7.1). Development branch `codex/strategy-first`. Merge 550705c includes GTFO cb8126c and Gear a73734d. Integration 77ec5d6 added eight Fieldcraft cards, academy links, six practice destinations, search, filters, daily rotation, random selection, offline favorites and validated backup transfer. The visible and tested dictionary count is 173. Vehicle follow-up 5fbb2e0 added two cards. S49–S50 complete. Broader community research remains open.
+
+- 5.7.0 passed four targeted dictionary checks, Fieldcraft data integrity, seven local Chromium tests and all four release workflows. Keyboard focus, related links, responsive widths 320–3440, favorites round trip, invalid backup rejection, Gear and GTFO included.
+- Five of six initial live cases passed. The sixth attempted offline navigation to the redirecting github.io address after installation on roshanravan.omg.lol. Confirmed the installed worker and cached index on the canonical host. ca2b09b tests the actual installed origin. Both targeted offline retests passed. First entry via the redirect needs network access. Use the canonical site for offline reopening.
+- 5.7.1 passed data integrity and two targeted local Chromium tests including every card and offline navigation. Both public URLs returned HTTP 200, 5.7.1 and ten cards. Live Chromium verified all three vehicle matches and the helicopter practice link. Pages 50646194982, quality 50646196347, browser 50646196269 and smoke 50646196231 passed.
+- Weapon research evidence at ca2b09b. S58 blocked on independent same-build data and permission. No imported statistics or bulk extraction. Browser checks used the explicit server teardown runner. No reliable allowance telemetry was available.
+
+Next action • S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.
+
+## Previous checkpoint • CP07.1 • 2026-12-19
 
 Development branch `codex/strategy-first`. Production main `a73734d` includes release `4e4499f` and a concurrent Gear layout change preserved by fast-forward. The first academy Pages run was cancelled. Superseding Pages 50548722910, browser 50548724051 and quality 50548724102 passed. Academy live smoke 50548695528 and browser 50548695523 passed. Both public strategy URLs returned 5.6.1 and passed topic selection, feedback, missed-answer review and journal navigation. Seven targeted local academy tests passed. S49–S50 still need CP04 Fieldcraft integration.
 

@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S58",
-  "microCheckpoint": "CP07.1",
+  "current": "S11",
+  "microCheckpoint": "CP04.2",
   "sessions": [
     {
       "id": "S01",
@@ -213,18 +213,23 @@
       "id": "S09",
       "checkpoint": "CP03",
       "title": "Research methodology",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Research methodology",
-      "implementation": "Initial review protocol drafted before hold.",
+      "implementation": "Documented evidence fields, source classes and publication rules.",
       "files": [
-        "docs/development/RESEARCH_REGISTER.md"
+        "docs/development/RESEARCH_REGISTER.md",
+        "assets/fieldcraft-data.mjs"
       ],
       "research": [
-        "EA Help class and mode guides"
+        "RESEARCH_REGISTER.md"
       ],
-      "commits": [],
-      "tests": [],
-      "remaining": "On RESUME OCCULTA1337, integrate the checkpoint branch into main after checking for divergence, then resume S09 by defining the Fieldcraft evidence schema from RESEARCH_REGISTER.md and entering the two EA sources already reviewed.",
+      "commits": [
+        "77ec5d6"
+      ],
+      "tests": [
+        "Reviewed source attribution and limitations. Fieldcraft integrity test passed."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Research methodology against CP03 in APPROVED_SCOPE.md and record evidence."
     },
@@ -232,14 +237,23 @@
       "id": "S10",
       "checkpoint": "CP03",
       "title": "Official Battlefield research",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Official Battlefield research",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Official Battlefield research",
+      "implementation": "Reviewed official EA class, mode, vehicle and 1.3.3.0 patch guides.",
+      "files": [
+        "docs/development/RESEARCH_REGISTER.md",
+        "assets/fieldcraft-data.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md"
+      ],
+      "commits": [
+        "77ec5d6"
+      ],
+      "tests": [
+        "Reviewed source attribution and limitations. Fieldcraft integrity test passed."
+      ],
+      "remaining": "Continue official evidence review for expanded coverage.",
       "blockers": [],
       "completionCriteria": "Verify Official Battlefield research against CP03 in APPROVED_SCOPE.md and record evidence."
     },
@@ -247,14 +261,20 @@
       "id": "S11",
       "checkpoint": "CP03",
       "title": "Reddit infantry",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Reddit infantry",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Reviewed a community damage test as a provenance example. Revive discussion access was limited.",
+      "files": [
+        "docs/development/RESEARCH_REGISTER.md"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • community notes"
+      ],
       "commits": [],
-      "tests": [],
-      "remaining": "Reddit infantry",
+      "tests": [
+        "Checked source limitations against the EA guides. No reproduction or patch match claimed."
+      ],
+      "remaining": "S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.",
       "blockers": [],
       "completionCriteria": "Verify Reddit infantry against CP03 in APPROVED_SCOPE.md and record evidence."
     },
@@ -262,14 +282,20 @@
       "id": "S12",
       "checkpoint": "CP03",
       "title": "Reddit vehicles",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Reddit vehicles",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Reviewed non-squad vehicle spawning discussion. Unverified and conflicting claims excluded.",
+      "files": [
+        "docs/development/RESEARCH_REGISTER.md"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • community notes"
+      ],
       "commits": [],
-      "tests": [],
-      "remaining": "Reddit vehicles",
+      "tests": [
+        "Checked source limitations against the EA guides. No reproduction or patch match claimed."
+      ],
+      "remaining": "S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.",
       "blockers": [],
       "completionCriteria": "Verify Reddit vehicles against CP03 in APPROVED_SCOPE.md and record evidence."
     },
@@ -397,14 +423,30 @@
       "id": "S21",
       "checkpoint": "CP04",
       "title": "Database architecture",
-      "status": "pending",
+      "status": "completed",
       "objective": "Database architecture",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Database architecture",
+      "implementation": "Structured eight initial records plus two vehicle entries with permanent IDs and separate evidence and recommendation fields.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Database architecture against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -412,14 +454,30 @@
       "id": "S22",
       "checkpoint": "CP04",
       "title": "Core interface",
-      "status": "pending",
+      "status": "completed",
       "objective": "Core interface",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Core interface",
+      "implementation": "Searchable Fieldcraft panel in My Strategies with journal and exercise links.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Core interface against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -427,14 +485,30 @@
       "id": "S23",
       "checkpoint": "CP04",
       "title": "Universal gameplay",
-      "status": "pending",
+      "status": "completed",
       "objective": "Universal gameplay",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Universal gameplay",
+      "implementation": "General objective assessment and rotation suggestions.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Universal gameplay against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -442,14 +516,30 @@
       "id": "S24",
       "checkpoint": "CP04",
       "title": "Assault",
-      "status": "pending",
+      "status": "completed",
       "objective": "Assault",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Assault",
+      "implementation": "Assault health and gadget scenario.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Assault against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -457,14 +547,30 @@
       "id": "S25",
       "checkpoint": "CP04",
       "title": "Engineer",
-      "status": "pending",
+      "status": "completed",
       "objective": "Engineer",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Engineer",
+      "implementation": "Engineer repair coordination.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Engineer against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -472,14 +578,30 @@
       "id": "S26",
       "checkpoint": "CP04",
       "title": "Support",
-      "status": "pending",
+      "status": "completed",
       "objective": "Support",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Support",
+      "implementation": "Support revive and resupply choices.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Support against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -487,14 +609,30 @@
       "id": "S27",
       "checkpoint": "CP04",
       "title": "Recon",
-      "status": "pending",
+      "status": "completed",
       "objective": "Recon",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Recon",
+      "implementation": "Recon spotting and awareness.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Recon against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -502,14 +640,30 @@
       "id": "S28",
       "checkpoint": "CP04",
       "title": "IFV and tank",
-      "status": "pending",
+      "status": "completed",
       "objective": "IFV and tank",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "IFV and tank",
+      "implementation": "IFV versus tank seat availability. No unsupported radar claims.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify IFV and tank against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -517,14 +671,30 @@
       "id": "S29",
       "checkpoint": "CP04",
       "title": "Aircraft",
-      "status": "pending",
+      "status": "completed",
       "objective": "Aircraft",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Aircraft",
+      "implementation": "Transport helicopter roles and PC control check.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Aircraft against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -532,14 +702,30 @@
       "id": "S30",
       "checkpoint": "CP04",
       "title": "Gadgets",
-      "status": "pending",
+      "status": "completed",
       "objective": "Gadgets",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Gadgets",
+      "implementation": "Supply bag and adrenaline examples.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Gadgets against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -547,14 +733,30 @@
       "id": "S31",
       "checkpoint": "CP04",
       "title": "Objectives",
-      "status": "pending",
+      "status": "completed",
       "objective": "Objectives",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Objectives",
+      "implementation": "Conquest, Rush and Breakthrough objective decisions.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Objectives against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -562,14 +764,30 @@
       "id": "S32",
       "checkpoint": "CP04",
       "title": "Awareness and mistakes",
-      "status": "pending",
+      "status": "completed",
       "objective": "Awareness and mistakes",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Awareness and mistakes",
+      "implementation": "Alert review and common mistakes in every card.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Awareness and mistakes against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -577,14 +795,30 @@
       "id": "S33",
       "checkpoint": "CP04",
       "title": "Filters",
-      "status": "pending",
+      "status": "completed",
       "objective": "Filters",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Filters",
+      "implementation": "Class, topic, text and difficulty filters.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Filters against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -592,14 +826,30 @@
       "id": "S34",
       "checkpoint": "CP04",
       "title": "Favorites and random tips",
-      "status": "pending",
+      "status": "completed",
       "objective": "Favorites and random tips",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Favorites and random tips",
+      "implementation": "Favorites, JSON transfer with validation and random selection within matches.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Favorites and random tips against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -607,14 +857,30 @@
       "id": "S35",
       "checkpoint": "CP04",
       "title": "Tip of day",
-      "status": "pending",
+      "status": "completed",
       "objective": "Tip of day",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Tip of day",
+      "implementation": "Daily UTC rotation on the homepage with deep link.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Tip of day against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -622,14 +888,30 @@
       "id": "S36",
       "checkpoint": "CP04",
       "title": "Related tips and references",
-      "status": "pending",
+      "status": "completed",
       "objective": "Related tips and references",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Related tips and references",
+      "implementation": "Related cards, EA references and practice links.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Related tips and references against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -637,14 +919,30 @@
       "id": "S37",
       "checkpoint": "CP04",
       "title": "Offline",
-      "status": "pending",
+      "status": "completed",
       "objective": "Offline",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Offline",
+      "implementation": "Core cache entries for both modules and canonical-origin offline navigation.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Offline against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -652,14 +950,30 @@
       "id": "S38",
       "checkpoint": "CP04",
       "title": "Fieldcraft QA",
-      "status": "pending",
+      "status": "completed",
       "objective": "Fieldcraft QA",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Fieldcraft QA",
+      "implementation": "Fieldcraft acceptance, favorites persistence, responsive checks and cross-navigation.",
+      "files": [
+        "assets/fieldcraft-data.mjs",
+        "assets/fieldcraft.mjs",
+        "assets/strategy.mjs",
+        "index.html",
+        "sw.js",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/fieldcraft.test.mjs"
+      ],
+      "research": [
+        "RESEARCH_REGISTER.md • December 20"
+      ],
+      "commits": [
+        "77ec5d6",
+        "ca2b09b",
+        "5fbb2e0"
+      ],
+      "tests": [
+        "Data integrity and targeted Chromium checks passed. See DEVELOPMENT_STATUS.md for deployment scope."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Fieldcraft QA against CP04 in APPROVED_SCOPE.md and record evidence."
     },
@@ -917,24 +1231,30 @@
       "id": "S49",
       "checkpoint": "CP05",
       "title": "Academy integration",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Academy integration",
-      "implementation": "Linked academy practice to journal and strategies.",
+      "implementation": "Linked academy practice to journal and strategies. Fieldcraft connections delivered.",
       "files": [
         "index.html",
         "assets/academy.mjs",
-        "tests/browser/strategy.spec.mjs"
+        "tests/browser/strategy.spec.mjs",
+        "assets/strategy.mjs",
+        "assets/fieldcraft.mjs",
+        "tests/browser/fieldcraft.spec.mjs"
       ],
       "research": [
         "RESEARCH_REGISTER.md"
       ],
       "commits": [
-        "4e4499f"
+        "4e4499f",
+        "77ec5d6",
+        "ca2b09b"
       ],
       "tests": [
-        "7 local targeted checks, 2 public training checks, browser workflow 50548695523 passed."
+        "7 local targeted checks, 2 public training checks, browser workflow 50548695523 passed.",
+        "Academy to Fieldcraft, all six drills, favorites and offline return verified."
       ],
-      "remaining": "Connect to dedicated Fieldcraft entries after CP04.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Academy integration against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -942,24 +1262,30 @@
       "id": "S50",
       "checkpoint": "CP05",
       "title": "Academy QA",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Academy QA",
-      "implementation": "Local strategy acceptance checks passed.",
+      "implementation": "Local strategy acceptance checks passed. Fieldcraft connections delivered.",
       "files": [
         "tests/browser/strategy.spec.mjs",
-        "tests/browser/site.spec.mjs"
+        "tests/browser/site.spec.mjs",
+        "assets/strategy.mjs",
+        "assets/fieldcraft.mjs",
+        "tests/browser/fieldcraft.spec.mjs"
       ],
       "research": [],
       "commits": [
         "6d63ce2",
-        "4e4499f"
+        "4e4499f",
+        "77ec5d6",
+        "ca2b09b"
       ],
       "tests": [
         "7 Chromium, 4 production integrity checks passed",
         "Four live checks passed across both routes. GitHub Actions all green for 6d63ce2.",
-        "Academy regression and both live topic flows passed at 5.6.1."
+        "Academy regression and both live topic flows passed at 5.6.1.",
+        "Academy to Fieldcraft, all six drills, favorites and offline return verified."
       ],
-      "remaining": "Regression check future Fieldcraft links.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Academy QA against CP05 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1074,20 +1400,22 @@
       "title": "Weapon source research",
       "status": "in_progress",
       "objective": "Weapon source research",
-      "implementation": "Initial Sym.gg and simulator provenance review. Shared upstream data.",
+      "implementation": "Identified an AK4D historical patch candidate. Confirmed the secondary balance log transcribes EA. No independent measurement or license grant established.",
       "files": [
-        "docs/development/RESEARCH_REGISTER.md"
+        "docs/development/RESEARCH_REGISTER.md",
+        "docs/development/WEAPON_EVIDENCE.json"
       ],
       "research": [
         "RESEARCH_REGISTER.md"
       ],
       "commits": [
-        "b7cb32e"
+        "b7cb32e",
+        "ca2b09b"
       ],
       "tests": [
-        "Five public resource pages accessible. No bulk rights assumed."
+        "Reviewed source attribution and limitations. Fieldcraft integrity test passed."
       ],
-      "remaining": "S58: check for documented BF6 data access and redistribution terms, then identify an independent patch-matched source for one candidate record. Keep numerical publication disabled pending evidence. If blocked, continue S09 evidence schema.",
+      "remaining": "Obtain documented permissions and a matching independent measurement. Do not populate live statistics.",
       "blockers": [],
       "completionCriteria": "Verify Weapon source research against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1912,7 +2240,7 @@
     }
   ],
   "executionStatus": "active",
-  "nextAction": "S58: check for documented BF6 data access and redistribution terms, then identify an independent patch-matched source for one candidate record. Keep numerical publication disabled pending evidence. If blocked, continue S09 evidence schema.",
-  "productionCommit": "a73734d",
+  "nextAction": "S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.",
+  "productionCommit": "5fbb2e0",
   "branch": "codex/strategy-first"
 }

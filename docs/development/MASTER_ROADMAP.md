@@ -7,7 +7,7 @@ P3: Resume journal implementation.
 P4: Weapon Intelligence Lab and data research.
 P5: Continue remaining approved v6 requirements.
 
-CP07 research queue — Sym.gg charts, comparison and mechanics plus the credited Dr. Smiley Henry simulator. See RESEARCH_REGISTER.md for URLs and data conditions. Initial source review started after strategy acceptance. Continue at S58.
+CP07 research queue — Sym.gg charts, comparison and mechanics plus the credited Dr. Smiley Henry simulator. See RESEARCH_REGISTER.md for URLs and data conditions. Initial source review started after strategy acceptance. See WEAPON_EVIDENCE.json for the held S58 candidate. CP04 integration delivered. Next continue community evidence review at S11 while redistribution remains unresolved.
 
 # Roadmap to v6
 
