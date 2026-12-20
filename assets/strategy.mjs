@@ -1,3 +1,4 @@
+import {tips} from './fieldcraft-data.mjs'
 // Clockwise positions on an illustrative, north-up minimap.
 const drills = [
   {
@@ -73,6 +74,9 @@ const current = () => drills[Number(choice.value)]
 
 function display() {
   const d = current()
+  const tip = tips.find(t=>t.drill===Number(choice.value))
+  el('guide').href = '#tip-' + tip.id
+  el('guide').textContent = 'Fieldcraft • ' + tip.title
   const positions = d.positions.map((dir,i) => directions[dir] + ' ' + markers[i].slice(2))
   el('alt').textContent = 'Flag at center. ' + positions.join('. ') + '. Cover northwest and southeast.'
   el('markers').replaceChildren(...d.positions.map((dir,i) => {
@@ -124,3 +128,16 @@ el('level').onchange = search
 choice.onchange = el('team').onchange = display
 el('query').oninput = search
 search()
+
+function selectDrill() {
+  const tip = tips.find(t => '#practice-' + t.id === location.hash)
+  if (!tip) return
+  el('level').value = el('query').value = ''
+  search()
+  choice.value = String(tip.drill)
+  display()
+  choice.focus()
+  document.getElementById('strategy-board').scrollIntoView()
+}
+window.addEventListener('hashchange',selectDrill)
+selectDrill()

@@ -11,7 +11,7 @@ test('short sample',()=>assert.equal(analyzeFrames([5]).onePercentLow,null));
 test('invalid frame',()=>assert.equal(analyzeFrames([0,5]),null));
 
 import {comms} from '../assets/comms-data.mjs';
-test('dictionary retains 172 entries',()=>assert.equal(comms.length,172));
+test('dictionary retains 173 entries',()=>assert.equal(comms.length,173));
 test('dictionary retains ten categories',()=>assert.equal(new Set(comms.map(x=>x.c)).size,10));
 test('dictionary entries have nonempty fields',()=>assert.ok(comms.every(x=>['c','t','d'].every(k=>typeof x[k]==='string'&&x[k].trim().length>0))));
 
@@ -63,4 +63,10 @@ test('identity-only audit rejects invalid dates, malformed rows and unsupported 
    assert.ok(auditCatalog({records:[row]}).errors.length)
  }
  assert.deepEqual(auditCatalog({records:[{...base,identityDate:'2024-02-29'}]}).errors,[])
+})
+
+test('GTFO retains the objective callout',()=>{
+ const matches=comms.filter(x=>x.t==='GTFO')
+ assert.equal(matches.length,1)
+ assert.match(matches[0].d,/objective/i)
 })

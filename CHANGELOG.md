@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.7.0 — Battlefield Fieldcraft
+
+Eight sourced cards connect the academy, six strategy drills and match journal. Filter by class, topic and difficulty, open a daily tip, or transfer offline favorites. Dictionary totals now include GTFO.
+
 ## 5.6.1 — Academy practice
 
 Filter quiz questions by topic, see explanations and review mistakes after a set. Practice spotting scoreboard fixation and record decisions in the journal.
