@@ -1,0 +1,31 @@
+{
+  "game": "Battlefield 6",
+  "reviewed": "2026-12-20",
+  "catalogPublication": false,
+  "candidates": [
+    {
+      "weapon": "AK4D",
+      "metric": "muzzleVelocity",
+      "unit": "m/s",
+      "patch": "1.3.3.0",
+      "configuration": null,
+      "historicalPatchValue": 680,
+      "currentValue": null,
+      "evidence": [
+        {
+          "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-1-3-3-0",
+          "origin": "EA-1.3.3.0",
+          "type": "official patch notes"
+        },
+        {
+          "url": "https://bf6balancelog.com/weapons/assault-rifles/ak4d/",
+          "origin": "EA-1.3.3.0",
+          "type": "transcription"
+        }
+      ],
+      "independentMeasurement": null,
+      "redistributionPermission": null,
+      "decision": "Hold. Same upstream source. Historical change only. No attachment-specific or current-build inference."
+    }
+  ]
+}

@@ -51,8 +51,12 @@ test('Fieldcraft favorites backup, validation and offline drill',async({page,con
   await expect(page.locator('#fc-random')).toBeDisabled()
   await page.setInputFiles('#fc-import',file)
   await expect(page.locator('#fc-list details:visible')).toHaveCount(1)
+  // Pages may redirect to the canonical host. Only that origin owns the cache.
+  const offline = new URL('?view=strategies&offline=yes#tip-repair',page.url())
+  expect(offline.pathname).toBe('/occulta1337/')
+  await page.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL === new URL('./sw.js',location.href).href)
   await context.setOffline(true)
-  await page.goto('/occulta1337/?view=strategies&offline=yes#tip-repair')
+  await page.goto(offline.href)
   await expect(page.locator('#tip-repair button')).toHaveAttribute('aria-pressed','true')
   await page.locator('#tip-repair').getByText('Practice this decision').click()
   await expect(page.locator('#drill-name')).toContainText('Engineer')
