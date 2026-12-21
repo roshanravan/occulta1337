@@ -36,6 +36,16 @@ test('Gear local media, layout, attribution and keyboard viewer',async({page})=>
     await page.keyboard.press('Escape')
     await expect(button).toBeFocused()
   }
+  // The first close event can arrive after the next modal opens.
+  await page.evaluate(()=>{
+    document.querySelector('#gear-tower button').click()
+    document.querySelector('#gear-viewer').close()
+    document.querySelector('#gear-xbox-one button').click()
+  })
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))))
+  await expect(page.locator('#gear-view-image')).toHaveAttribute('src',/\/xbox-one[.]/)
+  await page.keyboard.press('Escape')
+  await expect(page.locator('#gear-view-image')).not.toHaveAttribute('src',/.+/)
   expect(errors).toEqual([])
 })
 

@@ -1,5 +1,7 @@
 # OCCULTA1337 development checkpoints
 
+Candidate follow-up on December 21, 2026. After the first browser run exposed stale Gear dialog cleanup, both local Gear tests passed with the guard. Require green branch checks and separate owner approval for release.
+
 Owner approved all 185 roadmap items and 112 planned sessions. Execute one bounded checkpoint at a time, recording commits, tests, blockers and next action. Do not mark unverified work complete.
 
 | Checkpoint | Sessions | Scope | Status |
