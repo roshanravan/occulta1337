@@ -1,3 +1,7 @@
+## December 21, 2026 • codex/integration-cp03-08-09-10
+
+Integration gate supersedes the earlier execution order. All 185 requirements, 112 sessions and 12 checkpoints remain. Await explicit owner authorization. Before release verify the candidate CI and ref ancestry, review public content and invitation status, then separately plan the version, cache ID and changelog. Keep private archives and CP03 proposals unpublished.
+
 # Priority update • December 20, 2026
 
 Hardware photography remains the priority. S84: review exact-model, reuse-cleared photography against GEAR_AUDIT.json, starting with the G913 and Kraken V4. Keep the local illustrations when evidence is missing. Continue S13–S15 source verification while awaiting rights. Do not begin another major milestone before the gallery priority is resolved.

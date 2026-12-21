@@ -1,4 +1,33 @@
-## Current checkpoint • CP09.2 • 2026-12-20
+## Integration candidate • December 21, 2026
+
+Branch `codex/integration-cp03-08-09-10` starts at fa64a66a08ad8a234af94f27e6ca9f65d0f3a80b. Implementation `230e4069d17e953561118dcb4eb17b4faf9ee8de`. Main 8b14094 and recovery de1a587 were ancestors by 27 and 26 commits respectively. No cherry-picks, merge into main, tag, release version change or deployment. Earlier checkpoint notes below are historical.
+
+- Reused the handover reports and d3ea29c evidence. Quality 50867620908 passed 85 tests. Browser 50867620981 had 64 passes, one FAQ failure and an opt-in skip. The missing question and exact invite link were restored without changing the original test. Both recruitment paths were checked without contacting Discord.
+- Local acceptance passed 25 focused Node cases and 12 distinct Chromium cases. These include the original FAQ, existing HQ spec, five integration cases and five existing PC/search/benchmark cases. Used the Windows explicit server teardown runner. No production smoke or real archive was used.
+- CP08 tested synthetic content only. Checked GET and POST requests for the test marker, console, page errors, web storage, IndexedDB, CacheStorage, URL, clear/reload, object URLs, delayed file reads and exclusion from global search. No owner data in tests or repository. Draft clipboard tests used simulated success and denial. Clearing the page cannot erase a user's OS clipboard.
+- CP09 and CP10 checked 320, 390, 768, 1440 and 3440 pixel widths. Source links checked as page targets. No promise about third-party availability. No independent hardware measurement.
+- Direct two-worker replacement was inconsistent in local Chromium. The old cache sometimes disappeared before candidate registration. The deterministic fixture runs both install and activate handlers with real CacheStorage and verifies unrelated cache retention. The reconstructed baseline matched the main worker. A separately installed test worker demonstrated offline navigation and preservation of journal entries and favorites. This does not establish a production upgrade. Use a distinct release cache only after authorization.
+- Full candidate CI evidence is attached to the branch head via [Quality](https://github.com/roshanravan/occulta1337/actions/workflows/quality.yml?query=branch%3Acodex%2Fintegration-cp03-08-09-10) and [Browser](https://github.com/roshanravan/occulta1337/actions/workflows/browser.yml?query=branch%3Acodex%2Fintegration-cp03-08-09-10). Require both green before release review. The live smoke remains opt-in.
+
+| Checkpoint | Complete | In progress | Pending | Total |
+|---|---:|---:|---:|---:|
+| CP01 | 1 | 0 | 0 | 1 |
+| CP02 | 7 | 0 | 0 | 7 |
+| CP03 | 4 | 8 | 0 | 12 |
+| CP04 | 18 | 0 | 0 | 18 |
+| CP05 | 12 | 0 | 0 | 12 |
+| CP06 | 2 | 3 | 2 | 7 |
+| CP07 | 0 | 2 | 11 | 13 |
+| CP08 | 5 | 3 | 0 | 8 |
+| CP09 | 6 | 1 | 1 | 8 |
+| CP10 | 3 | 3 | 0 | 6 |
+| CP11 | 0 | 0 | 7 | 7 |
+| CP12 | 0 | 0 | 13 | 13 |
+| **Total** | **58** | **20** | **34** | **112** |
+
+Await explicit owner authorization. Before release verify the candidate CI and ref ancestry, review public content and invitation status, then separately plan the version, cache ID and changelog. Keep private archives and CP03 proposals unpublished.
+
+## Historical checkpoint • CP09.2 • 2026-12-20
 
 Production main `8b140945a35b15f96208a8bb372b1756b86a5c35` (5.9.0). Recovery branch `codex/strategy-first`. Hardware photography is the priority. The UI and offline gallery are deployed. Photography remains partial.
 

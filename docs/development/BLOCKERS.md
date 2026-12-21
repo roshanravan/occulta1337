@@ -1,9 +1,12 @@
 # Open dependencies
 
-- CP08 awaits current screenshots. Historical levels remain historical.
-- CP10 needs permission for member submissions.
+- CP08 received 41 private observations (33 customization screens and eight class slots) per the independent report. No originals or extracted records in Git. Missing slots, two tentative identities, incomplete attachments and dates remain open.
+- CP10 needs consent and evidence for member submissions and media. Invite validity not established.
 - CP11 needs a verified provider and redistribution terms. Keep profile links.
 
 - CP07 needs source rights and independent patch-matched values. The simulator shares Sym.gg data. CP05 cross-links resolved at 77ec5d6. No independent AK4D measurement or explicit Sym.gg reuse terms found. External permission requests have not been sent.
 
 - CP09 S84 • 22 equipment cards need approved photography. See GEAR_AUDIT.json for exact item, previous link and missing evidence. One public-domain photo is stored locally.
+
+- CP03 game-runtime validation and the underlying vehicle capacity conflict remain open. All 18 proposals remain unpublished.
+- Integration is held for explicit owner approval. Direct Windows service-worker replacement remains unverified.

@@ -3,7 +3,7 @@
   "approvedItems": 185,
   "totalSessions": 112,
   "current": "S19",
-  "microCheckpoint": "CP03 research follow-up",
+  "microCheckpoint": "Integration candidate 2026-12-21",
   "sessions": [
     {
       "id": "S01",
@@ -486,20 +486,26 @@
       "title": "Verification",
       "status": "in_progress",
       "objective": "Verification",
-      "implementation": "Performed document-level review; nine existing cards supported, one conflicting; recorded three reproduction gates.",
+      "implementation": "Performed document-level review; nine existing cards supported, one conflicting; recorded three reproduction gates. Seat-count wording removed. Conditional deployment prompt passed with existing favorites. The source conflict remains recorded.",
       "files": [
         "docs/development/CP03_EVIDENCE_2026-12-21.json",
         "tests/cp03-evidence.test.mjs",
-        "docs/development/CHATGPT_CP03_HANDOVER.md"
+        "docs/development/CHATGPT_CP03_HANDOVER.md",
+        "tests/browser/integration.spec.mjs",
+        "index.html",
+        "assets/fieldcraft-data.mjs"
       ],
       "research": [
         "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
-      "commits": [],
-      "tests": [
-        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
+      "commits": [
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
-      "remaining": "Verify current game build and resolve conflict; independent in-game checks outstanding.",
+      "tests": [
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification.",
+        "Seat-count wording removed. Conditional deployment prompt passed with existing favorites. The source conflict remains recorded."
+      ],
+      "remaining": "Current-build in-game validation of seat availability, revives, smoke, interaction and vehicle HUD. Retain source conflict evidence.",
       "blockers": [
         "No BF6 runtime access."
       ],
@@ -1868,14 +1874,15 @@
       "id": "S74",
       "checkpoint": "CP08",
       "title": "Galleries",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Galleries",
-      "implementation": "Local-only filename-matched gallery; image selection creates local object URLs, no upload. Search, filters and session clearing implemented.",
+      "implementation": "Local-only filename-matched gallery; image selection creates local object URLs, no upload. Search, filters and session clearing implemented. Synthetic photo matching, MIME rejection, object URL revocation, clear, keyboard, mobile and offline reload passed.",
       "files": [
         "assets/private-loadouts.mjs",
         "tests/private-loadouts.test.mjs",
         "index.html",
-        "sw.js"
+        "sw.js",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [
         "docs/development/CHATGPT_CP08_HANDOVER.md"
@@ -1884,15 +1891,15 @@
         "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
         "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
         "182c13e9423ade98bfce5719e70a3783770acf48",
-        "96823eab782631aa0e9a9a22aaa0406ace813e07"
+        "96823eab782631aa0e9a9a22aaa0406ace813e07",
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
       "tests": [
-        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
+        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment.",
+        "Synthetic photo matching, MIME rejection, object URL revocation, clear, keyboard, mobile and offline reload passed."
       ],
-      "remaining": "Browser verify gallery, mobile accessibility, cleanup and offline reload; owner supplies originals locally.",
-      "blockers": [
-        "No full browser runner in this environment."
-      ],
+      "remaining": "",
+      "blockers": [],
       "completionCriteria": "Verify Galleries against CP08 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -1994,9 +2001,9 @@
       "id": "S78",
       "checkpoint": "CP08",
       "title": "Profile QA",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Profile QA",
-      "implementation": "Validated both recorded setups, empty classes, fallback and persistence. Targeted schema, filtering, safe projection and matching tests; private source compatibility tested.",
+      "implementation": "Validated both recorded setups, empty classes, fallback and persistence. Targeted schema, filtering, safe projection and matching tests; private source compatibility tested. Synthetic archive admission, invalid replacement, generation races, comparison limit, local-only checks, global search isolation and offline reset passed.",
       "files": [
         "assets/loadout-tools.mjs",
         "assets/loadouts.mjs",
@@ -2005,7 +2012,8 @@
         "assets/private-loadouts.mjs",
         "tests/private-loadouts.test.mjs",
         "index.html",
-        "sw.js"
+        "sw.js",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [
         "RESEARCH_REGISTER.md",
@@ -2017,30 +2025,31 @@
         "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
         "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
         "182c13e9423ade98bfce5719e70a3783770acf48",
-        "96823eab782631aa0e9a9a22aaa0406ace813e07"
+        "96823eab782631aa0e9a9a22aaa0406ace813e07",
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
       "tests": [
         "Five Chromium archive checks and four Node production checks passed.",
         "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md.",
-        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
+        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment.",
+        "Synthetic archive admission, invalid replacement, generation races, comparison limit, local-only checks, global search isolation and offline reset passed."
       ],
-      "remaining": "Full applicable browser/quality/offline regression, review against main, then merge only verified changes.",
-      "blockers": [
-        "Chromium wrapper executable missing."
-      ],
+      "remaining": "",
+      "blockers": [],
       "completionCriteria": "Verify Profile QA against CP08 in APPROVED_SCOPE.md and record evidence."
     },
     {
       "id": "S79",
       "checkpoint": "CP09",
       "title": "PC calculator audit",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "PC calculator audit",
-      "implementation": "Audited PC arithmetic and frame analysis; hardened invalid, sparse, oversized and extreme numeric samples.",
+      "implementation": "Audited PC arithmetic and frame analysis; hardened invalid, sparse, oversized and extreme numeric samples. Calculator presentation, invalid and numeric frame samples, scale example, repeatability and benchmark import passed.",
       "files": [
         "index.html",
         "tests/cp09-cp10.test.mjs",
-        "assets/frame-analysis.mjs"
+        "assets/frame-analysis.mjs",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [
         "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
@@ -2048,12 +2057,14 @@
       "commits": [
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
       "tests": [
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "Calculator presentation, invalid and numeric frame samples, scale example, repeatability and benchmark import passed."
       ],
-      "remaining": "Complete existing calculator and interactive regression suite.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify PC calculator audit against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2087,12 +2098,13 @@
       "id": "S81",
       "checkpoint": "CP09",
       "title": "NVIDIA and AMD",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "NVIDIA and AMD",
-      "implementation": "NVIDIA/AMD and game-specific latency/VRR guidance with official source links.",
+      "implementation": "NVIDIA/AMD and game-specific latency/VRR guidance with official source links. NVIDIA and AMD guide panels and official link targets checked in Chromium at five widths. External availability is separate.",
       "files": [
         "index.html",
-        "tests/cp09-cp10.test.mjs"
+        "tests/cp09-cp10.test.mjs",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [
         "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
@@ -2100,12 +2112,14 @@
       "commits": [
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
       "tests": [
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "NVIDIA and AMD guide panels and official link targets checked in Chromium at five widths. External availability is separate."
       ],
-      "remaining": "Validate page presentation and source links during browser QA.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify NVIDIA and AMD against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2113,12 +2127,13 @@
       "id": "S82",
       "checkpoint": "CP09",
       "title": "Input display audio",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Input display audio",
-      "implementation": "Display, HDR, input, audio and timing guidance added; no personal values inferred.",
+      "implementation": "Display, HDR, input, audio and timing guidance added; no personal values inferred. Input, audio, display and VRR panels, nominal intervals and offline timing tools checked.",
       "files": [
         "index.html",
-        "tests/cp09-cp10.test.mjs"
+        "tests/cp09-cp10.test.mjs",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [
         "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
@@ -2126,12 +2141,14 @@
       "commits": [
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
       "tests": [
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "Input, audio, display and VRR panels, nominal intervals and offline timing tools checked."
       ],
-      "remaining": "Complete interactive input/display/audio review.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Input display audio against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2216,9 +2233,9 @@
       "id": "S86",
       "checkpoint": "CP09",
       "title": "PC QA",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "PC QA",
-      "implementation": "Targeted gallery checks passed. Six targeted tests pass; duplicate anchors and invalid numbers checked; existing gallery retained.",
+      "implementation": "Targeted gallery checks passed. Six targeted tests pass; duplicate anchors and invalid numbers checked; existing gallery retained. Targeted PC browser, responsive and offline checks passed. Full branch regression is the release gate.",
       "files": [
         "assets/gear",
         "index.html",
@@ -2226,7 +2243,8 @@
         "tests/gear-media.test.mjs",
         "tests/browser/gear-media.spec.mjs",
         "docs/development/GEAR_AUDIT.json",
-        "tests/cp09-cp10.test.mjs"
+        "tests/cp09-cp10.test.mjs",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [
         "GEAR_MEDIA.md",
@@ -2237,14 +2255,16 @@
         "8b14094",
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
       "tests": [
         "Five Node checks, four gallery and regression checks and one offline test passed.",
         "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md.",
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "Targeted PC browser, responsive and offline checks passed. Full branch regression is the release gate."
       ],
-      "remaining": "Run repository quality, browser and offline regression checks.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify PC QA against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2395,14 +2415,15 @@
       "title": "Recruitment and Discord",
       "status": "in_progress",
       "objective": "Recruitment and Discord",
-      "implementation": "Recruitment flow, Discord invite and FAQ; no credentials or personal data collected. Preserved owner-provided Discord invite, recruitment FAQ, invitation-expiry guidance and no-credentials policy.",
+      "implementation": "Recruitment flow, Discord invite and FAQ; no credentials or personal data collected. Preserved owner-provided Discord invite, recruitment FAQ, invitation-expiry guidance and no-credentials policy. Original static FAQ contract, recruitment anchor and retained invite href passed. No external invite opened.",
       "files": [
         "index.html",
         "tests/cp09-cp10.test.mjs",
         "assets/community-hq.mjs",
         "sw.js",
         "tests/community-hq.test.mjs",
-        "tests/browser/community-hq.spec.mjs"
+        "tests/browser/community-hq.spec.mjs",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [
         "docs/development/CHATGPT_CP09_CP10_HANDOVER.md",
@@ -2416,13 +2437,15 @@
         "f994a2fdd1cdeb35fe6c6e3e3c271da5f14dc2f8",
         "e4ea4aa890c50e804a528b1935906f1bb7600456",
         "39d7bffc66f11cad26983ccd237c8e7a9ee0f39e",
-        "3ab1223a17075e93ad4bce5d16d7c33f192c078f"
+        "3ab1223a17075e93ad4bce5d16d7c33f192c078f",
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
       "tests": [
         "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
-        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable."
+        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable.",
+        "Original static FAQ contract, recruitment anchor and retained invite href passed. No external invite opened."
       ],
-      "remaining": "Validate live invitation and responsive recruitment path.",
+      "remaining": "Owner confirmation of invite validity. Do not contact or recruit anyone.",
       "blockers": [
         "External invite open returned inaccessible; do not infer invalid or active."
       ],
@@ -2432,16 +2455,17 @@
       "id": "S92",
       "checkpoint": "CP10",
       "title": "Community QA",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Community QA",
-      "implementation": "Static anchors, existing equipment count and community links tested. Six targeted unit/static checks and dedicated Playwright acceptance specification for privacy, consent, search and responsive widths.",
+      "implementation": "Static anchors, existing equipment count and community links tested. Six targeted unit/static checks and dedicated Playwright acceptance specification for privacy, consent, search and responsive widths. Consent, keyboard, mobile widths, expression filtering, clipboard denial, clearing and offline module checks passed.",
       "files": [
         "index.html",
         "tests/cp09-cp10.test.mjs",
         "assets/community-hq.mjs",
         "sw.js",
         "tests/community-hq.test.mjs",
-        "tests/browser/community-hq.spec.mjs"
+        "tests/browser/community-hq.spec.mjs",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [
         "docs/development/CHATGPT_CP09_CP10_HANDOVER.md",
@@ -2455,16 +2479,16 @@
         "f994a2fdd1cdeb35fe6c6e3e3c271da5f14dc2f8",
         "e4ea4aa890c50e804a528b1935906f1bb7600456",
         "39d7bffc66f11cad26983ccd237c8e7a9ee0f39e",
-        "3ab1223a17075e93ad4bce5d16d7c33f192c078f"
+        "3ab1223a17075e93ad4bce5d16d7c33f192c078f",
+        "230e4069d17e953561118dcb4eb17b4faf9ee8de"
       ],
       "tests": [
         "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
-        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable."
+        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable.",
+        "Consent, keyboard, mobile widths, expression filtering, clipboard denial, clearing and offline module checks passed."
       ],
-      "remaining": "Run browser, accessibility and offline checks before merge; no production deployment.",
-      "blockers": [
-        "Chromium executable missing."
-      ],
+      "remaining": "",
+      "blockers": [],
       "completionCriteria": "Verify Community QA against CP10 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -2768,8 +2792,8 @@
       "completionCriteria": "Verify v6 milestone against CP12 in APPROVED_SCOPE.md and record evidence."
     }
   ],
-  "executionStatus": "paused_for_handoff",
-  "nextAction": "Resolve conflicting IFV/MBT seat count in existing seats card with conditional, non-numeric text on a tested branch; run legitimate current-build PC game UI checks for revive, smoke, interaction and vehicle HUD before publishing candidates. Continue outstanding CP08/CP09/CP10 permissions and browser QA; no deployment.",
+  "executionStatus": "awaiting_release_authorization",
+  "nextAction": "Await explicit owner authorization. Before release verify the candidate CI and ref ancestry, review public content and invitation status, then separately plan the version, cache ID and changelog. Keep private archives and CP03 proposals unpublished.",
   "productionCommit": "8b140945a35b15f96208a8bb372b1756b86a5c35",
-  "branch": "chatgpt/cp09-cp10"
+  "branch": "codex/integration-cp03-08-09-10"
 }

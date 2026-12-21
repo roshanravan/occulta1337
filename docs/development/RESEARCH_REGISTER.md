@@ -1,3 +1,7 @@
+## December 21, 2026 • codex/integration-cp03-08-09-10
+
+Reused CP03_EVIDENCE_2026-12-21.json and the four independent checkpoint reports. No new runtime verification. Keep the seat discrepancy unresolved. Sym.gg and Dr. Smiley Henry remain references only, with no new data rights.
+
 # Evidence accessed 2026-12-16 (Eastern)
 
 - https://roshanravan.github.io/occulta1337/ and https://roshanravan.omg.lol/occulta1337/ both returned HTTP 200 and Website version 5.4.5. HTML checks alone cannot verify interactions.
