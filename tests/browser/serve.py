@@ -1,11 +1,40 @@
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
+from pathlib import Path
 class Handler(SimpleHTTPRequestHandler):
     protocol_version = 'HTTP/1.1'
+    def do_GET(self):
+        # Local-only upgrade fixture. Keep published worker and release ID intact.
+        if self.path == '/migration/start.html':
+            self.send_response(200)
+            self.send_header('Content-Type', 'text/html')
+            self.send_header('Content-Length', '15')
+            self.end_headers()
+            self.wfile.write(b'<!doctype html>')
+            return
+        if self.path in ('/migration/previous.mjs', '/migration/candidate.mjs', '/migration/sw.js'):
+            worker = Path('sw.js').read_text(encoding='utf8')
+            if self.path.endswith('previous.mjs'):
+                worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
+            else:
+                worker = worker.replace('occulta-hq-v5.9.0', 'occulta-hq-integration-test')
+            if self.path.endswith('.mjs'):
+                worker = 'export function bindWorker(self){' + worker + '}'
+            data = worker.encode()
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/javascript')
+            self.send_header('Content-Length', str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+            return
+        super().do_GET()
+
     def translate_path(self, path):
         p = urlsplit(path).path
         if p.startswith('/occulta1337/'):
             p = p[len('/occulta1337'):]
+        if p.startswith('/migration/'):
+            p = p[len('/migration'):]
         return super().translate_path(p)
 ThreadingHTTPServer.request_queue_size = 128
 ThreadingHTTPServer(('127.0.0.1', 8080), Handler).serve_forever()

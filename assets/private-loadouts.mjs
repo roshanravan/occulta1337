@@ -80,7 +80,7 @@ export function filterRecords(records,{query='',kind='',favoritesOnly=false,favo
 export function matchingPhotos(records,files) {
   const valid=new Set(records.map(r=>r.source.filename)), matched=new Map()
   for(const f of files) if(valid.has(f.name)&&!matched.has(f.name)&&
-    /^image\/(jpeg|png|webp)$/.test(f.type)&&f.size>0&&f.size<=15*1024*1024)matched.set(f.name,f)
+    f.type==='image/'+f.name.split('.').pop().toLowerCase().replace(/^jpg$/,'jpeg')&&f.size>0&&f.size<=15*1024*1024)matched.set(f.name,f)
   return matched
 }
 
@@ -90,7 +90,7 @@ export function initPrivateArchive(root) {
   const $=id=>root.querySelector('#private-'+id)
   let archive=null,records=[],photos=new Map(),favorites=new Set(),selected=new Set(),generation=0
   const resetPhotos=()=>{for(const u of photos.values())URL.revokeObjectURL(u);photos.clear()}
-  const reset=()=>{resetPhotos();archive=null;records=[];favorites.clear();selected.clear();$('json').value='';$('photos').value='';$('controls').hidden=true;$('cards').replaceChildren();$('comparison').replaceChildren();$('summary').textContent='';$('query').value='';$('kind').value='';$('favorites').checked=false}
+  const reset=()=>{resetPhotos();archive=null;records=[];favorites.clear();selected.clear();$('json').value='';$('photos').value='';$('controls').hidden=true;$('cards').replaceChildren();$('comparison').replaceChildren();$('summary').textContent='';$('missing').textContent='';$('query').value='';$('kind').value='';$('favorites').checked=false}
   const button=(label,action,pressed)=>{const b=node('button',label);b.type='button';if(pressed!==undefined)b.setAttribute('aria-pressed',String(pressed));b.onclick=action;return b}
   function compare(){
     const panel=$('comparison');panel.replaceChildren()
@@ -118,7 +118,7 @@ export function initPrivateArchive(root) {
       d.append(node('summary',r.title),node('p','Photo '+r.source.photo_number+' — '+r.source.filename))
       const dl=node('dl');for(const [k,v] of r.fields)dl.append(node('dt',k),node('dd',display(v)));d.append(dl)
       if(photos.has(r.source.filename)){const img=node('img');img.src=photos.get(r.source.filename);img.alt='Owner-selected game photograph for '+r.title;img.loading='lazy';img.decoding='async';d.append(img)}
-      const star=button(favorites.has(r.id)?'Remove favorite':'Favorite',()=>{if(favorites.has(r.id))favorites.delete(r.id);else favorites.add(r.id);render();const next=$('cards').querySelector('[data-private-id="'+r.id+'"]');if(next){next.open=true;next.querySelector('button').focus()}},favorites.has(r.id))
+      const star=button(favorites.has(r.id)?'Remove favorite':'Favorite',()=>{if(favorites.has(r.id))favorites.delete(r.id);else favorites.add(r.id);render();const next=$('cards').querySelector('[data-private-id="'+r.id+'"]');if(next){next.open=true;next.querySelector('button').focus()}else $('favorites').focus()},favorites.has(r.id))
       const cmp=button(selected.has(r.id)?'Remove comparison':'Compare',()=>{if(selected.has(r.id))selected.delete(r.id);else if(selected.size<2)selected.add(r.id);else{$('status').textContent='Remove a selection before comparing another record.';return}render();const next=$('cards').querySelector('[data-private-id="'+r.id+'"]');if(next){next.open=true;next.querySelectorAll('button')[1].focus()}},selected.has(r.id))
       d.dataset.privateId=r.id;d.append(star,cmp);return d
     })
@@ -128,7 +128,9 @@ export function initPrivateArchive(root) {
     const file=$('json').files[0];if(!file)return
     const token=++generation
     try {
-      if(file.size>MAX_JSON_BYTES)fail()
+      $('json').value=''
+      if(file.size>MAX_JSON_BYTES || !/\.json$/i.test(file.name) ||
+        (file.type && file.type!=='application/json'))fail()
       const data=validatePrivateLoadouts(JSON.parse(await file.text()))
       if(token!==generation)return
       reset();archive=data;records=archiveRecords(archive);$('controls').hidden=false
@@ -139,10 +141,12 @@ export function initPrivateArchive(root) {
     if(!archive)return
     resetPhotos()
     for(const [name,file] of matchingPhotos(records,$('photos').files))photos.set(name,URL.createObjectURL(file))
+    $('photos').value=''
     render()
     $('status').textContent='Only selected, matching local images are displayed. Unmatched files were ignored.'
   })
   $('query').addEventListener('input',render);$('kind').addEventListener('change',render);$('favorites').addEventListener('change',render)
+  window.addEventListener('pagehide',()=>{generation++;reset();$('status').textContent=''})
   $('clear').onclick=()=>{generation++;reset();$('status').textContent='Private archive cleared from this page.'}
 }
 if(typeof document!=='undefined'){const root=document.getElementById('private-loadout-archive');if(root)initPrivateArchive(root)}

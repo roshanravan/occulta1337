@@ -27,13 +27,23 @@ export function initCommunity(root){
   const output=root.querySelector('#misfits-clipboard')
   const query=root.querySelector('#misfits-expression-search')
   const blocks=[...root.querySelectorAll('[data-misfits-quote]')]
+  let copyVersion=0
+  function resetCopy(){
+    copyVersion++
+    output.value=''
+    output.hidden=true
+    status.textContent=''
+  }
   async function copyText(value){
+    const version=++copyVersion
     output.value=value;output.hidden=false
     try{
       if(!navigator.clipboard?.writeText)throw Error()
       await navigator.clipboard.writeText(value)
+      if(version!==copyVersion)return
       status.textContent='Copied to clipboard.'
     }catch{
+      if(version!==copyVersion)return
       output.focus();output.select();status.textContent='Clipboard unavailable. Select and copy the text manually.'
     }
   }
@@ -55,9 +65,10 @@ export function initCommunity(root){
     if(text===null){draft.value='';state.textContent='Complete all fields and confirm permission before preparing a draft.';return}
     draft.value=text;state.textContent='Draft prepared locally. Review before sharing manually; nothing has been sent.'
   })
-  form.addEventListener('input',()=>{draft.value='';state.textContent=''})
+  form.addEventListener('input',()=>{resetCopy();draft.value='';state.textContent=''})
   root.querySelector('#misfits-draft-copy').onclick=()=>{if(draft.value)copyText(draft.value);else state.textContent='Prepare a draft first.'}
-  root.querySelector('#misfits-draft-clear').onclick=()=>{form.reset();draft.value='';output.value='';output.hidden=true;status.textContent='';state.textContent='Draft cleared.'}
+  root.querySelector('#misfits-draft-clear').onclick=()=>{form.reset();draft.value='';resetCopy();state.textContent='Draft cleared.'}
+  window.addEventListener('pagehide',()=>{form.reset();draft.value='';resetCopy();state.textContent=''})
   root.querySelector('#misfits-interactive').hidden=false
   root.querySelector('#misfits-draft-tools').hidden=false
 }

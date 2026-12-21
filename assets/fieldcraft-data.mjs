@@ -64,9 +64,9 @@ export const tips = [
   },
   {
     id:'seats', title:'Compare a tank and an IFV before deploying', role:'All', topic:'Vehicles', level:'Intermediate',
-    source:'vehicles', mechanic:'EA describes a main battle tank as a two-seat vehicle and an infantry fighting vehicle as a lighter option with six seats.',
+    source:'vehicles', mechanic:'Published seat counts conflict. If the deployment screen offers a tank or IFV, check whether you can join the specific vehicle in this match.',
     advice:'Check open seats on the deployment screen. Confirm which HUD indicators your seat actually displays before relying on a radar or spotting cue.',
-    example:'Three squadmates want to regroup. Check whether the IFV has room for everyone. Use the linked Engineer drill to practice a regroup call.',
+    example:'Your squad wants to regroup. Ask each player to check for a selectable seat before planning a shared spawn. Use the linked Engineer drill to practice a regroup call.',
     mistake:'Assuming every vehicle has the same passenger capacity or radar display.', related:'repair', drill:2
   },
   {
@@ -76,4 +76,4 @@ export const tips = [
     example:'You join a transport as a passenger. Check the squad destination on the map. Practice reading a changed objective in the linked ground drill.',
     mistake:'Using infantry keybinds as a guide to aircraft controls.', related:'seats', drill:5
   }
-].map(t => ({...t, game:'Battlefield 6', reviewed:'2026-12-20', patch:null, status:'EA guide'}))
+].map(t => ({...t, game:'Battlefield 6', reviewed:t.id==='seats'?'2026-12-21':'2026-12-20', patch:null, status:t.id==='seats'?'EA guide • capacity unverified':'EA guide'}))
