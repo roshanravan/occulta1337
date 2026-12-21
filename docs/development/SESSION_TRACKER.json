@@ -1863,14 +1863,26 @@
       "id": "S79",
       "checkpoint": "CP09",
       "title": "PC calculator audit",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "PC calculator audit",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "PC calculator audit",
+      "implementation": "Audited PC arithmetic and frame analysis; hardened invalid, sparse, oversized and extreme numeric samples.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs",
+        "assets/frame-analysis.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "Complete existing calculator and interactive regression suite.",
       "blockers": [],
       "completionCriteria": "Verify PC calculator audit against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1878,14 +1890,25 @@
       "id": "S80",
       "checkpoint": "CP09",
       "title": "Optimization research",
-      "status": "pending",
+      "status": "completed",
       "objective": "Optimization research",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Optimization research",
+      "implementation": "Source-backed CPU/GPU, frame pacing, Windows, thermals and repeatable benchmarking research and examples.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Optimization research against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1893,14 +1916,25 @@
       "id": "S81",
       "checkpoint": "CP09",
       "title": "NVIDIA and AMD",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "NVIDIA and AMD",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "NVIDIA and AMD",
+      "implementation": "NVIDIA/AMD and game-specific latency/VRR guidance with official source links.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "Validate page presentation and source links during browser QA.",
       "blockers": [],
       "completionCriteria": "Verify NVIDIA and AMD against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1908,14 +1942,25 @@
       "id": "S82",
       "checkpoint": "CP09",
       "title": "Input display audio",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Input display audio",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Input display audio",
+      "implementation": "Display, HDR, input, audio and timing guidance added; no personal values inferred.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "Complete interactive input/display/audio review.",
       "blockers": [],
       "completionCriteria": "Verify Input display audio against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2002,27 +2047,33 @@
       "title": "PC QA",
       "status": "in_progress",
       "objective": "PC QA",
-      "implementation": "Targeted gallery checks passed.",
+      "implementation": "Targeted gallery checks passed. Six targeted tests pass; duplicate anchors and invalid numbers checked; existing gallery retained.",
       "files": [
         "assets/gear",
         "index.html",
         "sw.js",
         "tests/gear-media.test.mjs",
         "tests/browser/gear-media.spec.mjs",
-        "docs/development/GEAR_AUDIT.json"
+        "docs/development/GEAR_AUDIT.json",
+        "tests/cp09-cp10.test.mjs"
       ],
       "research": [
         "GEAR_MEDIA.md",
-        "GEAR_AUDIT.json"
+        "GEAR_AUDIT.json",
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
       ],
       "commits": [
-        "8b14094"
+        "8b14094",
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
       ],
       "tests": [
         "Five Node checks, four gallery and regression checks and one offline test passed.",
-        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md.",
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
       ],
-      "remaining": "Finish wider PC validation and photo checks after outstanding dependencies.",
+      "remaining": "Run repository quality, browser and offline regression checks.",
       "blockers": [],
       "completionCriteria": "Verify PC QA against CP09 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2030,14 +2081,25 @@
       "id": "S87",
       "checkpoint": "CP10",
       "title": "Community HQ",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Community HQ",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Community HQ",
+      "implementation": "Expanded Community HQ and preserved existing navigation and Discord route.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "Browser QA across responsive layouts.",
       "blockers": [],
       "completionCriteria": "Verify Community HQ against CP10 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2045,14 +2107,25 @@
       "id": "S88",
       "checkpoint": "CP10",
       "title": "Founding story and rules",
-      "status": "pending",
+      "status": "completed",
       "objective": "Founding story and rules",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Founding story and rules",
+      "implementation": "Expanded owner-provided timeline and fair-play code; preserved founding story.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Founding story and rules against CP10 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2060,14 +2133,25 @@
       "id": "S89",
       "checkpoint": "CP10",
       "title": "Profiles and hall of fame",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Profiles and hall of fame",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Profiles and hall of fame",
+      "implementation": "Founder profile and founding comeback Hall of Fame; other profiles explicitly pending permission.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "Owner-approved bios and achievement evidence.",
       "blockers": [],
       "completionCriteria": "Verify Profiles and hall of fame against CP10 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2075,14 +2159,25 @@
       "id": "S90",
       "checkpoint": "CP10",
       "title": "Media and expressions",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Media and expressions",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Media and expressions",
+      "implementation": "Original squad humor and consent-aware community gallery section.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "Owner-approved media and consent.",
       "blockers": [],
       "completionCriteria": "Verify Media and expressions against CP10 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2090,14 +2185,25 @@
       "id": "S91",
       "checkpoint": "CP10",
       "title": "Recruitment and Discord",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Recruitment and Discord",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Recruitment and Discord",
+      "implementation": "Recruitment flow, Discord invite and FAQ; no credentials or personal data collected.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "Check live invite and mobile navigation.",
       "blockers": [],
       "completionCriteria": "Verify Recruitment and Discord against CP10 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2105,14 +2211,25 @@
       "id": "S92",
       "checkpoint": "CP10",
       "title": "Community QA",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Community QA",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Community QA",
+      "implementation": "Static anchors, existing equipment count and community links tested.",
+      "files": [
+        "index.html",
+        "tests/cp09-cp10.test.mjs"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+      ],
+      "commits": [
+        "766086fd97ee420ee00c77fa9c1312cfc2326992",
+        "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+      ],
+      "tests": [
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+      ],
+      "remaining": "Run community browser and offline checks.",
       "blockers": [],
       "completionCriteria": "Verify Community QA against CP10 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2418,7 +2535,7 @@
     }
   ],
   "executionStatus": "active",
-  "nextAction": "S84: review exact-model, reuse-cleared photography against GEAR_AUDIT.json, starting with the G913 and Kraken V4. Keep the local illustrations when evidence is missing. Continue S13–S15 source verification while awaiting rights. Do not begin another major milestone before the gallery priority is resolved.",
+  "nextAction": "Preserve Codex recovery branch and production. Synchronize this branch with current main only after reviewing the handover; run full applicable browser/quality/offline checks, resolve hardware photo rights and personal data separately; merge only verified changes.",
   "productionCommit": "8b140945a35b15f96208a8bb372b1756b86a5c35",
-  "branch": "codex/strategy-first"
+  "branch": "chatgpt/cp09-cp10"
 }
