@@ -1,3 +1,7 @@
+## v5.10.0 production verified on December 21, 2026
+
+[Published release](https://github.com/roshanravan/occulta1337/releases/tag/v5.10.0) and main point to `dca93105d62ae7590fb1c4fbc1b84ef734f5756f`. Pages, live smoke, both routes and native migration passed. See [production evidence](RELEASE_5_10.md). Stop here. The 185 requirements and 112 sessions are unchanged, with 58 complete (51.8%), 20 active and 34 pending. Future work starts with S84 only on a new instruction. Earlier gates below are historical.
+
 ## v5.10.0 release acceptance
 
 Owner authorized the release from b347901. The initial sentinel also disappeared on unchanged v5.9.0. A persistent Chromium profile with a controlled reload before seeding and all old clients closed for activation passed the native upgrade on both loopback hostnames. The server-off check passed. The targeted browser regression passed with all 11 synthetic storage keys and an unrelated cache intact. The cause of the initial environment reset is unconfirmed. No storage-clearing workaround was added.

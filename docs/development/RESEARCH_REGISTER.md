@@ -1,3 +1,7 @@
+## v5.10.0 post-release evidence
+
+The existing player API feasibility probe ran automatically on tag creation and returned HTTP 404 (Actions 50924639866). It is independent of site delivery. CP11 remains blocked. Retain profile links and do not assert live statistics. No change to licensing, consent, photo or weapon-data restrictions.
+
 ## v5.10.0
 
 No new redistribution rights. Sym.gg and Dr. Smiley Henry remain references only. Seat counts remain unverified. No new images or weapon presets were added.

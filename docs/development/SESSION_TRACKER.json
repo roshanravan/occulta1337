@@ -2793,8 +2793,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "release_acceptance",
-  "nextAction": "Verify CI, production upgrade and both live routes before tagging v5.10.0. Stop after release. Future S84 work requires a new session.",
-  "productionCommit": "8b140945a35b15f96208a8bb372b1756b86a5c35",
-  "branch": "codex/release-v5.10.0"
+  "executionStatus": "v5.10.0_released_verified_stopped",
+  "nextAction": "Stop. On future authorization resume S84 by checking PowerSpec G913 and Kraken V4 exact-model photos and redistribution terms in GEAR_AUDIT.json. Preserve labeled illustrations until cleared.",
+  "releaseEvidence": "RELEASE_5_10.md",
+  "productionCommit": "dca93105d62ae7590fb1c4fbc1b84ef734f5756f",
+  "branch": "codex/release-v5.10.0-records"
 }

@@ -1,3 +1,7 @@
+## v5.10.0 production verified on December 21, 2026
+
+[Published release](https://github.com/roshanravan/occulta1337/releases/tag/v5.10.0) and main point to `dca93105d62ae7590fb1c4fbc1b84ef734f5756f`. Pages, live smoke, both routes and native migration passed. See [production evidence](RELEASE_5_10.md). Stop here. The 185 requirements and 112 sessions are unchanged, with 58 complete (51.8%), 20 active and 34 pending. Future work starts with S84 only on a new instruction. Earlier gates below are historical.
+
 ## v5.10.0
 
 Ship only after exact-commit tests. Use reload requests for the versioned install and normal worker activation when old tabs close. Keep storage keys unchanged.
