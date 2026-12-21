@@ -1719,14 +1719,28 @@
       "id": "S72",
       "checkpoint": "CP08",
       "title": "Screenshots",
-      "status": "pending",
+      "status": "completed",
       "objective": "Screenshots",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Screenshots",
+      "implementation": "Owner-supplied photographs indexed and transcribed in a separate private extraction; originals retained by owner. No source photos or contents committed.",
+      "files": [
+        "assets/private-loadouts.mjs",
+        "tests/private-loadouts.test.mjs",
+        "index.html",
+        "sw.js"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP08_HANDOVER.md"
+      ],
+      "commits": [
+        "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
+        "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
+        "182c13e9423ade98bfce5719e70a3783770acf48",
+        "96823eab782631aa0e9a9a22aaa0406ace813e07"
+      ],
+      "tests": [
+        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Screenshots against CP08 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1734,30 +1748,62 @@
       "id": "S73",
       "checkpoint": "CP08",
       "title": "Attachments and stats",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Attachments and stats",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Attachments and stats",
-      "blockers": [],
+      "implementation": "Validated private schema, visible game stats and readable attachment labels; explicit nulls and tentative identity preserved, unknown attachments not invented.",
+      "files": [
+        "assets/private-loadouts.mjs",
+        "tests/private-loadouts.test.mjs",
+        "index.html",
+        "sw.js"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP08_HANDOVER.md"
+      ],
+      "commits": [
+        "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
+        "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
+        "182c13e9423ade98bfce5719e70a3783770acf48",
+        "96823eab782631aa0e9a9a22aaa0406ace813e07"
+      ],
+      "tests": [
+        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
+      ],
+      "remaining": "Confirm blurred photos, additional attachment details and browser presentation.",
+      "blockers": [
+        "Some attachment labels and two identities require clearer owner photos."
+      ],
       "completionCriteria": "Verify Attachments and stats against CP08 in APPROVED_SCOPE.md and record evidence."
     },
     {
       "id": "S74",
       "checkpoint": "CP08",
       "title": "Galleries",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Galleries",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Galleries",
-      "blockers": [],
+      "implementation": "Local-only filename-matched gallery; image selection creates local object URLs, no upload. Search, filters and session clearing implemented.",
+      "files": [
+        "assets/private-loadouts.mjs",
+        "tests/private-loadouts.test.mjs",
+        "index.html",
+        "sw.js"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP08_HANDOVER.md"
+      ],
+      "commits": [
+        "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
+        "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
+        "182c13e9423ade98bfce5719e70a3783770acf48",
+        "96823eab782631aa0e9a9a22aaa0406ace813e07"
+      ],
+      "tests": [
+        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
+      ],
+      "remaining": "Browser verify gallery, mobile accessibility, cleanup and offline reload; owner supplies originals locally.",
+      "blockers": [
+        "No full browser runner in this environment."
+      ],
       "completionCriteria": "Verify Galleries against CP08 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -1794,25 +1840,35 @@
       "title": "Gaming history",
       "status": "in_progress",
       "objective": "Gaming history",
-      "implementation": "Historical ELR-40 level and PW5A3 mastery displayed separately from live data.",
+      "implementation": "Historical ELR-40 level and PW5A3 mastery displayed separately from live data. Dated screenshot observations displayed separately from public historical reports; variant differences preserved; no live rank claims.",
       "files": [
         "assets/loadout-tools.mjs",
         "assets/loadouts.mjs",
         "data/loadouts.json",
-        "tests/browser/archive.spec.mjs"
+        "tests/browser/archive.spec.mjs",
+        "assets/private-loadouts.mjs",
+        "tests/private-loadouts.test.mjs",
+        "index.html",
+        "sw.js"
       ],
       "research": [
-        "RESEARCH_REGISTER.md"
+        "RESEARCH_REGISTER.md",
+        "docs/development/CHATGPT_CP08_HANDOVER.md"
       ],
       "commits": [
         "abd9770",
-        "8b14094"
+        "8b14094",
+        "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
+        "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
+        "182c13e9423ade98bfce5719e70a3783770acf48",
+        "96823eab782631aa0e9a9a22aaa0406ace813e07"
       ],
       "tests": [
         "Five Chromium archive checks and four Node production checks passed.",
-        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md.",
+        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
       ],
-      "remaining": "Add dated history when supplied.",
+      "remaining": "Owner review of remaining gameplay history and browser verification.",
       "blockers": [],
       "completionCriteria": "Verify Gaming history against CP08 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1820,14 +1876,28 @@
       "id": "S77",
       "checkpoint": "CP08",
       "title": "Articles",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Articles",
-      "implementation": "",
-      "files": [],
-      "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Articles",
+      "implementation": "Conservative loadout philosophy note added using existing owner descriptions; no fictional match claims.",
+      "files": [
+        "assets/private-loadouts.mjs",
+        "tests/private-loadouts.test.mjs",
+        "index.html",
+        "sw.js"
+      ],
+      "research": [
+        "docs/development/CHATGPT_CP08_HANDOVER.md"
+      ],
+      "commits": [
+        "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
+        "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
+        "182c13e9423ade98bfce5719e70a3783770acf48",
+        "96823eab782631aa0e9a9a22aaa0406ace813e07"
+      ],
+      "tests": [
+        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
+      ],
+      "remaining": "Owner review of personal gameplay articles or supply additional approved texts.",
       "blockers": [],
       "completionCriteria": "Verify Articles against CP08 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1837,26 +1907,38 @@
       "title": "Profile QA",
       "status": "in_progress",
       "objective": "Profile QA",
-      "implementation": "Validated both recorded setups, empty classes, fallback and persistence.",
+      "implementation": "Validated both recorded setups, empty classes, fallback and persistence. Targeted schema, filtering, safe projection and matching tests; private source compatibility tested.",
       "files": [
         "assets/loadout-tools.mjs",
         "assets/loadouts.mjs",
         "data/loadouts.json",
-        "tests/browser/archive.spec.mjs"
+        "tests/browser/archive.spec.mjs",
+        "assets/private-loadouts.mjs",
+        "tests/private-loadouts.test.mjs",
+        "index.html",
+        "sw.js"
       ],
       "research": [
-        "RESEARCH_REGISTER.md"
+        "RESEARCH_REGISTER.md",
+        "docs/development/CHATGPT_CP08_HANDOVER.md"
       ],
       "commits": [
         "abd9770",
-        "8b14094"
+        "8b14094",
+        "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
+        "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
+        "182c13e9423ade98bfce5719e70a3783770acf48",
+        "96823eab782631aa0e9a9a22aaa0406ace813e07"
       ],
       "tests": [
         "Five Chromium archive checks and four Node production checks passed.",
-        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md."
+        "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md.",
+        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
       ],
-      "remaining": "Validate future owner screenshot sets.",
-      "blockers": [],
+      "remaining": "Full applicable browser/quality/offline regression, review against main, then merge only verified changes.",
+      "blockers": [
+        "Chromium wrapper executable missing."
+      ],
       "completionCriteria": "Verify Profile QA against CP08 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -2535,7 +2617,7 @@
     }
   ],
   "executionStatus": "active",
-  "nextAction": "Preserve Codex recovery branch and production. Synchronize this branch with current main only after reviewing the handover; run full applicable browser/quality/offline checks, resolve hardware photo rights and personal data separately; merge only verified changes.",
+  "nextAction": "CP08 bounded batch saved; next owner-selected checkpoint CP10. Keep private loadout source out of GitHub; retain pending CP08 browser QA and owner evidence. Do not merge/deploy unverified changes.",
   "productionCommit": "8b140945a35b15f96208a8bb372b1756b86a5c35",
   "branch": "chatgpt/cp09-cp10"
 }
