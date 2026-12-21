@@ -2163,25 +2163,36 @@
       "id": "S87",
       "checkpoint": "CP10",
       "title": "Community HQ",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Community HQ",
-      "implementation": "Expanded Community HQ and preserved existing navigation and Discord route.",
+      "implementation": "Expanded Community HQ and preserved existing navigation and Discord route. Added eight HQ section navigation links, community contribution workflow and verified static anchors.",
       "files": [
         "index.html",
-        "tests/cp09-cp10.test.mjs"
+        "tests/cp09-cp10.test.mjs",
+        "assets/community-hq.mjs",
+        "sw.js",
+        "tests/community-hq.test.mjs",
+        "tests/browser/community-hq.spec.mjs"
       ],
       "research": [
-        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md",
+        "docs/development/CHATGPT_CP10_HANDOVER.md"
       ],
       "commits": [
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "b4a2a4e21a82fa9da942a626cb6fae859e75a018",
+        "f994a2fdd1cdeb35fe6c6e3e3c271da5f14dc2f8",
+        "e4ea4aa890c50e804a528b1935906f1bb7600456",
+        "39d7bffc66f11cad26983ccd237c8e7a9ee0f39e",
+        "3ab1223a17075e93ad4bce5d16d7c33f192c078f"
       ],
       "tests": [
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable."
       ],
-      "remaining": "Browser QA across responsive layouts.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Community HQ against CP10 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2217,24 +2228,37 @@
       "title": "Profiles and hall of fame",
       "status": "in_progress",
       "objective": "Profiles and hall of fame",
-      "implementation": "Founder profile and founding comeback Hall of Fame; other profiles explicitly pending permission.",
+      "implementation": "Founder profile and founding comeback Hall of Fame; other profiles explicitly pending permission. Member profile and achievement contribution drafts require permission and owner review; founder profile and founding milestone remain visible.",
       "files": [
         "index.html",
-        "tests/cp09-cp10.test.mjs"
+        "tests/cp09-cp10.test.mjs",
+        "assets/community-hq.mjs",
+        "sw.js",
+        "tests/community-hq.test.mjs",
+        "tests/browser/community-hq.spec.mjs"
       ],
       "research": [
-        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md",
+        "docs/development/CHATGPT_CP10_HANDOVER.md"
       ],
       "commits": [
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "b4a2a4e21a82fa9da942a626cb6fae859e75a018",
+        "f994a2fdd1cdeb35fe6c6e3e3c271da5f14dc2f8",
+        "e4ea4aa890c50e804a528b1935906f1bb7600456",
+        "39d7bffc66f11cad26983ccd237c8e7a9ee0f39e",
+        "3ab1223a17075e93ad4bce5d16d7c33f192c078f"
       ],
       "tests": [
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable."
       ],
-      "remaining": "Owner-approved bios and achievement evidence.",
-      "blockers": [],
+      "remaining": "Await approved member profiles and evidence for additional achievements.",
+      "blockers": [
+        "Member consent and owner-approved achievement evidence not supplied."
+      ],
       "completionCriteria": "Verify Profiles and hall of fame against CP10 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -2243,24 +2267,37 @@
       "title": "Media and expressions",
       "status": "in_progress",
       "objective": "Media and expressions",
-      "implementation": "Original squad humor and consent-aware community gallery section.",
+      "implementation": "Original squad humor and consent-aware community gallery section. Expanded to nine original, unattributed gaming expressions with search/clipboard fallback; local gallery contribution draft workflow.",
       "files": [
         "index.html",
-        "tests/cp09-cp10.test.mjs"
+        "tests/cp09-cp10.test.mjs",
+        "assets/community-hq.mjs",
+        "sw.js",
+        "tests/community-hq.test.mjs",
+        "tests/browser/community-hq.spec.mjs"
       ],
       "research": [
-        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md",
+        "docs/development/CHATGPT_CP10_HANDOVER.md"
       ],
       "commits": [
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "b4a2a4e21a82fa9da942a626cb6fae859e75a018",
+        "f994a2fdd1cdeb35fe6c6e3e3c271da5f14dc2f8",
+        "e4ea4aa890c50e804a528b1935906f1bb7600456",
+        "39d7bffc66f11cad26983ccd237c8e7a9ee0f39e",
+        "3ab1223a17075e93ad4bce5d16d7c33f192c078f"
       ],
       "tests": [
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable."
       ],
-      "remaining": "Owner-approved media and consent.",
-      "blockers": [],
+      "remaining": "Await rights-cleared and consented media; browser verification of interaction.",
+      "blockers": [
+        "No consented additional community media supplied."
+      ],
       "completionCriteria": "Verify Media and expressions against CP10 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -2269,24 +2306,37 @@
       "title": "Recruitment and Discord",
       "status": "in_progress",
       "objective": "Recruitment and Discord",
-      "implementation": "Recruitment flow, Discord invite and FAQ; no credentials or personal data collected.",
+      "implementation": "Recruitment flow, Discord invite and FAQ; no credentials or personal data collected. Preserved owner-provided Discord invite, recruitment FAQ, invitation-expiry guidance and no-credentials policy.",
       "files": [
         "index.html",
-        "tests/cp09-cp10.test.mjs"
+        "tests/cp09-cp10.test.mjs",
+        "assets/community-hq.mjs",
+        "sw.js",
+        "tests/community-hq.test.mjs",
+        "tests/browser/community-hq.spec.mjs"
       ],
       "research": [
-        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md",
+        "docs/development/CHATGPT_CP10_HANDOVER.md"
       ],
       "commits": [
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "b4a2a4e21a82fa9da942a626cb6fae859e75a018",
+        "f994a2fdd1cdeb35fe6c6e3e3c271da5f14dc2f8",
+        "e4ea4aa890c50e804a528b1935906f1bb7600456",
+        "39d7bffc66f11cad26983ccd237c8e7a9ee0f39e",
+        "3ab1223a17075e93ad4bce5d16d7c33f192c078f"
       ],
       "tests": [
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable."
       ],
-      "remaining": "Check live invite and mobile navigation.",
-      "blockers": [],
+      "remaining": "Validate live invitation and responsive recruitment path.",
+      "blockers": [
+        "External invite open returned inaccessible; do not infer invalid or active."
+      ],
       "completionCriteria": "Verify Recruitment and Discord against CP10 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -2295,24 +2345,37 @@
       "title": "Community QA",
       "status": "in_progress",
       "objective": "Community QA",
-      "implementation": "Static anchors, existing equipment count and community links tested.",
+      "implementation": "Static anchors, existing equipment count and community links tested. Six targeted unit/static checks and dedicated Playwright acceptance specification for privacy, consent, search and responsive widths.",
       "files": [
         "index.html",
-        "tests/cp09-cp10.test.mjs"
+        "tests/cp09-cp10.test.mjs",
+        "assets/community-hq.mjs",
+        "sw.js",
+        "tests/community-hq.test.mjs",
+        "tests/browser/community-hq.spec.mjs"
       ],
       "research": [
-        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md"
+        "docs/development/CHATGPT_CP09_CP10_HANDOVER.md",
+        "docs/development/CHATGPT_CP10_HANDOVER.md"
       ],
       "commits": [
         "766086fd97ee420ee00c77fa9c1312cfc2326992",
         "fc8cc681de654724cd5e4833a3a7a09413fc0b97",
-        "af8ac5d25b8508552d558ea066fff33c84d6d63f"
+        "af8ac5d25b8508552d558ea066fff33c84d6d63f",
+        "b4a2a4e21a82fa9da942a626cb6fae859e75a018",
+        "f994a2fdd1cdeb35fe6c6e3e3c271da5f14dc2f8",
+        "e4ea4aa890c50e804a528b1935906f1bb7600456",
+        "39d7bffc66f11cad26983ccd237c8e7a9ee0f39e",
+        "3ab1223a17075e93ad4bce5d16d7c33f192c078f"
       ],
       "tests": [
-        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing)."
+        "Branch-only; 6 targeted Node tests passed, full browser suite not run (Chromium executable missing).",
+        "6/6 Node community tests passed; HTML anchor uniqueness checked. Playwright acceptance spec added and syntax checked, not executed (browser binary missing). Existing invite URL preserved; external validation unavailable."
       ],
-      "remaining": "Run community browser and offline checks.",
-      "blockers": [],
+      "remaining": "Run browser, accessibility and offline checks before merge; no production deployment.",
+      "blockers": [
+        "Chromium executable missing."
+      ],
       "completionCriteria": "Verify Community QA against CP10 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -2617,7 +2680,7 @@
     }
   ],
   "executionStatus": "active",
-  "nextAction": "CP08 bounded batch saved; next owner-selected checkpoint CP10. Keep private loadout source out of GitHub; retain pending CP08 browser QA and owner evidence. Do not merge/deploy unverified changes.",
+  "nextAction": "Owner-selected next checkpoint CP03: bounded Battlefield community source research and verification. Preserve CP08 and CP10 private data/consent gates, pending browser tests and all other roadmap items. No production deployment.",
   "productionCommit": "8b140945a35b15f96208a8bb372b1756b86a5c35",
   "branch": "chatgpt/cp09-cp10"
 }
