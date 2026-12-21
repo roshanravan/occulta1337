@@ -55,3 +55,7 @@ Main 138aaac matched origin. The static index owns navigation, themes, search, c
 The journal and single review use distinct storage. The journal accepts unbounded imports and lacks history filters. The awareness diagram and quiz serve separate purposes. Preserve both. Existing coverage notes and release gates are historical evidence only.
 
 Quality runs Node tests, module syntax and one catalog parse. Browser runs pinned Chromium. Live smoke runs weekly, manually or on workflow edits. Player probe runs manually or on workflow edits. See RESEARCH_REGISTER.md for results.
+
+
+## Independent CP03 checkpoint • 2026-12-21
+Branch chatgpt/cp09-cp10. 22 source records, 18 research-only candidates, 10 existing-card audit (9 documented, 1 conflicting), 6/6 targeted Node evidence tests. No current-game independent verification, no browser run, no production changes. See CHATGPT_CP03_HANDOVER.md. 51/112 sessions completed; 27 in progress; 34 pending. Next: Resolve conflicting IFV/MBT seat count in existing seats card with conditional, non-numeric text on a tested branch; run legitimate current-build PC game UI checks for revive, smoke, interaction and vehicle HUD before publishing candidates. Continue outstanding CP08/CP09/CP10 permissions and browser QA; no deployment.
