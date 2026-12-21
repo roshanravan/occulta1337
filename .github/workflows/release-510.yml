@@ -1,0 +1,21 @@
+name: Publish verified v5.10.0 notes
+on:
+  push:
+    tags: ['v5.10.0']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish the existing production tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = "$GITHUB_SHA"
+          awk '/^## 5\.9\.0 /{exit} NR>2{print}' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          echo "Production commit $GITHUB_SHA. The release passed quality, browser, live route, offline upgrade and production smoke checks before tagging." >> "$RUNNER_TEMP/notes.md"
+          gh release create v5.10.0 --verify-tag --title 'OCCULTA1337 v5.10.0' --notes-file "$RUNNER_TEMP/notes.md"

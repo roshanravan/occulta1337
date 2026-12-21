@@ -2792,9 +2792,9 @@
       "completionCriteria": "Verify v6 milestone against CP12 in APPROVED_SCOPE.md and record evidence."
     }
   ],
-  "integrationRegression": "fabbb00 passed 85 Node and 69 browser tests with one opt-in skip and one Gear failure. After guarding delayed close events, both Gear tests passed locally. Verify corrected HEAD in Actions before release.",
-  "executionStatus": "awaiting_release_authorization",
-  "nextAction": "Await explicit owner authorization. Before release verify the candidate CI and ref ancestry, review public content and invitation status, then separately plan the version, cache ID and changelog. Keep private archives and CP03 proposals unpublished.",
+  "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
+  "executionStatus": "release_acceptance",
+  "nextAction": "Verify CI, production upgrade and both live routes before tagging v5.10.0. Stop after release. Future S84 work requires a new session.",
   "productionCommit": "8b140945a35b15f96208a8bb372b1756b86a5c35",
-  "branch": "codex/integration-cp03-08-09-10"
+  "branch": "codex/release-v5.10.0"
 }

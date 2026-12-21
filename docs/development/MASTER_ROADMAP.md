@@ -1,3 +1,7 @@
+## v5.10.0
+
+Owner authorized v5.10.0 only. Stop after verification. S84 remains the next research priority for a future session. No session or checkpoint was closed by packaging.
+
 ## December 21, 2026 • codex/integration-cp03-08-09-10
 
 Integration gate supersedes the earlier execution order. All 185 requirements, 112 sessions and 12 checkpoints remain. Await explicit owner authorization. Before release verify the candidate CI and ref ancestry, review public content and invitation status, then separately plan the version, cache ID and changelog. Keep private archives and CP03 proposals unpublished.

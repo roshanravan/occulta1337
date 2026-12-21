@@ -1,3 +1,7 @@
+## v5.10.0
+
+The initial cache issue also occurred on v5.9.0 alone. Native replacement passed in a settled persistent profile. Keep live migration as a release gate. All content restrictions below continue.
+
 # Open dependencies
 
 - CP08 received 41 private observations (33 customization screens and eight class slots) per the independent report. No originals or extracted records in Git. Missing slots, two tentative identities, incomplete attachments and dates remain open.

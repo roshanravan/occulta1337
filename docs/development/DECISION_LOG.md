@@ -1,3 +1,7 @@
+## v5.10.0
+
+Ship only after exact-commit tests. Use reload requests for the versioned install and normal worker activation when old tabs close. Keep storage keys unchanged.
+
 ## December 21, 2026 • codex/integration-cp03-08-09-10
 
 Preserve FAQ and redesigned recruitment links. Isolate session data from global search and restore focus when a favorite disappears. Test migrations in a local scope only. Retain original evidence and no numeric capacity claims.

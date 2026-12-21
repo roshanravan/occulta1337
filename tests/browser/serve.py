@@ -2,22 +2,27 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
 from pathlib import Path
 class Handler(SimpleHTTPRequestHandler):
+    previous = True
     protocol_version = 'HTTP/1.1'
     def do_GET(self):
         # Local-only upgrade fixture. Keep published worker and release ID intact.
-        if self.path == '/migration/start.html':
+        if self.path == '/upgrade/?old':
+            Handler.previous = True
+        if self.path == '/upgrade/next':
+            Handler.previous = False
+        if self.path in ('/migration/start.html', '/upgrade/next'):
             self.send_response(200)
             self.send_header('Content-Type', 'text/html')
             self.send_header('Content-Length', '15')
             self.end_headers()
             self.wfile.write(b'<!doctype html>')
             return
-        if self.path in ('/migration/previous.mjs', '/migration/candidate.mjs', '/migration/sw.js'):
+        if self.path in ('/upgrade/sw.js', '/migration/previous.mjs', '/migration/candidate.mjs', '/migration/sw.js'):
             worker = Path('sw.js').read_text(encoding='utf8')
-            if self.path.endswith('previous.mjs'):
+            if self.path == '/migration/previous.mjs' or (self.path == '/upgrade/sw.js' and Handler.previous):
                 worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
-            else:
-                worker = worker.replace('occulta-hq-v5.9.0', 'occulta-hq-integration-test')
+                worker = worker.replace('occulta-hq-v5.10.0', 'occulta-hq-v5.9.0')
+                worker = worker.replace("CORE.map(url=>new Request(new URL(url,self.location.href),{cache:'reload'}))", "CORE")
             if self.path.endswith('.mjs'):
                 worker = 'export function bindWorker(self){' + worker + '}'
             data = worker.encode()
@@ -33,6 +38,8 @@ class Handler(SimpleHTTPRequestHandler):
         p = urlsplit(path).path
         if p.startswith('/occulta1337/'):
             p = p[len('/occulta1337'):]
+        if p.startswith('/upgrade/'):
+            p = p[len('/upgrade'):]
         if p.startswith('/migration/'):
             p = p[len('/migration'):]
         return super().translate_path(p)

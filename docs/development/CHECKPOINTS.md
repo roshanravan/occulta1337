@@ -1,3 +1,17 @@
+## v5.10.0 release acceptance
+
+Owner authorized the release from b347901. The initial sentinel also disappeared on unchanged v5.9.0. A persistent Chromium profile with a controlled reload before seeding and all old clients closed for activation passed the native upgrade on both loopback hostnames. The server-off check passed. The targeted browser regression passed with all 11 synthetic storage keys and an unrelated cache intact. The cause of the initial environment reset is unconfirmed. No storage-clearing workaround was added.
+
+The final gate is the exact release commit in Actions, followed by Pages, both live routes, a seeded profile upgrade and the opt-in smoke test. See the GitHub release for the live results. Earlier hold and handover entries are historical. Session totals remain 58 complete, 20 in progress and 34 pending across 112 sessions, 185 requirements and 12 checkpoints.
+
+## Historical v5.10.0 release hold
+
+Local branch `codex/release-v5.10.0` from b347901aaef76874ca83478f2a1c15d0a04685d3. Production remains v5.9.0 at 8b140945a35b15f96208a8bb372b1756b86a5c35. Both public routes returned 5.9.0 before testing. No release or tag. Session counts unchanged (58 complete, 20 active, 34 pending).
+
+The candidate passed 85 Node and 70 browser checks before versioning. The targeted handler migration and offline test passed with the release cache ID. Native Chromium replacement failed the unrelated cache sentinel check. Cache names included both application versions and adguard-sw-cache-state. Cause unknown. No permission to treat this as a pass. The synthetic harness is local in node_modules/release510.mjs. The isolated profile was seeded with synthetic records only. Approval review reached its usage limit before the old-version control ran.
+
+Next run the same native sentinel check with v5.9.0 at both stages in an isolated profile. Compare with a clean Chromium environment and repeat native replacement after closing all old clients. Check all storage fixtures and unrelated caches. Resolve any failure before completing release notes, full exact-commit acceptance, deployment, live migration and smoke tests. Preserve main. No rollback needed.
+
 # OCCULTA1337 development checkpoints
 
 Candidate follow-up on December 21, 2026. After the first browser run exposed stale Gear dialog cleanup, both local Gear tests passed with the guard. Require green branch checks and separate owner approval for release.

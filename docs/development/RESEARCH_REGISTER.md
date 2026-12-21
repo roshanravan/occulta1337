@@ -1,3 +1,7 @@
+## v5.10.0
+
+No new redistribution rights. Sym.gg and Dr. Smiley Henry remain references only. Seat counts remain unverified. No new images or weapon presets were added.
+
 ## December 21, 2026 • codex/integration-cp03-08-09-10
 
 Reused CP03_EVIDENCE_2026-12-21.json and the four independent checkpoint reports. No new runtime verification. Keep the seat discrepancy unresolved. Sym.gg and Dr. Smiley Henry remain references only, with no new data rights.

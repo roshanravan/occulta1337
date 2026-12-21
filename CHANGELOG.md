@@ -1,5 +1,18 @@
 # Changelog
 
+## 5.10.0 - Private loadouts, PC performance and Legendary Misfits
+
+- **Personal Loadouts.** Open a compatible JSON archive and match local images by filename. Filter, search, favorite and compare observations. The viewer distinguishes incomplete attachments and tentative identities. It does not extract data from photos. Clear the session or reload to release the imported files. The historical archive remains separate.
+- **Privacy.** Private controls stay out of global search. File type checks, cleanup of temporary image URLs and cancellation of pending reads protect cleared sessions. Only synthetic fixtures are used in tests.
+- **PC Gaming and Gear.** The optimization guide covers CPU and GPU limits, input, displays and frame pacing. Frame analysis rejects invalid samples. Rapid keyboard reopening keeps the correct enlarged image. All 23 visuals work offline, including one public-domain reference photo and 22 labeled illustrations.
+- **Legendary Misfits.** Explore the founding story, rules and expressions. Search the expressions or copy one with a manual fallback. Prepare permission-based profile, achievement or gallery drafts locally. Drafts are not submitted automatically. The FAQ links to recruitment again. Invite availability has not been independently verified.
+- **Fieldcraft.** Vehicle guidance now flags conflicting capacity evidence without asserting a seat count. Research proposals remain outside gameplay guidance. Numerical weapon presets remain disabled pending rights and independent patch verification.
+- **Offline upgrade.** The v5.10.0 worker reloads core resources during installation, including the two new modules. Close older site tabs and reopen online once before going offline. Existing local storage and backup formats are unchanged. Use the same browser profile and site origin. Private imports are intentionally temporary.
+
+### Verification and limitations
+
+Integration passed 85 Node and 70 browser tests. Release testing adds native Chromium worker replacement, including a separate cache sentinel, synthetic saved records and offline reload. See [Actions](https://github.com/roshanravan/occulta1337/actions) for the exact commit results and live smoke check. Browser storage can still be cleared by users or browser policies. The site does not synchronize backups across devices. Clipboard contents remain under operating system control. Additional photographs, community material and weapon data require evidence and permission.
+
 ## 5.9.0 — Equipment gallery and historical loadouts
 
 All 23 equipment cards now use local media with enlargement, source attribution and offline support. The Xbox One reference photo is public domain. The other 22 visuals are labeled illustrations. Compare two archived configurations, save favorites and view previously reported mastery separately from live stats.

@@ -182,6 +182,7 @@ test('candidate worker replaces 5.9.0 cache and preserves local records offline'
   const audit=await page.evaluate(async()=>{
     async function stage(script){
       const events=new EventTarget()
+      events.location=location
       const worker=await import(script)
       worker.bindWorker(events)
       for (const name of ['install','activate']){
@@ -204,14 +205,14 @@ test('candidate worker replaces 5.9.0 cache and preserves local records offline'
     await stage('./candidate.mjs')
     const names=await caches.keys()
     const sentinel=await caches.match('./sentinel')
-    const cache=await caches.open('occulta-hq-integration-test')
+    const cache=await caches.open('occulta-hq-v5.10.0')
     return {before,keys:(await cache.keys()).map(r=>r.url),names,sentinel:await sentinel?.text()}
   })
   expect(audit.before.some(k=>k.endsWith('/index.html'))).toBe(true)
   expect(audit.before.some(k=>/private-loadouts|community-hq/.test(k))).toBe(false)
   expect(audit.names).toContain('other-app')
   expect(audit.names).not.toContain('occulta-hq-v5.9.0')
-  expect(audit.names).toContain('occulta-hq-integration-test')
+  expect(audit.names).toContain('occulta-hq-v5.10.0')
   expect(audit.sentinel).toBe('preserved')
   for(const name of ['private-loadouts','community-hq'])expect(audit.keys.some(k=>k.endsWith('/'+name+'.mjs'))).toBe(true)
 
@@ -223,6 +224,7 @@ test('candidate worker replaces 5.9.0 cache and preserves local records offline'
   await context.setOffline(true)
   await page.goto('/migration/?view=profile#community')
   await expect(page.locator('#misfits-draft-tools')).toBeVisible()
+  await expect(page.locator('footer')).toContainText('Website version 5.10.0')
   await expect(page.locator('#gear-xbox-one')).toHaveCount(1)
   await expect(page.getByRole('button',{name:/Favorite PW5A3/})).toHaveAttribute('aria-pressed','true')
   await page.setInputFiles('#private-json',json())
@@ -236,3 +238,51 @@ test('candidate worker replaces 5.9.0 cache and preserves local records offline'
   await expect(page.locator('#tip-seats')).not.toContainText(/two-seat|six seats/i)
   await expect(page.locator('#journal-list')).toContainText('Upgrade')
 })
+
+test('native upgrade retires the old worker without losing unrelated storage',async({playwright,baseURL})=>{
+  const context=await playwright.chromium.launchPersistentContext('',{baseURL})
+  try{
+    await checkNativeUpgrade(context.pages()[0],context)
+  }finally{await context.close()}
+})
+
+async function checkNativeUpgrade(page,context){
+  await page.goto('/upgrade/?old')
+  await page.evaluate(async()=>{await navigator.serviceWorker.ready})
+  await page.reload()
+  await page.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL.endsWith('/sw.js'))
+  // Allow the first-run browser cache initialization to finish before seeding.
+  await page.waitForTimeout(3000)
+  const records={
+    'hq-theme':'night','occulta-settings-notes':'Synthetic','occulta-aar':'Review',
+    'occulta-strategy-reviewed-v1':'["seats"]','occulta-fieldcraft-v1':'["seats"]',
+    'occulta-map-note:Operation Firestorm':'Map fixture','occulta-gear-layout':'list',
+    'occulta-loadout-favorites-v1':'["engineer-pw5a3"]',
+    'occulta-journal':'[{"map":"Example","date":"2026-12-21","result":"Other","note":"Upgrade"}]',
+    'occulta-benchmarks-v1':'[{"name":"Fixture","fps":100}]',
+    'occulta-academy-reflection-v1':'{"focus":"Practice"}'
+  }
+  await page.evaluate(async data=>{
+    Object.assign(localStorage,data)
+    await (await caches.open('other-app')).put('/sentinel',new Response('intact'))
+  },records)
+  expect(await page.evaluate(()=>caches.keys())).toEqual(expect.arrayContaining(['occulta-hq-v5.9.0','other-app']))
+  await page.evaluate(async()=>{await fetch('./next');await (await navigator.serviceWorker.ready).update()})
+  await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration())?.waiting)
+  // Leave the worker scope to release the last client of the old worker.
+  await page.goto('about:blank')
+  await expect.poll(()=>context.serviceWorkers().length).toBe(1)
+  await page.goto('/upgrade/?check')
+  await page.waitForFunction(async()=>(await navigator.serviceWorker.ready).active.state==='activated')
+  await expect.poll(()=>page.evaluate(()=>caches.has('occulta-hq-v5.9.0'))).toBe(false)
+  const names=await page.evaluate(()=>caches.keys())
+  expect(names).not.toContain('occulta-hq-v5.9.0')
+  expect(names).toContain('occulta-hq-v5.10.0')
+  expect(await page.evaluate(async()=>await (await caches.match('/sentinel'))?.text())).toBe('intact')
+  await context.setOffline(true)
+  await page.goto('/upgrade/?view=profile&native=510#community')
+  await expect(page.locator('footer')).toContainText('Website version 5.10.0')
+  await expect(page.locator('#misfits-draft-tools')).toBeVisible()
+  await expect(page.locator('#journal-list')).toContainText('Upgrade')
+  expect(await page.evaluate(()=>({...localStorage}))).toMatchObject(records)
+}
