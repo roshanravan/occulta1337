@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S84",
-  "microCheckpoint": "CP09.2",
+  "current": "S19",
+  "microCheckpoint": "CP03 research follow-up",
   "sessions": [
     {
       "id": "S01",
@@ -237,23 +237,28 @@
       "id": "S10",
       "checkpoint": "CP03",
       "title": "Official Battlefield research",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Official Battlefield research",
-      "implementation": "Reviewed official EA class, mode, vehicle and 1.3.3.0 patch guides.",
+      "implementation": "Reviewed official EA class, mode, vehicle and 1.3.3.0 patch guides. Reviewed eight official BF6 references including versioned 2.1.3.0 notes; audited source contradiction.",
       "files": [
         "docs/development/RESEARCH_REGISTER.md",
-        "assets/fieldcraft-data.mjs"
+        "assets/fieldcraft-data.mjs",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md"
+        "RESEARCH_REGISTER.md",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
         "77ec5d6"
       ],
       "tests": [
-        "Reviewed source attribution and limitations. Fieldcraft integrity test passed."
+        "Reviewed source attribution and limitations. Fieldcraft integrity test passed.",
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
       ],
-      "remaining": "Continue official evidence review for expanded coverage.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Official Battlefield research against CP03 in APPROVED_SCOPE.md and record evidence."
     },
@@ -263,22 +268,29 @@
       "title": "Reddit infantry",
       "status": "in_progress",
       "objective": "Reddit infantry",
-      "implementation": "Reviewed a community damage test as a provenance example. Revive discussion access was limited. PC revive interaction report found on Steam, with no current build verification.",
+      "implementation": "Reviewed a community damage test as a provenance example. Revive discussion access was limited. PC revive interaction report found on Steam, with no current build verification. Reviewed dated Reddit interaction report.",
       "files": [
-        "docs/development/RESEARCH_REGISTER.md"
+        "docs/development/RESEARCH_REGISTER.md",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
         "abd9770"
       ],
       "tests": [
         "Checked source limitations against the EA guides. No reproduction or patch match claimed.",
-        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published.",
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
       ],
-      "remaining": "S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.",
-      "blockers": [],
+      "remaining": "Reproduce contextual interaction on current PC build.",
+      "blockers": [
+        "No build-specific observation."
+      ],
       "completionCriteria": "Verify Reddit infantry against CP03 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -287,22 +299,29 @@
       "title": "Reddit vehicles",
       "status": "in_progress",
       "objective": "Reddit vehicles",
-      "implementation": "Reviewed non-squad vehicle spawning discussion. Unverified and conflicting claims excluded. Reviewed a second account of non-squad IFV access. Build and seat conditions unconfirmed.",
+      "implementation": "Reviewed non-squad vehicle spawning discussion. Unverified and conflicting claims excluded. Reviewed a second account of non-squad IFV access. Build and seat conditions unconfirmed. Reviewed dated Reddit vehicle deployment report.",
       "files": [
-        "docs/development/RESEARCH_REGISTER.md"
+        "docs/development/RESEARCH_REGISTER.md",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
         "abd9770"
       ],
       "tests": [
         "Checked source limitations against the EA guides. No reproduction or patch match claimed.",
-        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published.",
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
       ],
-      "remaining": "S11–S12: obtain dated, build-specific observations of Support revive controls and IFV deployment eligibility. Compare with the EA guides before adding claims. If inaccessible, continue S13–S15 creator and Steam research. Keep S58 numerical integration disabled.",
-      "blockers": [],
+      "remaining": "Verify vehicle variant, crew eligibility and occupancy on current build.",
+      "blockers": [
+        "Conflicting community observations."
+      ],
       "completionCriteria": "Verify Reddit vehicles against CP03 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -311,36 +330,53 @@
       "title": "YouTube infantry",
       "status": "in_progress",
       "objective": "YouTube infantry",
-      "implementation": " Identified a revive video lead. No transcript or timestamp claim.",
+      "implementation": " Identified a revive video lead. No transcript or timestamp claim. Identified two creator guides via public descriptions.",
       "files": [
-        "docs/development/RESEARCH_REGISTER.md"
+        "docs/development/RESEARCH_REGISTER.md",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
         "abd9770"
       ],
       "tests": [
-        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published.",
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
       ],
-      "remaining": "YouTube infantry",
-      "blockers": [],
+      "remaining": "Review video footage or accessible transcript with patch context.",
+      "blockers": [
+        "Metadata only."
+      ],
       "completionCriteria": "Verify YouTube infantry against CP03 in APPROVED_SCOPE.md and record evidence."
     },
     {
       "id": "S14",
       "checkpoint": "CP03",
       "title": "YouTube vehicles and gadgets",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "YouTube vehicles and gadgets",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Identified three creator vehicle guides via public descriptions.",
+      "files": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
+      ],
+      "research": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
+      ],
       "commits": [],
-      "tests": [],
-      "remaining": "YouTube vehicles and gadgets",
-      "blockers": [],
+      "tests": [
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
+      ],
+      "remaining": "Review footage/transcript; verify equipment and HUD in game.",
+      "blockers": [
+        "Metadata only."
+      ],
       "completionCriteria": "Verify YouTube vehicles and gadgets against CP03 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -349,35 +385,50 @@
       "title": "Steam and communities",
       "status": "in_progress",
       "objective": "Steam and communities",
-      "implementation": " Reviewed October 2025 Steam discussion about overlapping key bindings.",
+      "implementation": " Reviewed October 2025 Steam discussion about overlapping key bindings. Reviewed three forum/Steam reports, including an EA-labelled Steam reply.",
       "files": [
-        "docs/development/RESEARCH_REGISTER.md"
+        "docs/development/RESEARCH_REGISTER.md",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
+        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up",
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
         "abd9770"
       ],
       "tests": [
-        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published.",
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
       ],
-      "remaining": "Steam and communities",
-      "blockers": [],
+      "remaining": "Confirm current keybind and radar/seat behavior; no workaround asserted.",
+      "blockers": [
+        "No independent reproduction."
+      ],
       "completionCriteria": "Verify Steam and communities against CP03 in APPROVED_SCOPE.md and record evidence."
     },
     {
       "id": "S16",
       "checkpoint": "CP03",
       "title": "Previous Battlefield titles",
-      "status": "pending",
+      "status": "completed",
       "objective": "Previous Battlefield titles",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Compared official Battlefield V and 2042 guides and explicitly separated historical mechanics.",
+      "files": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
+      ],
+      "research": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
+      ],
       "commits": [],
-      "tests": [],
-      "remaining": "Previous Battlefield titles",
+      "tests": [
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Previous Battlefield titles against CP03 in APPROVED_SCOPE.md and record evidence."
     },
@@ -385,14 +436,22 @@
       "id": "S17",
       "checkpoint": "CP03",
       "title": "Comparable games",
-      "status": "pending",
+      "status": "completed",
       "objective": "Comparable games",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Compared official Halo Infinite and historical Overwatch documentation; limited transfer to UI/objective review principles.",
+      "files": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
+      ],
+      "research": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
+      ],
       "commits": [],
-      "tests": [],
-      "remaining": "Comparable games",
+      "tests": [
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Comparable games against CP03 in APPROVED_SCOPE.md and record evidence."
     },
@@ -400,45 +459,75 @@
       "id": "S18",
       "checkpoint": "CP03",
       "title": "Consolidation",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Consolidation",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Created 18 deduplicated research-only exercise candidates with traceable sources; 10 existing cards reviewed.",
+      "files": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
+      ],
+      "research": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
+      ],
       "commits": [],
-      "tests": [],
-      "remaining": "Consolidation",
-      "blockers": [],
+      "tests": [
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
+      ],
+      "remaining": "Expand coverage to quality-controlled 200–300 useful distinct tips, without padding.",
+      "blockers": [
+        "Candidate list not production-ready."
+      ],
       "completionCriteria": "Verify Consolidation against CP03 in APPROVED_SCOPE.md and record evidence."
     },
     {
       "id": "S19",
       "checkpoint": "CP03",
       "title": "Verification",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Verification",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Performed document-level review; nine existing cards supported, one conflicting; recorded three reproduction gates.",
+      "files": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
+      ],
+      "research": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
+      ],
       "commits": [],
-      "tests": [],
-      "remaining": "Verification",
-      "blockers": [],
+      "tests": [
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
+      ],
+      "remaining": "Verify current game build and resolve conflict; independent in-game checks outstanding.",
+      "blockers": [
+        "No BF6 runtime access."
+      ],
       "completionCriteria": "Verify Verification against CP03 in APPROVED_SCOPE.md and record evidence."
     },
     {
       "id": "S20",
       "checkpoint": "CP03",
       "title": "Research audit",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Research audit",
-      "implementation": "",
-      "files": [],
-      "research": [],
+      "implementation": "Audited source/candidate integrity and all ten cards; six local Node checks passed.",
+      "files": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json",
+        "tests/cp03-evidence.test.mjs",
+        "docs/development/CHATGPT_CP03_HANDOVER.md"
+      ],
+      "research": [
+        "docs/development/CP03_EVIDENCE_2026-12-21.json"
+      ],
       "commits": [],
-      "tests": [],
-      "remaining": "Research audit",
-      "blockers": [],
+      "tests": [
+        "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
+      ],
+      "remaining": "Finish full coverage, rights and publication-gate audit.",
+      "blockers": [
+        "Current bounded audit does not close full CP03."
+      ],
       "completionCriteria": "Verify Research audit against CP03 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -2679,8 +2768,8 @@
       "completionCriteria": "Verify v6 milestone against CP12 in APPROVED_SCOPE.md and record evidence."
     }
   ],
-  "executionStatus": "active",
-  "nextAction": "Owner-selected next checkpoint CP03: bounded Battlefield community source research and verification. Preserve CP08 and CP10 private data/consent gates, pending browser tests and all other roadmap items. No production deployment.",
+  "executionStatus": "paused_for_handoff",
+  "nextAction": "Resolve conflicting IFV/MBT seat count in existing seats card with conditional, non-numeric text on a tested branch; run legitimate current-build PC game UI checks for revive, smoke, interaction and vehicle HUD before publishing candidates. Continue outstanding CP08/CP09/CP10 permissions and browser QA; no deployment.",
   "productionCommit": "8b140945a35b15f96208a8bb372b1756b86a5c35",
   "branch": "chatgpt/cp09-cp10"
 }
