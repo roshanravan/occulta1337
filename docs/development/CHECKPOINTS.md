@@ -29,3 +29,24 @@ Owner approved all 185 roadmap items and 112 planned sessions. Execute one bound
 ## Current checkpoint
 
 CP09.2 • codex/strategy-first. Verified production 8b14094. See DEVELOPMENT_STATUS.md for release evidence. S84: review exact-model, reuse-cleared photography against GEAR_AUDIT.json, starting with the G913 and Kraken V4. Keep the local illustrations when evidence is missing. Continue S13–S15 source verification while awaiting rights. Do not begin another major milestone before the gallery priority is resolved.
+
+
+## Independent branch checkpoint — 2026-12-21
+`chatgpt/cp09-cp10` only; CP08 and CP10 bounded work plus CP03 research pass. The table below supersedes stale status labels above for this branch, not the Codex recovery branch or main.
+
+| CP | Completed | In progress | Pending | Total |
+|---|---:|---:|---:|---:|
+| CP01 | 1 | 0 | 0 | 1 |
+| CP02 | 7 | 0 | 0 | 7 |
+| CP03 | 4 | 8 | 0 | 12 |
+| CP04 | 18 | 0 | 0 | 18 |
+| CP05 | 12 | 0 | 0 | 12 |
+| CP06 | 2 | 3 | 2 | 7 |
+| CP07 | 0 | 2 | 11 | 13 |
+| CP08 | 3 | 5 | 0 | 8 |
+| CP09 | 2 | 5 | 1 | 8 |
+| CP10 | 2 | 4 | 0 | 6 |
+| CP11 | 0 | 0 | 7 | 7 |
+| CP12 | 0 | 0 | 13 | 13 |
+
+51/112 completed; 27 in progress; 34 pending. CP03 remains partial. See CHATGPT_CP03_HANDOVER.md. No production deployment. Next: Resolve conflicting IFV/MBT seat count in existing seats card with conditional, non-numeric text on a tested branch; run legitimate current-build PC game UI checks for revive, smoke, interaction and vehicle HUD before publishing candidates. Continue outstanding CP08/CP09/CP10 permissions and browser QA; no deployment.
