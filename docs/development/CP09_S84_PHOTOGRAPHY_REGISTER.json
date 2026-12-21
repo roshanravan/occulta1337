@@ -1,0 +1,442 @@
+{
+  "checkpoint": "CP09/S84",
+  "research_date": "2026-12-21",
+  "base": "9f482f34669f0a57ee9f7bc918efca86a026513e",
+  "production_baseline": "v5.10.0 / dca93105d62ae7590fb1c4fbc1b84ef734f5756f",
+  "status": "research complete; photography acceptance open",
+  "scope": "Public links and rights research only. No downloads, image copies, code changes, deployment, rights requests or ownership assumptions. Product image leads may be renders; actual photo provenance requires follow-up.",
+  "summary": {
+    "inventory": 23,
+    "existing_photo_out_of_scope": 1,
+    "audited": 22,
+    "exact_model_lead": 10,
+    "variant_confirmation": 5,
+    "identity_missing": 7,
+    "cleared_new_images": 0,
+    "retained_illustrations": 22,
+    "source_leads": 20
+  },
+  "excluded": {
+    "model": "Xbox One Controller",
+    "asset": "assets/gear/xbox-one.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Microsoft-Xbox-One-controller.jpg",
+    "note": "Existing public-domain family reference per prior register; unchanged. Not verification of exact owned revision."
+  },
+  "items": [
+    {
+      "model": "PowerSpec G913",
+      "asset": "assets/gear/tower.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://powerspec.com/product/700439?image=7"
+      ],
+      "evidence": "Official G913 SKU 700439 gallery identifies front image 700439_916445_07_front_zoom.jpg. Previous Micro Center direct URL was 403 per baseline. Gallery page indexing is evidence, not binary verification.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://www.microcenter.com/site/customer-support/copyrights-trademarks.aspx",
+        "finding": "Micro Center identifies site material as protected, with copyright held by it or original creators; no PowerSpec gallery-specific public redistribution license located."
+      },
+      "owner_information_needed": "None for named model; inspect owner tower photo if available.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "PNY GeForce RTX 5080",
+      "asset": "assets/gear/gpu.svg",
+      "identity": "variant_confirmation",
+      "source_urls": [
+        "https://www.pny.com/company/press-center/press-images/geforce-graphics-cards",
+        "https://www.pny.com/geforce-rtx-5080-models"
+      ],
+      "evidence": "PNY offers separate RGB/non-RGB, OC and slim variants. Press galleries list high/low-resolution options; cannot pick exact one from RTX 5080 alone.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://www.pny.com/company/legal/terms-of-use",
+        "finding": "Indexed official terms restrict public display, redistribution, alteration and mirroring without authorization. Press downloads are offered, but no grant for this personal website/repository/offline distribution was identified. Direct terms open was unavailable; do not treat search excerpt as permission."
+      },
+      "owner_information_needed": "PNY part number (not serial) or photo of fan/shroud.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "MSI MAG X870E TOMAHAWK WIFI",
+      "asset": "assets/gear/board.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-WIFI",
+        "https://storage-asset.msi.com/specSheet/us/mb/MAG%20X870E%20TOMAHAWK%20WIFI.pdf#page=1",
+        "https://www.tomshardware.com/reviews/msi-x870e-tomahawk-wifi-motherboard-review"
+      ],
+      "evidence": "Official standalone model, datasheet board and box, independent review candidate; not the prior whole-system bundle. Exact X870E, not X870.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://us.msi.com/page/website-terms-of-use",
+        "finding": "Official terms restrict publication on other servers/websites without express consent; downloadable material exception is personal/informational and not for network posting."
+      },
+      "owner_information_needed": "None for model; board photo may be difficult without opening case.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "2 TB internal SSD",
+      "asset": "assets/gear/ssd.svg",
+      "identity": "identity_missing",
+      "source_urls": [],
+      "evidence": "Capacity alone does not identify manufacturer, form factor, or SKU; no defensible exact-image candidate.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": null,
+        "finding": "No affirmative asset-specific grant located in bounded public research; not a claim that permission is impossible."
+      },
+      "owner_information_needed": "Read model from local storage settings/utility; remove serial or device identifiers.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Crucial P3 4 TB",
+      "asset": "assets/gear/p3.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://www.newegg.com/p/3C6-00T1-001G3?Item=9SIBT4YK961574",
+        "https://nikktech.com/main/articles/pc-hardware/storage/solid-state-drives/13537-crucial-p3-4tb-m-2-nvme-ssd-review?start=2"
+      ],
+      "evidence": "Exact CT4000P3SSD8 listed with product image; independent 4TB review lead. P3 is not P3 Plus, and alternate capacity labels are not substitutes.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://device.report/m/df58da0d26b8173c431b7408cb27bcf5464456e4d4c613fce93b1d830cafa181.pdf#page=62",
+        "finding": "Third-party-hosted historical brand guide distinguishes approved company assets and obtaining rights from image owners. This is not a current asset-specific authorization; no license for selected retailer/reviewer photo found."
+      },
+      "owner_information_needed": "Confirm CT4000P3SSD8 against device record before asset selection.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "SABRENT Rocket Q 8 TB",
+      "asset": "assets/gear/rocket.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://sabrent.com/products/sb-rktq-8tb",
+        "https://www.windowscentral.com/sabrent-rocket-q-8tb-review",
+        "https://www.pcgamer.com/sabrent-rocket-q-8tb-ssd-review-benchmarks/"
+      ],
+      "evidence": "Official SB-RKTQ-8TB product plus model/capacity-specific reviews; no grant found for manufacturer or publisher imagery.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": null,
+        "finding": "No affirmative asset-specific grant located in bounded public research; not a claim that permission is impossible."
+      },
+      "owner_information_needed": "Confirm capacity/model label; no teardown requested.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "ASUS TUF Gaming A1",
+      "asset": "assets/gear/tuf.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://www.asus.com/motherboards-components/data-storage/tuf-gaming/tuf-gaming-a1/",
+        "https://www.alktech.co/articles/review-asus-tuf-gaming-a1-m.2-ssd-enclosure"
+      ],
+      "evidence": "A1 enclosure front-view product lead and model-specific review; avoid A2 or similarly named laptop.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://channel.asus.com/guideline/inner?index=asusCopyright_en",
+        "finding": "Indexed channel copyright guidelines apply to already licensed or authorized parties; not a blanket public license. Press gallery carries all-rights-reserved notice. No project-specific grant found."
+      },
+      "owner_information_needed": "None for named model.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "WD My Cloud Home 4 TB",
+      "asset": "assets/gear/cloud.svg",
+      "identity": "variant_confirmation",
+      "source_urls": [
+        "https://www.westerndigital.com/products/cloud-storage/wd-my-cloud-home",
+        "https://www.bestbuy.com/site/wd-my-cloud-home-4tb-personal-cloud-white/5990204.p"
+      ],
+      "evidence": "4TB single-drive candidate WDBVXC0040HWT-NESN, retailer gallery. Distinguish Home from Home Duo; confirm exact SKU before claiming owner's unit.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://www.westerndigital.com/legal/terms-of-use",
+        "finding": "Official terms restrict republication, distribution and modification without prior permission; limited personal access does not establish rights to host publicly."
+      },
+      "owner_information_needed": "Confirm 4TB single-drive product model suffix, no serial.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "ASUS ROG Swift PG32UCDM",
+      "asset": "assets/gear/display.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://rog.asus.com/us/monitors/27-to-31-5-inches/rog-swift-oled-pg32ucdm/gallery/",
+        "https://press.asus.com/media/photos/118/albums/684/",
+        "https://www.techspot.com/review/2805-asus-rog-swift-pg32ucdm/"
+      ],
+      "evidence": "Exact pressroom album has left and front PNG with PG32UCDM in filenames, including prior front filename; corroborates model rather than PG32UCDP or other revision. Independent review lead. Actual media type/permission not established by gallery labels.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://channel.asus.com/guideline/inner?index=asusCopyright_en",
+        "finding": "Indexed channel copyright guidelines apply to already licensed or authorized parties; not a blanket public license. Press gallery carries all-rights-reserved notice. No project-specific grant found."
+      },
+      "owner_information_needed": "Confirm no alternate model suffix if owner's unit differs.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "ROG Falchion Ace 75 HE",
+      "asset": "assets/gear/keyboard.svg",
+      "identity": "variant_confirmation",
+      "source_urls": [
+        "https://rog.asus.com/keyboards/keyboards/aura-rgb/rog-falchion-ace-75-he/gallery/",
+        "https://press.asus.com/media/photos/172/albums/1147/"
+      ],
+      "evidence": "Exact keyboard family gallery plus Lava Red scenario photo album. Official page also shows black and white; no arbitrary color selection.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://channel.asus.com/guideline/inner?index=asusCopyright_en",
+        "finding": "Indexed channel copyright guidelines apply to already licensed or authorized parties; not a blanket public license. Press gallery carries all-rights-reserved notice. No project-specific grant found."
+      },
+      "owner_information_needed": "Color/finish (black, white, or other), model label if available.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Razer Viper V4 Pro",
+      "asset": "assets/gear/mouse.svg",
+      "identity": "variant_confirmation",
+      "source_urls": [
+        "https://www.razer.com/gaming-mice/razer-viper-v4-pro",
+        "https://www.razer.com/p/RZ01-05630100-R3U1?cid=razerid_recommendation",
+        "https://www.pcgamer.com/hardware/gaming-mice/razer-viper-v4-pro-review/"
+      ],
+      "evidence": "Exact V4 Pro product; black variant image and independent review lead. Owner color not established.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://www.razer.com/legal/trademark-use-guidelines",
+        "finding": "Official guidelines require written consent for reproducing or adapting creative assets; identifying a product by name is distinct from licensing photos."
+      },
+      "owner_information_needed": "Color and part number if known.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Razer Sphex V3 Large",
+      "asset": "assets/gear/mat.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://www.razer.com/gaming-mouse-mats/Razer-Sphex-V3/RZ02-03820200-R3U1"
+      ],
+      "evidence": "Official gallery identifies Sphex V3 Large (US part RZ02-03820200-R3U1); not Small.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://www.razer.com/legal/trademark-use-guidelines",
+        "finding": "Official guidelines require written consent for reproducing or adapting creative assets; identifying a product by name is distinct from licensing photos."
+      },
+      "owner_information_needed": "None for named size/model.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Beyerdynamic MMX 330 PRO",
+      "asset": "assets/gear/mmx.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://north-america.beyerdynamic.com/p/mmx-330-pro",
+        "https://api.beyerdynamic.de/amfile/file/download/file/1765/#page=1"
+      ],
+      "evidence": "Official model and manufacturer datasheet with centered product photo; open-back MMX 330 PRO not MMX 300 PRO. No separate image redistribution grant found.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": null,
+        "finding": "No affirmative asset-specific grant located in bounded public research; not a claim that permission is impossible."
+      },
+      "owner_information_needed": "None for named model.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Razer Kraken V4",
+      "asset": "assets/gear/kraken.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://www.razer.com/gaming-headsets/razer-kraken-v4/RZ04-05170100-R3U1"
+      ],
+      "evidence": "Official exact base V4 black SKU and multiple gallery views. Prior retailer image failed Chromium display per baseline. Exclude Kraken V4 X/Pro; no inferred owner finish beyond listing.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://www.razer.com/legal/trademark-use-guidelines",
+        "finding": "Official guidelines require written consent for reproducing or adapting creative assets; identifying a product by name is distinct from licensing photos."
+      },
+      "owner_information_needed": "Confirm black or different finish if applicable.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "GameSir G7 HE",
+      "asset": "assets/gear/gamesir.svg",
+      "identity": "variant_confirmation",
+      "source_urls": [
+        "https://gamesir.com/products/gamesir-g7-he-xbox-controller/buy",
+        "https://gamesir.com/products/gamesir-g7-he-xbox-controller/buy?variant=44704071221482"
+      ],
+      "evidence": "Exact G7 HE wired Xbox family and black gallery lead; previous white lead was unconfirmed. Avoid G7 SE and alternate colors.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://gamesir.com/pages/terms-of-use",
+        "finding": "Site terms reviewed through search; no affirmative permission for this specific product photo and public offline redistribution was established."
+      },
+      "owner_information_needed": "Confirm color/edition.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Elgato Stream Deck Pedal",
+      "asset": "assets/gear/pedal.svg",
+      "identity": "exact_model_lead",
+      "source_urls": [
+        "https://www.elgato.com/us/en/p/stream-deck-pedal",
+        "https://www.gamesradar.com/elgato-stream-deck-pedal-review/"
+      ],
+      "evidence": "Manufacturer gallery plus actual review photo explicitly credited to Future/Alex Berry. No license for this site confirmed.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://www.gamesradar.com/elgato-stream-deck-pedal-review/",
+        "finding": "Review credits Future/Alex Berry; that is attribution, not a reuse license. No product photo license identified."
+      },
+      "owner_information_needed": "None for named model.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Huuger 6-Drawer RGB Gaming Desk",
+      "asset": "assets/gear/desk.svg",
+      "identity": "identity_missing",
+      "source_urls": [
+        "https://huuger.com/products/huuger-gaming-desk-with-6-drawers-computer-desk-with-led-lights-power-outlets-and-type-c-47-inch-office-table-with-storage-monitor-stand-writing-work-home-office-bedroom-study-black"
+      ],
+      "evidence": "Candidate family 47-inch 6-drawer desk; URL says black while indexed title says white, so do not infer finish or size.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": null,
+        "finding": "No affirmative asset-specific grant located in bounded public research; not a claim that permission is impossible."
+      },
+      "owner_information_needed": "Width, finish, purchase model or photo.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "La-Z-Boy Manager’s Chair",
+      "asset": "assets/gear/chair.svg",
+      "identity": "identity_missing",
+      "source_urls": [
+        "https://www.staples.com/la-z-boy-ergonomic-mesh-task-chair-black-60021/product_24399250",
+        "https://www.staples.com/la-z-boy-aberdeen-bonded-leather-executive-chair-beige-lf51122/product_24432650"
+      ],
+      "evidence": "Examples show distinct La-Z-Boy models, not evidence that either is owner's chair; no exact model photo selected.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": null,
+        "finding": "No affirmative asset-specific grant located in bounded public research; not a claim that permission is impossible."
+      },
+      "owner_information_needed": "Model, upholstery/color; sanitized underside label or photo.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "QυτοOL Lumbar Support Pillow",
+      "asset": "assets/gear/pillow.svg",
+      "identity": "identity_missing",
+      "source_urls": [
+        "https://www.qutool.com/products/lumbar-support-pillow-for-office-chair",
+        "https://www.qutool.com/products/qutool-lumbar-support-pillow",
+        "https://www.qutool.com/products/qutool-lumbar-support-pillow-low-back"
+      ],
+      "evidence": "QUTOOL is a plausible spelling, with several variants; do not silently correct repository identity without owner confirmation.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": null,
+        "finding": "No affirmative asset-specific grant located in bounded public research; not a claim that permission is impossible."
+      },
+      "owner_information_needed": "Confirm brand/model, color and shape.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Memory-foam gel wrist rests",
+      "asset": "assets/gear/rests.svg",
+      "identity": "identity_missing",
+      "source_urls": [],
+      "evidence": "Generic memory-foam gel wrist rests: no brand, model, quantity or size to distinguish candidates.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": null,
+        "finding": "No affirmative asset-specific grant located in bounded public research; not a claim that permission is impossible."
+      },
+      "owner_information_needed": "Brand/model or owner photo; keyboard/mouse rest sizes.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Coca-Cola 4L Retro Mini Fridge",
+      "asset": "assets/gear/fridge.svg",
+      "identity": "identity_missing",
+      "source_urls": [
+        "https://www.koolatron.com/products/coca-cola-smile-mini-fridge",
+        "https://www.koolatron.com/products/coca-cola-world-mini-fridge",
+        "https://www.koolatron.com/collections/coca-cola"
+      ],
+      "evidence": "Multiple 4L Coca-Cola branded designs and finishes; Smile and World series are candidate examples, not owner's fridge.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": null,
+        "finding": "No affirmative asset-specific grant located in bounded public research; not a claim that permission is impossible."
+      },
+      "owner_information_needed": "Maker, model and front artwork; owner image recommended.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    },
+    {
+      "model": "Star Wars Count Dooku curved-hilt lightsaber",
+      "asset": "assets/gear/hilt.svg",
+      "identity": "identity_missing",
+      "source_urls": [
+        "https://www.starwars.com/databank/count-dookus-lightsaber",
+        "https://89sabers.com/product/dooku-hilt/",
+        "https://ultrasabers.com/character-lightsabers/count-dooku-lightsabers/"
+      ],
+      "evidence": "Official fictional design reference and multiple replica suppliers; not proof of particular replica or rights to branded images.",
+      "rights_status": "not_cleared",
+      "rights_evidence": {
+        "url": "https://help.starwars.com/article/starwars-can-i-get-permission-to-use-star-wars-property",
+        "finding": "Official help points to Disney licensing for use of property; no permission for any replica maker's photograph or branded artwork was established."
+      },
+      "owner_information_needed": "Replica manufacturer/edition or owner photo; do not substitute movie art.",
+      "action": "retain_existing_illustration",
+      "downloaded": false,
+      "approved_asset": null
+    }
+  ]
+}
