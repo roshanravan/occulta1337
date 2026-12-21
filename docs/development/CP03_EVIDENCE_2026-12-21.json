@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "checkpoint": "CP03",
+  "reviewed": "2026-12-21",
+  "scope": "Video-game mechanics and UI only; no private user data, no copied media or transcripts, no numerical weapon data.",
+  "publication": "research-only; candidate entries may not be rendered",
+  "sources": [
+    {
+      "id": "EA01",
+      "session": "S10",
+      "kind": "official",
+      "game": "Battlefield 6",
+      "url": "https://help.ea.com/en/articles/battlefield/battlefield-6/class-guide/",
+      "observed": "Class guide; revive progress, defibrillator charge, support resupply, Recon spotting, Assault health and Engineer repair documented.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "EA02",
+      "session": "S10",
+      "kind": "official",
+      "game": "Battlefield 6",
+      "url": "https://help.ea.com/en/articles/battlefield/battlefield-6/game-modes/",
+      "observed": "Conquest, Breakthrough, Rush, King of the Hill, and rotating playlists documented.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "EA03",
+      "session": "S10",
+      "kind": "official",
+      "game": "Battlefield 6",
+      "url": "https://help.ea.com/en/articles/battlefield/battlefield-6/vehicles-guide/",
+      "observed": "Vehicle types, capacity, controls, deployment and customization; seat count conflicts with EA06.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "EA04",
+      "session": "S10",
+      "kind": "official",
+      "game": "Battlefield 6",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/new-player-guide-to-battlefield-6",
+      "observed": "Contextual revive, dragging restrictions, squad and Support revive eligibility; initiation practice.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "EA05",
+      "session": "S10",
+      "kind": "official",
+      "game": "Battlefield 6",
+      "url": "https://help.ea.com/en/articles/battlefield/battlefield-6/how-to-build-loadouts/",
+      "observed": "Game smoke affects spotting markers; loadout selections save automatically.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "EA06",
+      "session": "S10",
+      "kind": "official",
+      "game": "Battlefield 6",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/vehicles",
+      "observed": "Vehicle-specific squad-spawn descriptions and seat counts conflict with EA03; customizable spotting equipment, assisted practice.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "EA07",
+      "session": "S10",
+      "kind": "official",
+      "game": "Battlefield 6",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/squad-tactics-how-to-win-in-battlefield",
+      "observed": "Squad communication, revive eligibility and canceling a revive documented.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "EA08",
+      "session": "S10",
+      "kind": "patch_note",
+      "game": "Battlefield 6",
+      "url": "https://www.ea.com/games/battlefield/battlefield-6/news/battlefield-6-game-update-2-1-3-0",
+      "observed": "Patch notes document correction to Skip Revive toggle after repeat elimination; not proof other revive bugs are fixed.",
+      "sourceDate": "2026-12-08",
+      "build": "2.1.3.0",
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "R01",
+      "session": "S11",
+      "kind": "community_report",
+      "game": "Battlefield 6",
+      "url": "https://www.reddit.com/r/Battlefield/comments/1w95z3x/drag_to_revive_without_taking_their_kit/",
+      "observed": "Reported ambiguity between interacting with downed player and kit pickup. No reproducible build.",
+      "sourceDate": "2026-09-06",
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "R02",
+      "session": "S12",
+      "kind": "community_report",
+      "game": "Battlefield 6",
+      "url": "https://www.reddit.com/r/Battlefield/comments/1pnc1xl/why_cant_we_spawn_into_heli_gunner_seats_of/",
+      "observed": "Conflicting player reports about joining helicopter seats through deployment UI; no build.",
+      "sourceDate": "2025-12-15",
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "Y01",
+      "session": "S13",
+      "kind": "video_metadata",
+      "game": "Battlefield 6",
+      "url": "https://www.youtube.com/watch?v=DEX72tfm1ZU",
+      "observed": "Fallout Plays beginner guide; description lists squad, revive and respawn topics. No footage or transcript inspected.",
+      "sourceDate": "2025-10-15",
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "Y02",
+      "session": "S13",
+      "kind": "video_metadata",
+      "game": "Battlefield 6",
+      "url": "https://www.youtube.com/watch?v=qvGkGnGHvoo",
+      "observed": "Arekkz Gaming beginner guide; description references revive, spotting, class roles and objective UI. No footage or transcript inspected.",
+      "sourceDate": "2025-10-15",
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "Y03",
+      "session": "S14",
+      "kind": "video_metadata",
+      "game": "Battlefield 6",
+      "url": "https://www.youtube.com/watch?v=hR9IKbs7F7w",
+      "observed": "GhostGaming IFV guide; description lists vehicle equipment, settings and crew roles. No footage or transcript inspected.",
+      "sourceDate": "2025-12-08",
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "Y04",
+      "session": "S14",
+      "kind": "video_metadata",
+      "game": "Battlefield 6",
+      "url": "https://www.youtube.com/watch?v=cIMR78ypbwM",
+      "observed": "Koraske IFV guide; description lists role and loadout topics. No footage or transcript inspected.",
+      "sourceDate": "2026-08-06",
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "Y05",
+      "session": "S14",
+      "kind": "video_metadata",
+      "game": "Battlefield 6",
+      "url": "https://www.youtube.com/watch?v=W3nn13bxOEI",
+      "observed": "EclipseFPS ground vehicle guide; description lists minimap and vehicle categories. No footage or transcript inspected.",
+      "sourceDate": "2026-08-05",
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "C01",
+      "session": "S15",
+      "kind": "community_report",
+      "game": "Battlefield 6",
+      "url": "https://steamcommunity.com/app/2807960/discussions/0/581678423013033869/",
+      "observed": "Steam thread contains EA-labelled response concerning contextual kit pickup/revive overlap; workaround remains untested, not a patch note.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "C02",
+      "session": "S15",
+      "kind": "community_report",
+      "game": "Battlefield 6",
+      "url": "https://forums.ea.com/idea/battlefield-6-bug-reports-en/ifv-gunner-gadget-unlock-bug/13231985",
+      "observed": "Forum participants disagree about editable IFV gunner equipment; radar and seat claims need reproduction.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "C03",
+      "session": "S15",
+      "kind": "community_report",
+      "game": "Battlefield 6",
+      "url": "https://forums.ea.com/discussions/battlefield-6-general-discussion-en/bring-back-the-2042-revive/12915263",
+      "observed": "Player compares revive controls across titles; no current build evidence.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "H01",
+      "session": "S16",
+      "kind": "historical",
+      "game": "Battlefield 2042",
+      "url": "https://www.ea.com/games/battlefield/battlefield-2042/tips-and-tricks-hub/how-to-play-conquest",
+      "observed": "Historical objective ownership and reinforcement drain; no BF6-specific mechanics inferred.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "H02",
+      "session": "S16",
+      "kind": "historical",
+      "game": "Battlefield V",
+      "url": "https://www.ea.com/games/battlefield/news/how-to-use-reinforcements",
+      "observed": "Historical team-objective rewards; BFV point system not transferable to BF6.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "G01",
+      "session": "S17",
+      "kind": "comparative",
+      "game": "Halo Infinite",
+      "url": "https://www.halowaypoint.com/en-nz/halo-infinite/multiplayer",
+      "observed": "Strongholds and Extraction examples motivate objective-state recognition; no BF6 scoring inferred.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    },
+    {
+      "id": "G02",
+      "session": "S17",
+      "kind": "comparative",
+      "game": "Overwatch",
+      "url": "https://overwatch.blizzard.com/en-us/news/patch-notes/beta/2022/04/",
+      "observed": "Historical beta Push objective changes motivate HUD reassessment; no current Overwatch or BF6 scoring inferred.",
+      "sourceDate": null,
+      "build": null,
+      "accessed": "2026-12-21",
+      "redistribution": "not established; URL and original paraphrase only"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "F01",
+      "session": "S10",
+      "source": "EA04",
+      "title": "Revive eligibility",
+      "exercise": "Compare squad and non-squad revive prompts using different game classes.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F02",
+      "session": "S10",
+      "source": "EA01",
+      "title": "Revive charge",
+      "exercise": "Compare the post-revive health bar after different defibrillator charge states.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F03",
+      "session": "S10",
+      "source": "EA01",
+      "title": "Interrupted revive",
+      "exercise": "Observe whether the on-screen progress indicator resumes after cancellation.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F04",
+      "session": "S10",
+      "source": "EA04",
+      "title": "Prone drag availability",
+      "exercise": "Check the displayed revive/drag interaction prompts in standing and prone avatar states.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F05",
+      "session": "S10",
+      "source": "EA05",
+      "title": "Smoke marker test",
+      "exercise": "Compare HUD spotting markers before and during the in-game smoke effect.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F06",
+      "session": "S10",
+      "source": "EA05",
+      "title": "Loadout persistence",
+      "exercise": "Modify a non-sensitive loadout preference, return to the menu and check whether it persisted.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F07",
+      "session": "S10",
+      "source": "EA02",
+      "title": "King of the Hill state",
+      "exercise": "Identify the active scoring objective from the HUD before choosing a spawn.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F08",
+      "session": "S10",
+      "source": "EA02",
+      "title": "Playlist availability",
+      "exercise": "Compare the current Play menu with a guide before selecting a drill.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F09",
+      "session": "S10",
+      "source": "EA03",
+      "title": "Vehicle control profiles",
+      "exercise": "Review vehicle-specific input settings instead of assuming infantry bindings carry over.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F10",
+      "session": "S10",
+      "source": "EA06",
+      "title": "Vehicle practice",
+      "exercise": "Check whether the selected practice playlist offers the requested vehicle and seat.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F11",
+      "session": "S10",
+      "source": "EA07",
+      "title": "Squad request clarity",
+      "exercise": "Practice a short in-game request, including the objective icon and requested support.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F12",
+      "session": "S10",
+      "source": "EA08",
+      "title": "Skip Revive regression",
+      "exercise": "In a permitted private game, check that the toggle stays in its selected state across respawn cycles.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F13",
+      "session": "S11",
+      "source": "R01",
+      "title": "Kit pickup ambiguity",
+      "exercise": "Record the displayed contextual prompt before any interaction; compare PC input settings.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F14",
+      "session": "S12",
+      "source": "R02",
+      "title": "Vehicle join eligibility",
+      "exercise": "Test available deployment icons for squad vs non-squad vehicle seats, controlling for occupancy.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F15",
+      "session": "S15",
+      "source": "C02",
+      "title": "IFV HUD capability",
+      "exercise": "Record vehicle variant, selected equipment and driver versus passenger HUD; no radar guarantee.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F16",
+      "session": "S16",
+      "source": "H01",
+      "title": "Objective state reflection",
+      "exercise": "Draft a post-match journal prompt about whether the player checked the current objective.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F17",
+      "session": "S17",
+      "source": "G01",
+      "title": "Mode-specific score interpretation",
+      "exercise": "Practice identifying the scoring objective in the current game rather than transferring another game's rules.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    },
+    {
+      "id": "F18",
+      "session": "S17",
+      "source": "G02",
+      "title": "Objective update recognition",
+      "exercise": "Draft a UI quiz asking which objective indicator changed; use BF6 screenshots only with permission.",
+      "game": "Battlefield 6",
+      "status": "candidate only",
+      "build": null,
+      "publish": false
+    }
+  ],
+  "existingCardAudit": [
+    {
+      "id": "capture",
+      "status": "documented",
+      "sources": [
+        "EA02"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "revive",
+      "status": "documented",
+      "sources": [
+        "EA01"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "repair",
+      "status": "documented",
+      "sources": [
+        "EA01"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "spot",
+      "status": "documented",
+      "sources": [
+        "EA01"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "adrenaline",
+      "status": "documented",
+      "sources": [
+        "EA01"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "sector",
+      "status": "documented",
+      "sources": [
+        "EA02"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "supply",
+      "status": "documented",
+      "sources": [
+        "EA01"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "rush",
+      "status": "documented",
+      "sources": [
+        "EA02"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "seats",
+      "status": "conflicting",
+      "sources": [
+        "EA03",
+        "EA06"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    },
+    {
+      "id": "air",
+      "status": "documented",
+      "sources": [
+        "EA03",
+        "EA06"
+      ],
+      "build": null,
+      "independentlyVerified": false
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "X01",
+      "sources": [
+        "EA03",
+        "EA06"
+      ],
+      "summary": "EA Help lists six IFV seats and two tank seats; EA vehicle article lists five IFV seats and four tank positions including exterior riders. No confirmed build or counting convention. Do not assert either count as current.",
+      "next": "Correct seats card on a tested development change using conditional wording without exact counts; validate variant and physical/exterior slots in-game."
+    },
+    {
+      "id": "X02",
+      "sources": [
+        "R01",
+        "C01",
+        "C03"
+      ],
+      "summary": "Context interaction overlap and proposed workarounds are reports only.",
+      "next": "Record PC bindings, mode, build and prompt selection."
+    },
+    {
+      "id": "X03",
+      "sources": [
+        "EA06",
+        "R02",
+        "C02"
+      ],
+      "summary": "General squad-spawn and equipment descriptions do not prove specific radar/seat eligibility.",
+      "next": "Record vehicle variant, equipment, seat, occupancy, UI icons and build."
+    }
+  ]
+}
