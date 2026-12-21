@@ -1,0 +1,31 @@
+import {test,expect} from '@playwright/test'
+test('community HQ local drafts, consent, search and responsive navigation',async({page})=>{
+  const errors=[],requests=[]
+  page.on('pageerror',e=>errors.push(e.message))
+  page.on('request',r=>requests.push(r))
+  await page.goto('/occulta1337/?view=profile#community')
+  await expect(page.locator('#misfits-draft-tools')).toBeVisible()
+  await expect(page.locator('#misfits-expression-count')).toHaveText('9 / 9 expressions')
+  await page.locator('#misfits-expression-search').fill('Horizontal')
+  await expect(page.locator('#misfits-expression-count')).toHaveText('1 / 9 expressions')
+  await page.locator('#misfits-expression-search').fill('')
+  const form=page.locator('#misfits-draft-form')
+  await form.locator('[name=handle]').fill('ExampleHandle')
+  await form.locator('[name=title]').fill('Teamwork')
+  await form.locator('[name=description]').fill('Synthetic test entry')
+  await form.locator('button[type=submit]').click()
+  await expect(page.locator('#misfits-draft-output')).toHaveValue('')
+  await form.locator('[name=permission]').check()
+  await form.locator('button[type=submit]').click()
+  await expect(page.locator('#misfits-draft-output')).toHaveValue(/draft only/)
+  await page.locator('#misfits-draft-clear').click()
+  await expect(page.locator('#misfits-draft-output')).toHaveValue('')
+  await expect(form.locator('[name=handle]')).toHaveValue('')
+  for(const width of [320,390,768,1440,3440]){
+    await page.setViewportSize({width,height:820})
+    expect(await page.locator('.misfits-nav').evaluate(e=>e.scrollWidth<=e.clientWidth+2),String(width)).toBe(true)
+    expect(await page.locator('#misfits-contribute').evaluate(e=>e.getBoundingClientRect().right<=innerWidth+1),String(width)).toBe(true)
+  }
+  expect(requests.filter(r=>r.method()==='POST')).toEqual([])
+  expect(errors).toEqual([])
+})
