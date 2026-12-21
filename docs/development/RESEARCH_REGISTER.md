@@ -121,3 +121,7 @@ Local catalog inspection found 72 identities across nine categories with a singl
 ## CP09 hardware sources • 2026-12-20
 
 [Per-model audit](GEAR_AUDIT.json) and [media rights and delivery checks](GEAR_MEDIA.md). Evan-Amos released the Xbox image into the public domain. All other local visuals are original SVG diagrams.
+
+
+## CP03 independent branch evidence • 2026-12-21
+See [CP03 evidence register](CP03_EVIDENCE_2026-12-21.json) and [CP03 handover](CHATGPT_CP03_HANDOVER.md): 22 source records, 18 unpublished exercise candidates, all ten existing cards documentary audit, three conflicts/verification gates. Official EA vehicle descriptions disagree on seat counts; flag seats card for correction, and withhold specific radar capability pending independent current-build game checks. Metadata-only videos were not watched or transcribed. No private material or numerical weapon data added. Six targeted Node evidence tests passed; no production deployment.
