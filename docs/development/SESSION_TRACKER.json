@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S19",
-  "microCheckpoint": "Integration candidate 2026-12-21",
+  "current": "S111",
+  "microCheckpoint": "v5.12.1 quick wins",
   "sessions": [
     {
       "id": "S01",
@@ -2600,19 +2600,24 @@
       "id": "S100",
       "checkpoint": "CP12",
       "title": "Navigation and search",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Navigation and search",
-      "implementation": "Audit focused views, validate practice routes, repair cross-view links and keyboard search.",
+      "implementation": "Verified seven views, shortcuts, drill routes, Community links, keyboard search and private search exclusion.",
       "files": [
         "index.html",
-        "tests/browser/navigation.spec.mjs"
+        "tests/browser/navigation.spec.mjs",
+        "tests/browser/fieldcraft.spec.mjs",
+        "tests/browser/integration.spec.mjs"
       ],
       "research": [],
-      "commits": [],
-      "tests": [
-        "Targeted Chromium navigation, search and drill checks passed"
+      "commits": [
+        "da4f234"
       ],
-      "remaining": "Live check after deployment.",
+      "tests": [
+        "Six focused cases passed",
+        "Live keyboard and link checks at 390 and 1440 px"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Navigation and search against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2635,14 +2640,21 @@
       "id": "S102",
       "checkpoint": "CP12",
       "title": "Mobile tablet",
-      "status": "pending",
+      "status": "completed",
       "objective": "Mobile tablet",
-      "implementation": "",
-      "files": [],
+      "implementation": "Chromium viewport audit across home and six focused views at 320, 390, 768, 844 and 1024 pixels. Checked visible content, horizontal clipping, navigation, menu state and page errors.",
+      "files": [
+        "tests/browser/viewport-audit.spec.mjs"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Mobile tablet",
+      "commits": [
+        "da4f234"
+      ],
+      "tests": [
+        "7 views passed at all specified widths",
+        "Gallery and timeline regressions passed separately"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Mobile tablet against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2650,14 +2662,21 @@
       "id": "S103",
       "checkpoint": "CP12",
       "title": "Desktop ultrawide",
-      "status": "pending",
+      "status": "completed",
       "objective": "Desktop ultrawide",
-      "implementation": "",
-      "files": [],
+      "implementation": "Chromium viewport audit across home and six focused views at 1440, 1920, 2560 and 3440 pixels. Checked visible content, horizontal clipping, navigation, menu state and page errors.",
+      "files": [
+        "tests/browser/viewport-audit.spec.mjs"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Desktop ultrawide",
+      "commits": [
+        "da4f234"
+      ],
+      "tests": [
+        "7 views passed at all specified widths",
+        "Gallery and timeline regressions passed separately"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Desktop ultrawide against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2765,14 +2784,24 @@
       "id": "S110",
       "checkpoint": "CP12",
       "title": "Documentation",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Documentation",
-      "implementation": "",
-      "files": [],
+      "implementation": "Updated changelog, intake guide, recovery guidance and release evidence.",
+      "files": [
+        "docs/loadout-intake.md",
+        "CHANGELOG.md",
+        "docs/development/QUICK_WIN_RELEASES.md"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Documentation",
+      "commits": [
+        "fec2a3c",
+        "ac4488c",
+        "da4f234"
+      ],
+      "tests": [
+        "Verified both deployed URLs"
+      ],
+      "remaining": "Complete the v6 documentation pass after deferred content is verified.",
       "blockers": [],
       "completionCriteria": "Verify Documentation against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2780,14 +2809,19 @@
       "id": "S111",
       "checkpoint": "CP12",
       "title": "Roadmap audit",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Roadmap audit",
-      "implementation": "",
-      "files": [],
+      "implementation": "Reconciled session IDs and checkpoint ranges against approved scope. Scope contains an aggregate count without individual requirement IDs.",
+      "files": [
+        "tests/roadmap.test.mjs",
+        "docs/development/APPROVED_SCOPE.md"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Roadmap audit",
+      "tests": [
+        "Automated scope and tracker reconciliation passed"
+      ],
+      "remaining": "Audit requirement-level evidence and deferred content before declaring v6.",
       "blockers": [],
       "completionCriteria": "Verify Roadmap audit against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2808,9 +2842,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.12.1_candidate",
-  "nextAction": "Verify live keyboard search and Community HQ navigation on both routes. Reconcile CP12 evidence.",
-  "releaseEvidence": "RELEASE_5_10.md",
-  "productionCommit": "ac4488c6cce67c3c020b92c14b28c06228d80c71",
-  "branch": "codex/navigation-search"
+  "executionStatus": "verified_quick_win_checkpoint",
+  "nextAction": "If both CP08 files are supplied, reconcile photo IDs, screen the originals and prepare verified derivatives. Otherwise continue S104 with the keyboard focus and accessible name audit on all focused views.",
+  "releaseEvidence": "QUICK_WIN_RELEASES.md",
+  "productionCommit": "da4f23489ff8418aed6dd28019cd4ec3bbd9c6c8",
+  "branch": "codex/quick-win-evidence"
 }

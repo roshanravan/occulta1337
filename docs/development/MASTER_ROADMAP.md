@@ -1,3 +1,9 @@
+## Quick wins through v5.12.1
+
+Production da4f23489ff8418aed6dd28019cd4ec3bbd9c6c8 and both public URLs verified. [Release evidence](QUICK_WIN_RELEASES.md) supersedes older next actions. S100, S102, S103 and S109 complete for this audit. S110 and S111 active. 62 complete, 22 active, 28 pending of 112 (55.4% by session). Preserve 185 approved items and 12 checkpoints. The v6 release remains open.
+
+Next on included allowance confirmation, verify any supplied owner extraction and ZIP against original photos before preparing screened derivatives. If unavailable, audit keyboard focus and accessible names in S104 across all focused views. Defer unresolved S84 permissions.
+
 ## v5.10.0 production verified on December 21, 2026
 
 [Published release](https://github.com/roshanravan/occulta1337/releases/tag/v5.10.0) and main point to `dca93105d62ae7590fb1c4fbc1b84ef734f5756f`. Pages, live smoke, both routes and native migration passed. See [production evidence](RELEASE_5_10.md). Stop here. The 185 requirements and 112 sessions are unchanged, with 58 complete (51.8%), 20 active and 34 pending. Future work starts with S84 only on a new instruction. Earlier gates below are historical.

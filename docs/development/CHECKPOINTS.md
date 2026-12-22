@@ -1,3 +1,9 @@
+## Quick wins through v5.12.1
+
+Production da4f23489ff8418aed6dd28019cd4ec3bbd9c6c8 and both public URLs verified. [Release evidence](QUICK_WIN_RELEASES.md) supersedes older next actions. S100, S102, S103 and S109 complete for this audit. S110 and S111 active. 62 complete, 22 active, 28 pending of 112 (55.4% by session). Preserve 185 approved items and 12 checkpoints. The v6 release remains open.
+
+Next on included allowance confirmation, verify any supplied owner extraction and ZIP against original photos before preparing screened derivatives. If unavailable, audit keyboard focus and accessible names in S104 across all focused views. Defer unresolved S84 permissions.
+
 ## v5.12.1 focused navigation
 
 S109 verified both entry URLs at 390 and 1440 pixels on the v5.11.0 and v5.12.0 deployments. Pages 50937845532 served ac4488c6cce67c3c020b92c14b28c06228d80c71. Production passed 85 Node, 74 browser and one live smoke check. Both public routes passed the offline timeline, local import, enlargement and clearing checks. Retest on future releases.
