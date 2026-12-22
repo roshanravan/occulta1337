@@ -1,3 +1,9 @@
+## Configuration timeline / v5.12.0
+
+Gallery v5.11.0 deployed as fec2a3c6554c64ae04d9e1197e0f50c63c8ff122 (Pages 50937444951, smoke 50937446914). Both public routes passed in Chromium at 390 and 1440 px including offline synthetic gallery viewing and clearing. Candidate actions passed 85 Node and 73 browser checks.
+
+S76 now groups archive entries by valid ISO day with undated reports last. Date checks passed for 8 inputs. Four targeted Chromium tests passed including filters, focus, date ordering, responsive presentation, comparison, v5.9.0 cache handlers and native migration from v5.11.0. Retain S76 in progress because personal history is still incomplete. Roll back by reverting the timeline commit, testing and pushing normally. Keep existing storage intact.
+
 ## v5.11.0 gallery candidate
 
 The shared gallery follows archive filters and favorites. Comparisons preserve selected photographs across filtering. Private screenshots use temporary object URLs and stay outside global search. Six private Node tests and six targeted browser cases passed after scoping a duplicate test selector to the private viewer. Tested synthetic photos on mobile, desktop and offline. Native v5.10.0 migration and v5.9.0 handler checks passed. Release baseline dca9310. Preserve original data and revert application changes in a new commit if required.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.12.0 - Configuration timeline
+
+Open the archive timeline to review historical setups by capture day. Search, class and favorite filters narrow the list. Select a setup to open its configuration. Undated records stay separate, and historical mastery does not imply current equipment. No dates or progression values have been inferred.
+
 ## 5.11.0 - Loadout screenshot gallery
 
 Browse matched local screenshots, filter to photographed records or favorites, use arrow keys to browse and jump back to a configuration. See matched images alongside comparison fields. Gallery code works offline. Private files remain temporary and must be selected again after reload. Public images appear only for reviewed archive entries with local media. This release adds no new personal records or photographs.

@@ -56,3 +56,34 @@ test('public gallery uses only local archive paths and follows favorites and com
   for(const name of [/Compare ELR/,/Compare PW5A3/])await page.getByRole('button',{name}).click()
   await expect(page.locator('#archive-compare img')).toHaveCount(2)
 })
+
+test('timeline groups verified capture dates, filters individual setups and opens the right record',async({page})=>{
+  await page.route('**/data/loadouts.json',async route=>{
+    const response=await route.fetch()
+    const data=await response.json()
+    const configs=data.classes[0].configs
+    for(const [id,date] of [['previous','2024-02-29'],['recent','2025-01-02'],['unknown','2025-02-29']])
+      configs.push({...configs[0],id,name:id,primary:'Test '+id,captureDate:date})
+    await route.fulfill({response,json:data})
+  })
+  await page.goto('/?view=profile#loadouts')
+  const timeline=page.locator('#archive-timeline')
+  await timeline.locator('summary').press('Enter')
+  await expect(timeline.locator('h4')).toHaveText(['2025-01-02','2024-02-29','Date unknown'])
+  await expect(timeline.locator('li')).toHaveCount(5)
+  await page.selectOption('#loadout-class','Assault')
+  await expect(timeline.locator('li')).toHaveCount(4)
+  await page.fill('#loadout-search','Test recent')
+  await expect(timeline.locator('li')).toHaveCount(1)
+  for(const width of [320,768,1440,3440]){
+    await page.setViewportSize({width,height:820})
+    expect(await timeline.evaluate(t=>t.scrollWidth<=t.clientWidth+1)).toBe(true)
+  }
+  await timeline.locator('button').press('Enter')
+  await expect(page.locator('#loadouts .grid summary').filter({hasText:/^recent$/})).toBeFocused()
+  await page.getByRole('button',{name:'Favorite Test recent',exact:true}).click()
+  await page.click('#loadout-clear')
+  await page.click('#archive-only')
+  await expect(timeline.locator('li')).toHaveCount(1)
+  await expect(timeline.locator('li')).toContainText('Test recent')
+})
