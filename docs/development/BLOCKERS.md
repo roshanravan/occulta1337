@@ -1,3 +1,7 @@
+## CP08 source gate
+
+OCCULTA1337_Private_Loadout_Extraction.json and loadout.zip are absent from repository files, fetched history and the available attachments. Owner authorization covers only screened verified derivatives. Check all 33 customization screens and 8 slots against originals before publishing. Never commit the raw archive.
+
 ## v5.10.0 post-release evidence
 
 The existing player API feasibility probe ran automatically on tag creation and returned HTTP 404 (Actions 50924639866). It is independent of site delivery. CP11 remains blocked. Retain profile links and do not assert live statistics. No change to licensing, consent, photo or weapon-data restrictions.

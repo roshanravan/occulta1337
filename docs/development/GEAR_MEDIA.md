@@ -1,3 +1,7 @@
+## S84 audit integrated from e779954
+
+[Register](CP09_S84_PHOTOGRAPHY_REGISTER.json) and [handover](CP09_S84_PHOTOGRAPHY_HANDOVER.md). 22 items audited, 10 exact-model leads, 5 variant checks and 7 incomplete identities. No new permissions. Keep the existing photo and 22 labeled illustrations. Further licensing work deferred while independent tasks remain.
+
 # Gear media provenance • December 20, 2026
 
 See [the per-item audit](GEAR_AUDIT.json) for the 23 model names, prior media, replacements, source URLs and unresolved identification or licensing issues. The Battlestation summary references the same PC and peripherals. Processor family and memory capacity describe the PC, not separate verified part numbers. Windows 11 is software. No personal photos were supplied.

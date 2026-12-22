@@ -20,9 +20,13 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path in ('/upgrade/sw.js', '/migration/previous.mjs', '/migration/candidate.mjs', '/migration/sw.js'):
             worker = Path('sw.js').read_text(encoding='utf8')
             if self.path == '/migration/previous.mjs' or (self.path == '/upgrade/sw.js' and Handler.previous):
-                worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
-                worker = worker.replace('occulta-hq-v5.10.0', 'occulta-hq-v5.9.0')
-                worker = worker.replace("CORE.map(url=>new Request(new URL(url,self.location.href),{cache:'reload'}))", "CORE")
+                worker = worker.replace("'./assets/loadout-gallery.mjs',", '')
+                if self.path == '/upgrade/sw.js':
+                    worker = worker.replace('occulta-hq-v5.11.0', 'occulta-hq-v5.10.0')
+                else:
+                    worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
+                    worker = worker.replace('occulta-hq-v5.11.0', 'occulta-hq-v5.9.0')
+                    worker = worker.replace("CORE.map(url=>new Request(new URL(url,self.location.href),{cache:'reload'}))", "CORE")
             if self.path.endswith('.mjs'):
                 worker = 'export function bindWorker(self){' + worker + '}'
             data = worker.encode()

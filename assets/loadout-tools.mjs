@@ -1,3 +1,4 @@
+import {gallery,comparisonPhotos} from './loadout-gallery.mjs'
 const el = id => document.getElementById('archive-' + id)
 const key = 'occulta-loadout-favorites-v1'
 
@@ -40,6 +41,7 @@ function compare(selected) {
     el('status').textContent='Comparison cleared.'
     el('only').focus()
   }
+  comparisonPhotos(table,[...selected.values()].map(x=>x.shots))
   panel.append(table,clear)
 }
 
@@ -54,16 +56,19 @@ export function enableArchive(classes,grid,render) {
   } catch { writable=false }
   const only=el('only')
   const entries=[]
+  const showShots=gallery(el('shots'))
   function update() {
     render()
     const filtered=only.getAttribute('aria-pressed')==='true'
-    for (const {card,details,id,star} of entries) {
+    const query=document.getElementById('loadout-search').value.trim().toLowerCase()
+    for (const {card,details,id,star,search} of entries) {
       star.setAttribute('aria-pressed',String(favorites.has(id)))
-      details.hidden=filtered && !favorites.has(id)
+      details.hidden=(filtered && !favorites.has(id)) || !search.includes(query)
     }
     for(const card of grid.children) {
-      if (filtered && !entries.some(x=>x.card===card && !x.details.hidden)) card.hidden=true
+      if ((filtered || (query && entries.some(x=>x.card===card))) && !entries.some(x=>x.card===card && !x.details.hidden)) card.hidden=true
     }
+    showShots(entries.filter(x=>!x.card.hidden&&!x.details.hidden).flatMap(x=>x.shots))
     document.getElementById('loadout-count').textContent =
       [...grid.children].filter(c=>!c.hidden).length+' / '+grid.children.length+' class cards'
     el('status').textContent=entries.filter(e=>favorites.has(e.id)).length+' favorites • '+selected.size+
@@ -89,7 +94,11 @@ export function enableArchive(classes,grid,render) {
       const star=button('Favorite')
       const toggle=button('Compare')
       toggle.dataset.compare=id
-      entries.push({card,details,id,star})
+      const shots=[...details.querySelectorAll('img')].map(img=>({
+        src:img.src,alt:img.alt,title:group.class+' / '+item.name,details
+      }))
+      const search=[group.class,group.role,details.textContent].join(' ').toLowerCase()
+      entries.push({card,details,id,star,shots,search})
       star.onclick=()=>{
         if(favorites.has(id)) favorites.delete(id)
         else favorites.add(id)
@@ -102,7 +111,7 @@ export function enableArchive(classes,grid,render) {
       }
       toggle.onclick=()=>{
         if(selected.has(id)) selected.delete(id)
-        else if(selected.size<2) selected.set(id,{...item,role:group.class})
+        else if(selected.size<2) selected.set(id,{...item,role:group.class,shots})
         else {
           el('status').textContent='Remove a setup before adding another.'
           return

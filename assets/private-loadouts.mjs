@@ -1,3 +1,4 @@
+import {gallery,comparisonPhotos} from './loadout-gallery.mjs'
 // Owner-supplied Battlefield 6 game screenshots. No network transmission or persistence.
 const CLASSES = ['Assault','Engineer','Support','Recon']
 const STATS = ['DMG','ROF','MAG','HIPFIRE','PRECISION','CONTROL','MOBILITY']
@@ -89,8 +90,12 @@ const display = v => v===null||v===undefined?'Not recorded':String(v)
 export function initPrivateArchive(root) {
   const $=id=>root.querySelector('#private-'+id)
   let archive=null,records=[],photos=new Map(),favorites=new Set(),selected=new Set(),generation=0
-  const resetPhotos=()=>{for(const u of photos.values())URL.revokeObjectURL(u);photos.clear()}
-  const reset=()=>{resetPhotos();archive=null;records=[];favorites.clear();selected.clear();$('json').value='';$('photos').value='';$('controls').hidden=true;$('cards').replaceChildren();$('comparison').replaceChildren();$('summary').textContent='';$('missing').textContent='';$('query').value='';$('kind').value='';$('favorites').checked=false}
+  const showShots=gallery($('shots'))
+  const shotsFor=r=>photos.has(r.source.filename)?[{
+    src:photos.get(r.source.filename),title:r.title,alt:'Owner-selected game photograph for '+r.title
+  }]:[]
+  const resetPhotos=()=>{showShots([]);for(const u of photos.values())URL.revokeObjectURL(u);photos.clear()}
+  const reset=()=>{resetPhotos();archive=null;records=[];favorites.clear();selected.clear();$('json').value='';$('photos').value='';$('controls').hidden=true;$('cards').replaceChildren();$('comparison').replaceChildren();$('summary').textContent='';$('missing').textContent='';$('query').value='';$('kind').value='';$('favorites').checked=false;$('imaged').checked=false}
   const button=(label,action,pressed)=>{const b=node('button',label);b.type='button';if(pressed!==undefined)b.setAttribute('aria-pressed',String(pressed));b.onclick=action;return b}
   function compare(){
     const panel=$('comparison');panel.replaceChildren()
@@ -105,11 +110,12 @@ export function initPrivateArchive(root) {
     const fields=[...new Set(picked.flatMap(r=>r.fields.map(x=>x[0])))]
     const body=table.createTBody()
     for(const k of fields){const tr=body.insertRow(),h=node('th',k);h.scope='row';tr.append(h);picked.forEach(r=>tr.append(node('td',display(r.fields.find(x=>x[0]===k)?.[1]))))}
+    comparisonPhotos(table,picked.map(shotsFor))
     panel.append(table,button('Clear comparison',()=>{selected.clear();render()}))
   }
   function render(){
     if(!archive)return
-    const current=filterRecords(records,{query:$('query').value,kind:$('kind').value,favoritesOnly:$('favorites').checked,favorites})
+    const current=filterRecords(records,{query:$('query').value,kind:$('kind').value,favoritesOnly:$('favorites').checked,favorites}).filter(r=>!$('imaged').checked||photos.has(r.source.filename))
     $('summary').textContent=archive.capture_date+' • '+archive.source_photo_count+' indexed photos • '+current.length+' / '+records.length+' records • '+photos.size+' local images selected.'
     const missing=Object.entries(archive.missing_class_slots).filter(([,n])=>n.length).map(([c,n])=>c+': '+n.join(', ')).join(' | ')
     $('missing').textContent=missing?'Class slots not photographed: '+missing:'All 12 class slots photographed.'
@@ -122,7 +128,9 @@ export function initPrivateArchive(root) {
       const cmp=button(selected.has(r.id)?'Remove comparison':'Compare',()=>{if(selected.has(r.id))selected.delete(r.id);else if(selected.size<2)selected.add(r.id);else{$('status').textContent='Remove a selection before comparing another record.';return}render();const next=$('cards').querySelector('[data-private-id="'+r.id+'"]');if(next){next.open=true;next.querySelectorAll('button')[1].focus()}},selected.has(r.id))
       d.dataset.privateId=r.id;d.append(star,cmp);return d
     })
-    $('cards').replaceChildren(...cards);compare()
+    $('cards').replaceChildren(...cards)
+    showShots(current.flatMap((r,i)=>shotsFor(r).map(item=>({...item,details:cards[i]}))))
+    compare()
   }
   $('json').addEventListener('change',async()=>{
     const file=$('json').files[0];if(!file)return
@@ -145,6 +153,7 @@ export function initPrivateArchive(root) {
     render()
     $('status').textContent='Only selected, matching local images are displayed. Unmatched files were ignored.'
   })
+  $('imaged').addEventListener('change',render)
   $('query').addEventListener('input',render);$('kind').addEventListener('change',render);$('favorites').addEventListener('change',render)
   window.addEventListener('pagehide',()=>{generation++;reset();$('status').textContent=''})
   $('clear').onclick=()=>{generation++;reset();$('status').textContent='Private archive cleared from this page.'}

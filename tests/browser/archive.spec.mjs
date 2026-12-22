@@ -33,3 +33,26 @@ test('historical comparison and local favorites preserve filters',async({page})=
   await expect(page.locator('#loadout-count')).toHaveText('0 / 4 class cards')
   expect(errors).toEqual([])
 })
+
+test('public gallery uses only local archive paths and follows favorites and comparisons',async({page})=>{
+  await page.route('**/data/loadouts.json',async route=>{
+    const response=await route.fetch()
+    const data=await response.json()
+    for(const group of data.classes)for(const item of group.configs)
+      item.screenshots=['assets/loadouts/fixture.png','https://example.invalid/private.png','assets/loadouts/../other.png']
+    await route.fulfill({response,json:data})
+  })
+  await page.route('**/assets/loadouts/fixture.png',route=>route.fulfill({contentType:'image/png',body:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=','base64')}))
+  await page.goto('/?view=profile#loadouts')
+  const shots=page.locator('#archive-shots .shot-thumb')
+  await expect(shots).toHaveCount(2)
+  await page.getByRole('button',{name:/Favorite ELR/}).click()
+  await page.click('#archive-only')
+  await expect(shots).toHaveCount(1)
+  await shots.first().click()
+  await expect(page.locator('#archive-shots dialog')).toContainText('Assault')
+  await page.keyboard.press('Escape')
+  await page.click('#loadout-clear')
+  for(const name of [/Compare ELR/,/Compare PW5A3/])await page.getByRole('button',{name}).click()
+  await expect(page.locator('#archive-compare img')).toHaveCount(2)
+})

@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.11.0 - Loadout screenshot gallery
+
+Browse matched local screenshots, filter to photographed records or favorites, use arrow keys to browse and jump back to a configuration. See matched images alongside comparison fields. Gallery code works offline. Private files remain temporary and must be selected again after reload. Public images appear only for reviewed archive entries with local media. This release adds no new personal records or photographs.
+
 ## 5.10.0 - Private loadouts, PC performance and Legendary Misfits
 
 - **Personal Loadouts.** Open a compatible JSON archive and match local images by filename. Filter, search, favorite and compare observations. The viewer distinguishes incomplete attachments and tentative identities. It does not extract data from photos. Clear the session or reload to release the imported files. The historical archive remains separate.

@@ -1,3 +1,7 @@
+## S84 audit integrated from e779954
+
+[Register](CP09_S84_PHOTOGRAPHY_REGISTER.json) and [handover](CP09_S84_PHOTOGRAPHY_HANDOVER.md). 22 items audited, 10 exact-model leads, 5 variant checks and 7 incomplete identities. No new permissions. Keep the existing photo and 22 labeled illustrations. Further licensing work deferred while independent tasks remain.
+
 ## v5.10.0 post-release evidence
 
 The existing player API feasibility probe ran automatically on tag creation and returned HTTP 404 (Actions 50924639866). It is independent of site delivery. CP11 remains blocked. Retain profile links and do not assert live statistics. No change to licensing, consent, photo or weapon-data restrictions.

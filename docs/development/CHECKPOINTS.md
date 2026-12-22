@@ -1,3 +1,9 @@
+## v5.11.0 gallery candidate
+
+The shared gallery follows archive filters and favorites. Comparisons preserve selected photographs across filtering. Private screenshots use temporary object URLs and stay outside global search. Six private Node tests and six targeted browser cases passed after scoping a duplicate test selector to the private viewer. Tested synthetic photos on mobile, desktop and offline. Native v5.10.0 migration and v5.9.0 handler checks passed. Release baseline dca9310. Preserve original data and revert application changes in a new commit if required.
+
+CP08 remains 5 complete and 3 active. Two prior historical configurations retained. No additional observations or images were available. S73, S76 and S77 remain open. No change to the 185 items, 112 sessions, 12 checkpoints or v6 target.
+
 ## v5.10.0 production verified on December 21, 2026
 
 [Published release](https://github.com/roshanravan/occulta1337/releases/tag/v5.10.0) and main point to `dca93105d62ae7590fb1c4fbc1b84ef734f5756f`. Pages, live smoke, both routes and native migration passed. See [production evidence](RELEASE_5_10.md). Stop here. The 185 requirements and 112 sessions are unchanged, with 58 complete (51.8%), 20 active and 34 pending. Future work starts with S84 only on a new instruction. Earlier gates below are historical.
