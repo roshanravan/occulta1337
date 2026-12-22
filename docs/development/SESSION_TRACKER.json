@@ -2600,14 +2600,19 @@
       "id": "S100",
       "checkpoint": "CP12",
       "title": "Navigation and search",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Navigation and search",
-      "implementation": "",
-      "files": [],
+      "implementation": "Audit focused views, validate practice routes, repair cross-view links and keyboard search.",
+      "files": [
+        "index.html",
+        "tests/browser/navigation.spec.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Navigation and search",
+      "tests": [
+        "Targeted Chromium navigation, search and drill checks passed"
+      ],
+      "remaining": "Live check after deployment.",
       "blockers": [],
       "completionCriteria": "Verify Navigation and search against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2735,14 +2740,24 @@
       "id": "S109",
       "checkpoint": "CP12",
       "title": "Domain deployment",
-      "status": "pending",
+      "status": "completed",
       "objective": "Domain deployment",
-      "implementation": "",
-      "files": [],
+      "implementation": "Verified custom domain and GitHub route redirect, live version, Pages deployment and offline content across two releases.",
+      "files": [
+        ".github/workflows/live-site.yml",
+        "tests/browser/site.spec.mjs"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Domain deployment",
+      "commits": [
+        "fec2a3c",
+        "ac4488c"
+      ],
+      "tests": [
+        "Pages 50937444951 and 50937845532",
+        "Smoke 50937446914 and 50937846787",
+        "Live 390px and 1440px checks"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Domain deployment against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2793,9 +2808,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.12.0_candidate",
-  "nextAction": "Check Pages, smoke and both live timeline views, then audit navigation and search under S100.",
+  "executionStatus": "v5.12.1_candidate",
+  "nextAction": "Verify live keyboard search and Community HQ navigation on both routes. Reconcile CP12 evidence.",
   "releaseEvidence": "RELEASE_5_10.md",
-  "productionCommit": "fec2a3c6554c64ae04d9e1197e0f50c63c8ff122",
-  "branch": "codex/loadout-history"
+  "productionCommit": "ac4488c6cce67c3c020b92c14b28c06228d80c71",
+  "branch": "codex/navigation-search"
 }

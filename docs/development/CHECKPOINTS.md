@@ -1,3 +1,9 @@
+## v5.12.1 focused navigation
+
+S109 verified both entry URLs at 390 and 1440 pixels on the v5.11.0 and v5.12.0 deployments. Pages 50937845532 served ac4488c6cce67c3c020b92c14b28c06228d80c71. Production passed 85 Node, 74 browser and one live smoke check. Both public routes passed the offline timeline, local import, enlargement and clearing checks. Retest on future releases.
+
+S100 audit found two profile links leading to hidden sections. The fix opens the correct focused views. Search now supports arrow navigation, Enter and Escape, preserving a visible destination in the current view. Six targeted browser cases passed. The first link checker looked only for static IDs. Practice links are now checked against the drill selector and the board, with actual interactions tested separately. Pending live verification.
+
 ## Configuration timeline / v5.12.0
 
 Gallery v5.11.0 deployed as fec2a3c6554c64ae04d9e1197e0f50c63c8ff122 (Pages 50937444951, smoke 50937446914). Both public routes passed in Chromium at 390 and 1440 px including offline synthetic gallery viewing and clearing. Candidate actions passed 85 Node and 73 browser checks.

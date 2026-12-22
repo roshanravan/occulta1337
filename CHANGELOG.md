@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.12.1 - Focused navigation and keyboard search
+
+Community links now open Strategies and Gaming Slang from the profile view. Use Down and Up to browse search results, Enter to open a match and Escape to clear. Search stays in the current view when the destination is visible.
+
 ## 5.12.0 - Configuration timeline
 
 Open the archive timeline to review historical setups by capture day. Search, class and favorite filters narrow the list. Select a setup to open its configuration. Undated records stay separate, and historical mastery does not imply current equipment. No dates or progression values have been inferred.
