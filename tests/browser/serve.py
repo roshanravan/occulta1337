@@ -8,6 +8,15 @@ class Handler(SimpleHTTPRequestHandler):
         # Local-only upgrade fixture. Keep published worker and release ID intact.
         if self.path == '/upgrade/?old':
             Handler.previous = True
+        if self.path == '/upgrade/?view=profile' and Handler.previous:
+            data = b'<p>Previous profile</p>'
+            self.send_response(200)
+            self.send_header('Content-Type', 'text/html')
+            self.send_header('Cache-Control', 'public, max-age=3600')
+            self.send_header('Content-Length', str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+            return
         if self.path == '/upgrade/next':
             Handler.previous = False
         if self.path in ('/migration/start.html', '/upgrade/next'):
@@ -20,13 +29,14 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path in ('/upgrade/sw.js', '/migration/previous.mjs', '/migration/candidate.mjs', '/migration/sw.js'):
             worker = Path('sw.js').read_text(encoding='utf8')
             if self.path == '/migration/previous.mjs' or (self.path == '/upgrade/sw.js' and Handler.previous):
+                worker = worker.replace("fetch(e.request,e.request.mode==='navigate'?{cache:'reload'}:undefined)", "fetch(e.request)")
                 worker = worker.split(",'./data/personal-loadouts.json'")[0] + "];self.addEventListener('install'" + worker.split("];self.addEventListener('install'")[1]
                 if self.path == '/upgrade/sw.js':
-                    worker = worker.replace('occulta-hq-v5.13.0', 'occulta-hq-v5.12.1')
+                    worker = worker.replace('occulta-hq-v5.13.0-r2', 'occulta-hq-v5.12.1')
                 else:
                     worker = worker.replace("'./assets/loadout-gallery.mjs',", '')
                     worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
-                    worker = worker.replace('occulta-hq-v5.13.0', 'occulta-hq-v5.9.0')
+                    worker = worker.replace('occulta-hq-v5.13.0-r2', 'occulta-hq-v5.9.0')
                     worker = worker.replace("CORE.map(url=>new Request(new URL(url,self.location.href),{cache:'reload'}))", "CORE")
             if self.path.endswith('.mjs'):
                 worker = 'export function bindWorker(self){' + worker + '}'

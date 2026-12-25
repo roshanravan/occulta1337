@@ -6,7 +6,7 @@ The [loadout archive](https://roshanravan.omg.lol/occulta1337/?view=profile#load
 
 The archive preserves 14 readable attachment labels, 205 displayed stat values and 29 badge levels. Two blurred weapon titles remain tentative. The Equip and Equipped labels describe the photographed screen only. Unreadable fields and incomplete attachments remain unknown. These observations do not supply Weapon Lab presets.
 
-Earlier ELR-40 and PW5A3 reports remain separate. Private imports remain local and temporary. Allow the new offline cache to finish installing online before disconnecting. The 41 images add about 7 MB.
+Earlier ELR-40 and PW5A3 reports remain separate. Private imports remain local and temporary. Allow the new offline cache to finish installing online before disconnecting. The 41 images add about 7 MB. The worker refreshes focused pages online so a cached older profile cannot hide the new archive. Close older tabs and reopen the profile after installation.
 
 ## 5.12.1 - Focused navigation and keyboard search
 
