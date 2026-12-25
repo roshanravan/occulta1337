@@ -225,6 +225,10 @@
 #private-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem;margin-top:1rem}
 #capture-filters:not([hidden]){display:flex;gap:1rem;align-items:end;flex-wrap:wrap}
 #capture-filters label{min-width:0;max-width:100%}
+#capture-filters label:first-child{flex:1 1 15rem}
+#capture-filters :is(select,input[type=search]){min-height:44px;padding:.45rem;border-radius:.35rem;border:1px solid var(--line);background:var(--bg);color:inherit}
+#capture-filters label:has(input[type=checkbox]){display:flex;gap:.4rem;align-items:center;min-height:44px}
+@media(max-width:520px){#capture-filters:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:.6rem}#capture-filters label:first-child{grid-column:1/-1}}
 #capture-filters select,#capture-query{display:block;width:100%;max-width:100%;margin-top:.35rem}
 #capture-gallery .shot-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));align-items:start}
 .capture-card{border:1px solid var(--line);padding:.6rem;border-radius:.5rem;min-width:0;overflow-wrap:anywhere}
