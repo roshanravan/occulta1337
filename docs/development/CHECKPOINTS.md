@@ -1,3 +1,9 @@
+## v5.13.0 / CP08
+
+Owner authorization covers verified gameplay observations and screened photos. The 41 source files matched one-to-one and decoded. Public artifacts are 41 cropped and masked WebPs and a gameplay-only projection. Original names, metadata, extraction notes and raw inputs are excluded. Local source checks and 8 targeted Node cases passed. Targeted browser checks passed for offline media, mobile comparison, filtering, navigation, migration, the earlier archive and private cleanup. Use Actions for exact commit gates.
+
+Previous production da4f234. If a rollback is needed, revert the release commit on a new branch, verify cache migration and smoke checks and push normally. Preserve stored preferences. Do not publish additional private material.
+
 ## Quick wins through v5.12.1
 
 Production da4f23489ff8418aed6dd28019cd4ec3bbd9c6c8 and both public URLs verified. [Release evidence](QUICK_WIN_RELEASES.md) supersedes older next actions. S100, S102, S103 and S109 complete for this audit. S110 and S111 active. 62 complete, 22 active, 28 pending of 112 (55.4% by session). Preserve 185 approved items and 12 checkpoints. The v6 release remains open.

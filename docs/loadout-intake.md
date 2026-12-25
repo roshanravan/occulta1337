@@ -1,3 +1,9 @@
+## Published capture collection
+
+The first panel opens with the screened December 20 observations. Use Capture type to see slots, weapons, equipped labels, readable attachment labels or tentative titles. The class filter matches exact primary and secondary weapon variants. Select Save for a browser-local favorite or Compare for up to two records. Earlier reports have separate filters and favorites. Private import continues to work independently.
+
+The optional local preflight command is `python tools/check_loadout_sources.py EXTRACTION_JSON PHOTO_ZIP` with Pillow and Node installed. It validates this specific 41-record delivery and prints aggregate counts. Visual privacy checks and verification against each screen are separate steps.
+
 # Personal loadout intake
 
 For each screenshot set, record class, configuration label, capture date if known, primary and secondary weapons, gadgets, attachments by slot, displayed point costs and game statistics with units, and personal notes. Preserve original image references only after user supplies them. Mark unreadable or absent fields null; distinguish displayed game values from calculations. Multiple configurations per class are supported conceptually; historical builds remain labeled. Review screenshots for account identifiers or private chat before public publication. No inferred attachments or invented stats.

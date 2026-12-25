@@ -1,3 +1,7 @@
+## CP08 photographic evidence
+
+December 20, 2026 owner captures, reviewed for v5.13.0. Eight class slots and 33 customization screens. The archive distinguishes 14 visible attachment labels, 205 numerical fields and 29 displayed badge levels from independently verified game mechanics. An equipped indicator reflects only the photographed UI. No inference from unnamed icons or transposition between variants. No changes to third-party reuse restrictions.
+
 ## S84 audit integrated from e779954
 
 [Register](CP09_S84_PHOTOGRAPHY_REGISTER.json) and [handover](CP09_S84_PHOTOGRAPHY_HANDOVER.md). 22 items audited, 10 exact-model leads, 5 variant checks and 7 incomplete identities. No new permissions. Keep the existing photo and 22 labeled illustrations. Further licensing work deferred while independent tasks remain.

@@ -2,3 +2,8 @@ node_modules/
 test-results/
 playwright-report/
 test-results-local.log
+
+# CP08 private intake files
+loadout.zip
+OCCULTA1337_Private_Loadout_Extraction.json
+.private-loadouts/

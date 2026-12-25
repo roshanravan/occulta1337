@@ -1,3 +1,7 @@
+## CP08 update for v5.13.0
+
+The earlier source availability blocker is resolved. Slots absent from the photos remain unknown (Engineer 3, Recon 2, Support 2 and 3). Two customization screens are too blurred for confident identification. Additional evidence is needed for missing attachment labels and current equipment. The L115 and DRS-IAR variant differences remain visible. Earlier entries below are historical.
+
 ## CP08 source gate
 
 OCCULTA1337_Private_Loadout_Extraction.json and loadout.zip are absent from repository files, fetched history and the available attachments. Owner authorization covers only screened verified derivatives. Check all 33 customization screens and 8 slots against originals before publishing. Never commit the raw archive.

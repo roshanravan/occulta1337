@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S111",
-  "microCheckpoint": "v5.12.1 quick wins",
+  "current": "S73",
+  "microCheckpoint": "CP08 / v5.13.0",
   "sessions": [
     {
       "id": "S01",
@@ -2842,9 +2842,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "verified_quick_win_checkpoint",
-  "nextAction": "If both CP08 files are supplied, reconcile photo IDs, screen the originals and prepare verified derivatives. Otherwise continue S104 with the keyboard focus and accessible name audit on all focused views.",
+  "executionStatus": "v5.13.0_candidate",
+  "nextAction": "Verify candidate checks, deploy and verify all 41 public records and decodable images on both entry routes.",
   "releaseEvidence": "QUICK_WIN_RELEASES.md",
   "productionCommit": "da4f23489ff8418aed6dd28019cd4ec3bbd9c6c8",
-  "branch": "codex/quick-win-evidence"
+  "branch": "codex/v5.13-loadouts"
 }

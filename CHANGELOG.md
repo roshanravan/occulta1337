@@ -1,5 +1,13 @@
 # Changelog
 
+## 5.13.0 - Personal Battlefield 6 loadouts
+
+The [loadout archive](https://roshanravan.omg.lol/occulta1337/?view=profile#loadouts) now opens with 8 class slots and 33 weapon screens photographed on December 20, 2026. Browse 41 cropped WebP images, save favorites on this device and compare two captures. Class filters include matching primary and sidearm variants. Select a thumbnail to enlarge it or expand its equipment and stats.
+
+The archive preserves 14 readable attachment labels, 205 displayed stat values and 29 badge levels. Two blurred weapon titles remain tentative. The Equip and Equipped labels describe the photographed screen only. Unreadable fields and incomplete attachments remain unknown. These observations do not supply Weapon Lab presets.
+
+Earlier ELR-40 and PW5A3 reports remain separate. Private imports remain local and temporary. Allow the new offline cache to finish installing online before disconnecting. The 41 images add about 7 MB.
+
 ## 5.12.1 - Focused navigation and keyboard search
 
 Community links now open Strategies and Gaming Slang from the profile view. Use Down and Up to browse search results, Enter to open a match and Escape to clear. Search stays in the current view when the destination is visible.

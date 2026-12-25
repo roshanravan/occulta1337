@@ -20,7 +20,7 @@ export function thumbnail(item, open) {
   return trigger
 }
 
-export function gallery(root) {
+export function gallery(root,wrap) {
   const list = document.createElement('div')
   list.className = 'shot-list'
   const modal = document.createElement('dialog')
@@ -72,7 +72,7 @@ export function gallery(root) {
       const label = document.createElement('span')
       label.textContent = item.title
       trigger.append(label)
-      return trigger
+      return wrap ? wrap(item,trigger) : trigger
     }))
     root.hidden = !items.length
   }

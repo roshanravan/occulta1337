@@ -1,0 +1,713 @@
+{
+  "date": "2026-12-20",
+  "slots": [
+    {
+      "id": 1,
+      "role": "Assault",
+      "slot": 2,
+      "path": "Breacher",
+      "primary": "ELR-40 / Warfighter",
+      "sidearm": "M44 / Factory",
+      "gadgets": [
+        "M4A1",
+        "M320A1 HE"
+      ],
+      "throwable": "Frag Grenade",
+      "melee": "Sledgehammer"
+    },
+    {
+      "id": 5,
+      "role": "Assault",
+      "slot": 1,
+      "path": "Breacher",
+      "primary": "Mini Scout / Scene Stealer",
+      "sidearm": "M44 / Clover",
+      "gadgets": [
+        "AK-205",
+        "Deploy Beacon"
+      ],
+      "throwable": "Frag Grenade",
+      "melee": "Karambit"
+    },
+    {
+      "id": 9,
+      "role": "Assault",
+      "slot": 3,
+      "path": "Frontliner",
+      "primary": "VCR-2 / Grim Navigator",
+      "sidearm": "M44 / Clover",
+      "gadgets": [
+        "MK 1 MOD 0",
+        "Deploy Beacon"
+      ],
+      "throwable": "Frag Grenade",
+      "melee": "Karambit"
+    },
+    {
+      "id": 17,
+      "role": "Engineer",
+      "slot": 2,
+      "path": "Anti-Armor",
+      "primary": "USG-90 / Open Season",
+      "sidearm": "M44 / Clover",
+      "gadgets": [
+        "RPG-7V2",
+        "PTKM-1R"
+      ],
+      "throwable": "Frag Grenade",
+      "melee": "Diver's Knife"
+    },
+    {
+      "id": 19,
+      "role": "Engineer",
+      "slot": 1,
+      "path": "Anti-Armor",
+      "primary": "PP-19 / Unstoppable Force",
+      "sidearm": "M44 / Clover",
+      "gadgets": [
+        "M136 AT",
+        "PTKM-1R"
+      ],
+      "throwable": "AV Grenade",
+      "melee": "Karambit"
+    },
+    {
+      "id": 26,
+      "role": "Recon",
+      "slot": 3,
+      "path": "Sniper",
+      "primary": "L115 / Terminal Assault",
+      "sidearm": "M44 / Factory",
+      "gadgets": [
+        "Laser Designator",
+        "C-4 Explosives"
+      ],
+      "throwable": "Frag Grenade",
+      "melee": "Diver's Knife"
+    },
+    {
+      "id": 28,
+      "role": "Recon",
+      "slot": 1,
+      "path": "Spec Ops",
+      "primary": "Mini Scout / Honeycomb",
+      "sidearm": "M44 / Factory",
+      "gadgets": [
+        "Recon Drone",
+        "C-4 Explosives"
+      ],
+      "throwable": "Frag Grenade",
+      "melee": "Diver's Knife"
+    },
+    {
+      "id": 39,
+      "role": "Support",
+      "slot": 1,
+      "path": "Fire Support",
+      "primary": "DRS-IAR / Unstoppable Force",
+      "sidearm": "M44 / Clover",
+      "gadgets": [
+        "Defibrillator",
+        "Supply Pouch"
+      ],
+      "throwable": "Smoke Grenade",
+      "melee": "Sledgehammer"
+    }
+  ],
+  "builds": [
+    {
+      "id": 2,
+      "weapon": "ELR-40",
+      "variant": "Warfighter",
+      "tentative": false,
+      "badge": 396,
+      "equipped": true,
+      "labels": [
+        "THERMAL 6.00X"
+      ],
+      "stats": {
+        "DMG": 120,
+        "ROF": 36,
+        "MAG": 0,
+        "HIPFIRE": 34,
+        "PRECISION": 100,
+        "CONTROL": 10,
+        "MOBILITY": 52
+      }
+    },
+    {
+      "id": 3,
+      "weapon": "M44",
+      "variant": "Factory",
+      "tentative": false,
+      "badge": 103,
+      "equipped": true,
+      "labels": [
+        "SCOPE 6.00X"
+      ],
+      "stats": {
+        "DMG": 66,
+        "ROF": 163,
+        "MAG": 6,
+        "HIPFIRE": 71,
+        "PRECISION": 24,
+        "CONTROL": 5,
+        "MOBILITY": 65
+      }
+    },
+    {
+      "id": 4,
+      "weapon": "M4A1",
+      "variant": "Splinter Agent",
+      "tentative": false,
+      "badge": 187,
+      "equipped": true,
+      "labels": [
+        "ANGLED"
+      ],
+      "stats": {
+        "DMG": 26,
+        "ROF": 900,
+        "MAG": 40,
+        "HIPFIRE": 47,
+        "PRECISION": 25,
+        "CONTROL": 38,
+        "MOBILITY": 58
+      }
+    },
+    {
+      "id": 6,
+      "weapon": "Mini Scout",
+      "variant": "Scene Stealer",
+      "tentative": false,
+      "badge": 125,
+      "equipped": true,
+      "labels": [
+        "SCOPE 10.00X"
+      ],
+      "stats": {
+        "DMG": 62,
+        "ROF": 47,
+        "MAG": 15,
+        "HIPFIRE": 34,
+        "PRECISION": 100,
+        "CONTROL": 28,
+        "MOBILITY": 48
+      }
+    },
+    {
+      "id": 7,
+      "weapon": "AK-205",
+      "variant": "Unstoppable Force",
+      "tentative": false,
+      "badge": 58,
+      "equipped": true,
+      "labels": [
+        "SYNTHETIC"
+      ],
+      "stats": {
+        "DMG": 20,
+        "ROF": 720,
+        "MAG": 50,
+        "HIPFIRE": 47,
+        "PRECISION": 91,
+        "CONTROL": 60,
+        "MOBILITY": 52
+      }
+    },
+    {
+      "id": 8,
+      "weapon": "M44",
+      "variant": "Clover",
+      "tentative": false,
+      "badge": 103,
+      "equipped": true,
+      "labels": [
+        "HOLLOW POINT"
+      ],
+      "stats": {
+        "DMG": 66,
+        "ROF": 163,
+        "MAG": 6,
+        "HIPFIRE": 54,
+        "PRECISION": 24,
+        "CONTROL": 5,
+        "MOBILITY": 61
+      }
+    },
+    {
+      "id": 10,
+      "weapon": "VCR-2",
+      "variant": "Grim Navigator",
+      "tentative": false,
+      "badge": 202,
+      "equipped": true,
+      "labels": [
+        "SIGHT 1.00X"
+      ],
+      "stats": {
+        "DMG": 26,
+        "ROF": 900,
+        "MAG": 30,
+        "HIPFIRE": 34,
+        "PRECISION": 21,
+        "CONTROL": 53,
+        "MOBILITY": 52
+      }
+    },
+    {
+      "id": 11,
+      "weapon": "VCR-2",
+      "variant": "Fire Craft",
+      "tentative": false,
+      "badge": 202,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 26,
+        "ROF": 900,
+        "MAG": 40,
+        "HIPFIRE": 34,
+        "PRECISION": 19,
+        "CONTROL": 43,
+        "MOBILITY": 50
+      }
+    },
+    {
+      "id": 12,
+      "weapon": "MK 1 MOD 0",
+      "variant": "Warfighter",
+      "tentative": false,
+      "badge": 48,
+      "equipped": true,
+      "labels": [
+        "THERMAL 6.00X"
+      ],
+      "stats": {
+        "DMG": 41,
+        "ROF": 257,
+        "MAG": 10,
+        "HIPFIRE": 29,
+        "PRECISION": 37,
+        "CONTROL": 9,
+        "MOBILITY": 52
+      }
+    },
+    {
+      "id": 13,
+      "weapon": "SVK-8.6",
+      "variant": "Scylla Butcher",
+      "tentative": false,
+      "badge": 516,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 66,
+        "ROF": 150,
+        "MAG": 10,
+        "HIPFIRE": 22,
+        "PRECISION": 31,
+        "CONTROL": 8,
+        "MOBILITY": 40
+      }
+    },
+    {
+      "id": 14,
+      "weapon": "TR-7",
+      "variant": "Factory",
+      "tentative": false,
+      "badge": 110,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 35,
+        "ROF": 720,
+        "MAG": 25,
+        "HIPFIRE": 40,
+        "PRECISION": 18,
+        "CONTROL": 35,
+        "MOBILITY": 46
+      }
+    },
+    {
+      "id": 15,
+      "weapon": "B36A4",
+      "variant": "Hot Streak",
+      "tentative": false,
+      "badge": 75,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 26,
+        "ROF": 720,
+        "MAG": 30
+      }
+    },
+    {
+      "id": 16,
+      "weapon": "M433",
+      "variant": "Factory",
+      "tentative": false,
+      "badge": null,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 26,
+        "ROF": 830,
+        "MAG": 30
+      }
+    },
+    {
+      "id": 18,
+      "weapon": "USG-90",
+      "variant": "Open Season",
+      "tentative": false,
+      "badge": 87,
+      "equipped": true,
+      "labels": [
+        "50 RND"
+      ],
+      "stats": {
+        "DMG": 20,
+        "ROF": 900,
+        "MAG": 50,
+        "HIPFIRE": 71,
+        "PRECISION": 39,
+        "CONTROL": 59,
+        "MOBILITY": 62
+      }
+    },
+    {
+      "id": 20,
+      "weapon": "PP-19",
+      "variant": "Unstoppable Force",
+      "tentative": false,
+      "badge": 54,
+      "equipped": true,
+      "labels": [
+        "THERMAL 3.00X"
+      ],
+      "stats": {
+        "DMG": 26,
+        "ROF": 720,
+        "MAG": 30,
+        "HIPFIRE": 47,
+        "PRECISION": 61,
+        "CONTROL": 64,
+        "MOBILITY": 66
+      }
+    },
+    {
+      "id": 21,
+      "weapon": "SCW-10",
+      "variant": "Factory",
+      "tentative": false,
+      "badge": 69,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 35,
+        "ROF": 800,
+        "MAG": 25,
+        "HIPFIRE": 54,
+        "PRECISION": 23,
+        "CONTROL": 43,
+        "MOBILITY": 52
+      }
+    },
+    {
+      "id": 22,
+      "weapon": "KV9",
+      "variant": "Piercing Thicket",
+      "tentative": false,
+      "badge": 82,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 26,
+        "ROF": 1080,
+        "MAG": 23,
+        "HIPFIRE": 54,
+        "PRECISION": 23,
+        "CONTROL": 60,
+        "MOBILITY": 54
+      }
+    },
+    {
+      "id": 23,
+      "weapon": "PW5A3",
+      "variant": "Warfighter",
+      "tentative": false,
+      "badge": 78,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 26,
+        "ROF": 771,
+        "MAG": 30,
+        "HIPFIRE": 62,
+        "PRECISION": 35,
+        "CONTROL": 63,
+        "MOBILITY": 62
+      }
+    },
+    {
+      "id": 24,
+      "weapon": "EF88",
+      "variant": "Unstoppable Force",
+      "tentative": false,
+      "badge": 69,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 26,
+        "ROF": 675,
+        "MAG": 30,
+        "HIPFIRE": 34,
+        "PRECISION": 35,
+        "CONTROL": 47,
+        "MOBILITY": 52
+      }
+    },
+    {
+      "id": 25,
+      "weapon": "NVO-228E",
+      "variant": "Stygian Promise",
+      "tentative": true,
+      "badge": null,
+      "equipped": null,
+      "labels": [],
+      "stats": {}
+    },
+    {
+      "id": 27,
+      "weapon": "L115",
+      "variant": "L115",
+      "tentative": false,
+      "badge": 76,
+      "equipped": true,
+      "labels": [
+        "SCOPE 10.00X"
+      ],
+      "stats": {
+        "DMG": 100,
+        "ROF": 46,
+        "MAG": 5,
+        "HIPFIRE": 29,
+        "PRECISION": 100,
+        "CONTROL": 13,
+        "MOBILITY": 40
+      }
+    },
+    {
+      "id": 29,
+      "weapon": "Mini Scout",
+      "variant": "Honeycomb",
+      "tentative": false,
+      "badge": 125,
+      "equipped": true,
+      "labels": [
+        "THERMAL 6.00X"
+      ],
+      "stats": {
+        "DMG": 62,
+        "ROF": 47,
+        "MAG": 10,
+        "HIPFIRE": 34,
+        "PRECISION": 100,
+        "CONTROL": 30,
+        "MOBILITY": 50
+      }
+    },
+    {
+      "id": 30,
+      "weapon": "M2010 ESR",
+      "variant": "Gilded Shot",
+      "tentative": true,
+      "badge": null,
+      "equipped": null,
+      "labels": [],
+      "stats": {}
+    },
+    {
+      "id": 31,
+      "weapon": "ELR-40",
+      "variant": "Factory",
+      "tentative": false,
+      "badge": 396,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 100,
+        "ROF": 36,
+        "MAG": 5,
+        "HIPFIRE": 29,
+        "PRECISION": 100,
+        "CONTROL": 15,
+        "MOBILITY": 46
+      }
+    },
+    {
+      "id": 32,
+      "weapon": "ELR-40",
+      "variant": "Unstoppable Force",
+      "tentative": false,
+      "badge": 396,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 100,
+        "ROF": 36,
+        "MAG": 7,
+        "HIPFIRE": 29,
+        "PRECISION": 100,
+        "CONTROL": 10,
+        "MOBILITY": 36
+      }
+    },
+    {
+      "id": 33,
+      "weapon": "Interdictor",
+      "variant": "Factory",
+      "tentative": false,
+      "badge": null,
+      "equipped": null,
+      "labels": [],
+      "stats": {
+        "DMG": 100,
+        "ROF": 31,
+        "MAG": 3
+      }
+    },
+    {
+      "id": 34,
+      "weapon": "Interdictor",
+      "variant": "Warfighter",
+      "tentative": false,
+      "badge": 50,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 100,
+        "ROF": 31,
+        "MAG": 3,
+        "HIPFIRE": 22,
+        "PRECISION": 1,
+        "CONTROL": 11,
+        "MOBILITY": 43
+      }
+    },
+    {
+      "id": 35,
+      "weapon": "PSR",
+      "variant": "Factory",
+      "tentative": false,
+      "badge": 41,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 100,
+        "ROF": 38,
+        "MAG": 7,
+        "HIPFIRE": 22,
+        "PRECISION": 100,
+        "CONTROL": 15,
+        "MOBILITY": 40
+      }
+    },
+    {
+      "id": 36,
+      "weapon": "PSR",
+      "variant": "Cold Blooded",
+      "tentative": false,
+      "badge": 41,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 100,
+        "ROF": 38,
+        "MAG": 7,
+        "HIPFIRE": 22,
+        "PRECISION": 100,
+        "CONTROL": 15,
+        "MOBILITY": 50
+      }
+    },
+    {
+      "id": 37,
+      "weapon": "SV-98",
+      "variant": "Silent Woodsman",
+      "tentative": false,
+      "badge": 41,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 100,
+        "ROF": 38,
+        "MAG": 10,
+        "HIPFIRE": 29,
+        "PRECISION": 100,
+        "CONTROL": 23,
+        "MOBILITY": 38
+      }
+    },
+    {
+      "id": 38,
+      "weapon": "SV-98",
+      "variant": "Warfighter",
+      "tentative": false,
+      "badge": 41,
+      "equipped": false,
+      "labels": [],
+      "stats": {
+        "DMG": 100,
+        "ROF": 38,
+        "MAG": 10,
+        "HIPFIRE": 29,
+        "PRECISION": 100,
+        "CONTROL": 23,
+        "MOBILITY": 48
+      }
+    },
+    {
+      "id": 40,
+      "weapon": "DRS-IAR",
+      "variant": "Rake It In",
+      "tentative": false,
+      "badge": 160,
+      "equipped": true,
+      "labels": [
+        "SIGHT 1.25X"
+      ],
+      "stats": {
+        "DMG": 26,
+        "ROF": 771,
+        "MAG": 30,
+        "HIPFIRE": 29,
+        "PRECISION": 26,
+        "CONTROL": 54,
+        "MOBILITY": 42
+      }
+    },
+    {
+      "id": 41,
+      "weapon": "Z84M",
+      "variant": "Warfighter",
+      "tentative": false,
+      "badge": 47,
+      "equipped": true,
+      "labels": [
+        "BASIC SIGHT"
+      ],
+      "stats": {
+        "DMG": 35,
+        "ROF": 720,
+        "MAG": 100,
+        "HIPFIRE": 78,
+        "PRECISION": 16,
+        "CONTROL": 35,
+        "MOBILITY": 42
+      }
+    }
+  ]
+}
