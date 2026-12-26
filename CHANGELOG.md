@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.7 - Gallery loading
+
+Hidden galleries now defer thumbnail requests until needed. The offline collection still includes all 41 public screenshots.
+
 ## 5.13.6 - Map note save feedback
 
 Map notes now show whether edits were saved. If browser storage fails, copy the draft or export notes before leaving. An import that cannot save a note leaves its existing draft intact.

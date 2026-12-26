@@ -12,10 +12,10 @@ export function thumbnail(item, open) {
   trigger.className = 'shot-thumb'
   trigger.setAttribute('aria-label', 'Enlarge ' + item.title)
   const image = document.createElement('img')
-  image.src = item.src
-  image.alt = item.alt
   image.loading = 'lazy'
   image.decoding = 'async'
+  image.alt = item.alt
+  image.src = item.src
   trigger.append(image)
   return trigger
 }
@@ -45,7 +45,7 @@ export function gallery(root,wrap) {
   function show(i) {
     index = (i+items.length)%items.length
     const item = items[index]
-    caption.textContent = (index+1)+' / '+items.length+' · '+item.title+' · Historical capture'
+    caption.textContent = (index+1)+' / '+items.length+' Â· '+item.title+' Â· Historical capture'
     image.src = item.src
     image.alt = item.alt
     previous.disabled = next.disabled = items.length<2
@@ -93,8 +93,8 @@ export function comparisonPhotos(table, groups) {
       const img = document.createElement('img')
       img.className = 'shot-compare'
       img.alt = item.alt
-      img.src = item.src
       img.loading = 'lazy'
+      img.src = item.src
       cell.append(img)
     }
   }
