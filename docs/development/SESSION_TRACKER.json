@@ -3,7 +3,7 @@
   "approvedItems": 185,
   "totalSessions": 112,
   "current": "S104",
-  "microCheckpoint": "CP12 S104 keyboard and accessible names",
+  "microCheckpoint": "CP12 S104 search status and focus",
   "sessions": [
     {
       "id": "S01",
@@ -2693,7 +2693,7 @@
       "title": "Accessibility",
       "status": "in_progress",
       "objective": "Accessibility",
-      "implementation": "Fixed skip-link focus, mobile menu keyboard dismissal and font scale labeling with persistent percentage feedback.",
+      "implementation": "Fixed skip-link focus, mobile menu keyboard dismissal and font scale labeling with persistent percentage feedback. Separated headquarters search count announcements from result links.",
       "files": [
         "index.html",
         "tests/browser/accessibility.spec.mjs",
@@ -2701,7 +2701,8 @@
       ],
       "research": [],
       "commits": [
-        "db6b3fccd041a40b80e75e72736046823b2ffb01"
+        "db6b3fccd041a40b80e75e72736046823b2ffb01",
+        "0ec922d35a717d204059d4f315a53ac7e8b8284f"
       ],
       "tests": [
         "5 targeted browser checks including native v5.13.1 migration",
@@ -2709,9 +2710,14 @@
         "88 Node passed (52017666197)",
         "86 browser passed, 1 skipped (52017666183)",
         "Live smoke passed (52017666120)",
-        "Pages 52017665077 verified on custom domain at 390px and GitHub redirect at 1440px for slider, persistence and skip link"
+        "Pages 52017665077 verified on custom domain at 390px and GitHub redirect at 1440px for slider, persistence and skip link",
+        "4 local Chromium tests and 4 production checks passed",
+        "88 Node passed (52018484668)",
+        "87 browser passed, 1 skipped (52018484642)",
+        "Live smoke passed (52018484702)",
+        "Pages 52018483207 verified search count, ArrowDown and Escape on custom domain at 390px and GitHub redirect at 1440px"
       ],
-      "remaining": "Check keyboard focus order and contrast across themes, then review screen reader announcements.",
+      "remaining": "Check screen reader speech for search and review keyboard focus and contrast outside search.",
       "blockers": [],
       "completionCriteria": "Verify Accessibility against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2862,9 +2868,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.13.2 live, accessibility review in progress",
-  "nextAction": "Check keyboard focus order and contrast across themes, then review screen reader announcements.",
+  "executionStatus": "v5.13.3 live, S104 in progress",
+  "nextAction": "Check screen reader speech for search and review keyboard focus and contrast outside search.",
   "releaseEvidence": "DEVELOPMENT_STATUS.md",
-  "productionCommit": "db6b3fccd041a40b80e75e72736046823b2ffb01",
+  "productionCommit": "0ec922d35a717d204059d4f315a53ac7e8b8284f",
   "branch": "codex/s104-accessibility"
 }

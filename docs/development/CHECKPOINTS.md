@@ -1,3 +1,7 @@
+## CP12 S104 search accessibility v5.13.3
+
+Separated headquarters search count announcements from result links. Tested search keyboard navigation and computed text and focus colors across six themes. 63 complete, 22 active, 27 pending. Next step on codex/s104-accessibility. Check screen reader speech for search and review keyboard focus and contrast outside search.
+
 ## CP12 S104 accessibility update for v5.13.2
 
 Fixed skip-link focus, mobile menu keyboard dismissal and font scale labeling with persistent percentage feedback. 63 completed (56.25%), 22 in progress, 27 pending. Production main at db6b3fccd041a40b80e75e72736046823b2ffb01. Next step on codex/s104-accessibility. Check keyboard focus order and contrast across themes, then review screen reader announcements.
