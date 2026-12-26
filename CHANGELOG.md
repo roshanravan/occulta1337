@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.3 - Search accessibility
+
+Headquarters search announces the result count separately from the links. Keyboard users can browse matches without hearing the entire list on each edit.
+
 ## 5.13.2 - Keyboard navigation and reading settings
 
 The font scale slider now announces its name and percentage. Skip to content moves focus to the main region. Keyboard focus is more visible on expandable sections, and leaving the mobile navigation closes its menu.

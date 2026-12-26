@@ -37,3 +37,39 @@ test('keyboard skip, menu dismissal and meaningful font percentages',async({page
   await page.reload()
   await expect(slider).toHaveAttribute('aria-valuetext','105%')
 })
+
+test('search count stays separate from keyboard results across themes',async({page})=>{
+  await page.goto('/occulta1337/?view=profile')
+  const search=page.locator('#hq-search')
+  const status=page.locator('#hq-search-status')
+  await expect(status).toHaveRole('status')
+  await search.fill('no-such-qa-phrase-510')
+  await expect(status).toHaveText('No matching destinations.')
+  for(const theme of ['','night','thermal','arctic','desert','stealth']){
+    await page.locator('#hq-theme').selectOption(theme)
+    await search.fill('PC optimization playbook')
+    await expect(status).toHaveText(/^\d+ matching destinations?/)
+    await expect(status.getByRole('link')).toHaveCount(0)
+    await search.press('ArrowDown')
+    const link=page.locator('#hq-search-results a').first()
+    await expect(link).toBeFocused()
+    const ratios=await link.evaluate(el=>{
+      const lum=color=>color.match(/\d+/g).slice(0,3).reduce((sum,n,i)=>{
+        const c=n/255
+        return sum+[.2126,.7152,.0722][i]*(c<=.04045?c/12.92:((c+.055)/1.055)**2.4)
+      },0)
+      function contrast(node,key){
+        let bg=node
+        while(getComputedStyle(bg).backgroundColor==='rgba(0, 0, 0, 0)')bg=bg.parentElement
+        const a=lum(getComputedStyle(node)[key]),b=lum(getComputedStyle(bg).backgroundColor)
+        return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)
+      }
+      return [contrast(document.querySelector('#hq-search-status'),'color'),contrast(el,'color'),contrast(el,'outlineColor')]
+    })
+    await expect(link).toHaveCSS('outline-style','solid')
+    ratios.forEach((ratio,i)=>expect(ratio,theme+' contrast '+i).toBeGreaterThanOrEqual(i===2?3:4.5))
+    await link.press('Escape')
+    await expect(search).toBeFocused()
+    await expect(status).toBeEmpty()
+  }
+})
