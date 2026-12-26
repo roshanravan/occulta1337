@@ -1,3 +1,14 @@
+## CP12 S107 persistence v5.13.6
+
+Added map note read and write warnings and protected existing drafts on failed imports. Verified CP12 persistence and backup regressions. 64 complete (57.14%), 24 active, 24 pending. Next on codex/s104-accessibility. S105 trace image requests across Appearance to Tools with a fresh context and worker blocked. Cold Tools alone loaded zero hidden captures at 390px and 1440px. A multi-view run showed 41 loaded hidden captures, which may reflect prior navigation. Verify request initiators before changing lazy loading.
+
+Production main at 2800b05928983fe385581dc6c7c95a2b2072d88c.
+
+- 4 targeted Chromium and 4 production tests passed. Simulated storage quota errors preserved the last saved note and the unsaved draft through failed import. Recovery persisted across reload.
+- 88 Node passed (52021266898), 91 browser passed and 1 skipped (52021266884), live smoke passed (52021266895).
+- Pages 52021266018 verified synthetic blocked writes and recovery at 390px on custom domain and 1440px via GitHub redirect.
+- Persistence coverage includes journal restore, private import isolation, map backup, preferences, PC profiles, strategy, Fieldcraft, benchmark, Academy and native worker migration.
+
 ## CP12 S104–S106 v5.13.5
 
 Underlined links and labeled the FPS comparison. Query routes share offline HTML. 63 complete, 24 active, 25 pending. Next on codex/s104-accessibility. Handle unavailable local storage for map notes and verify draft recovery and import validation.
