@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.4 - Map screenshot controls
+
+The map viewer shows the zoom percentage and names both zoom buttons. Tab to the screenshot to pan with arrow keys. Reset zoom returns to the top left.
+
 ## 5.13.3 - Search accessibility
 
 Headquarters search announces the result count separately from the links. Keyboard users can browse matches without hearing the entire list on each edit.
