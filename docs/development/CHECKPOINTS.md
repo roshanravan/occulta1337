@@ -1,3 +1,7 @@
+## CP12 S105 performance v5.13.7
+
+Eliminated duplicate page cache entries per view query. Measured initial page loading and set lazy loading before assigning gallery URLs to prevent hidden requests. 65 complete (58.04%), 23 active, 24 pending. Next on codex/s104-accessibility. S106 check standalone launch and offline navigation in an isolated installed-app profile. Keep actual screen reader speech verification open under S104.
+
 ## CP12 S107 persistence v5.13.6
 
 Added map note read and write warnings and protected existing drafts on failed imports. Verified CP12 persistence and backup regressions. 64 complete (57.14%), 24 active, 24 pending. Next on codex/s104-accessibility. S105 trace image requests across Appearance to Tools with a fresh context and worker blocked. Cold Tools alone loaded zero hidden captures at 390px and 1440px. A multi-view run showed 41 loaded hidden captures, which may reflect prior navigation. Verify request initiators before changing lazy loading.

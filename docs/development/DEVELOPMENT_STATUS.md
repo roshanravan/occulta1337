@@ -1,3 +1,14 @@
+## CP12 S105 performance v5.13.7
+
+Eliminated duplicate page cache entries per view query. Measured initial page loading and set lazy loading before assigning gallery URLs to prevent hidden requests. 65 complete (58.04%), 23 active, 24 pending. Next on codex/s104-accessibility. S106 check standalone launch and offline navigation in an isolated installed-app profile. Keep actual screen reader speech verification open under S104.
+
+Production main at a10f52563cbbe2ff8ae4104a51febb899c5e0bb6.
+
+- With service workers blocked to isolate page traffic, Appearance to Tools requested 41 hidden screenshots before and 0 after on both 390px and 1440px. Visible thumbnails decoded on Profile. Offline worker prefetch remains intentional.
+- 5 targeted Chromium tests passed, including decoding all 41 offline captures, private import cleanup and native upgrade. 4 production checks passed.
+- 88 Node passed (52021804366), 93 browser passed and 1 skipped (52021804415), smoke passed (52021804346).
+- Pages 52021803062 verified at 390px on custom domain and 1440px via redirect.
+
 ## CP12 S107 persistence v5.13.6
 
 Added map note read and write warnings and protected existing drafts on failed imports. Verified CP12 persistence and backup regressions. 64 complete (57.14%), 24 active, 24 pending. Next on codex/s104-accessibility. S105 trace image requests across Appearance to Tools with a fresh context and worker blocked. Cold Tools alone loaded zero hidden captures at 390px and 1440px. A multi-view run showed 41 loaded hidden captures, which may reflect prior navigation. Verify request initiators before changing lazy loading.

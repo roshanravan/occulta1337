@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S105",
-  "microCheckpoint": "CP12 S107 persistence verified",
+  "current": "S106",
+  "microCheckpoint": "CP12 S105 performance verified",
   "sessions": [
     {
       "id": "S01",
@@ -2737,25 +2737,32 @@
       "id": "S105",
       "checkpoint": "CP12",
       "title": "Performance",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Performance",
-      "implementation": "Eliminated duplicate page cache entries per view query.",
+      "implementation": "Eliminated duplicate page cache entries per view query. Measured initial page loading and set lazy loading before assigning gallery URLs to prevent hidden requests.",
       "files": [
         "sw.js",
-        "tests/browser/integration.spec.mjs"
+        "tests/browser/integration.spec.mjs",
+        "assets/loadout-gallery.mjs",
+        "tests/browser/performance.spec.mjs"
       ],
       "research": [],
       "commits": [
-        "ba6acdfb6c7fdddf4e4b8d95be8f8a3d3c5245fa"
+        "ba6acdfb6c7fdddf4e4b8d95be8f8a3d3c5245fa",
+        "a10f52563cbbe2ff8ae4104a51febb899c5e0bb6"
       ],
       "tests": [
         "Seven Chromium axe-core 4.10.3 scans after fixes, no violations reported for wcag2a, wcag2aa and wcag21aa tags. Manual speech check outstanding.",
         "3 targeted browser checks, 4 production checks and fresh-tab offline test passed locally.",
         "88 Node passed (52020800615), 89 browser passed and 1 skipped (52020800624), smoke passed (52020800673).",
         "Pages 52020799725 verified at 390px on custom domain and 1440px via redirect. Both reported zero Chromium installability errors and loaded Appearance offline.",
-        "Maps DOMContentLoaded on fresh production Chromium contexts at 390px and 1440px was 912ms and 1087ms respectively. Single samples only, HTML 179767 decoded bytes."
+        "Maps DOMContentLoaded on fresh production Chromium contexts at 390px and 1440px was 912ms and 1087ms respectively. Single samples only, HTML 179767 decoded bytes.",
+        "With service workers blocked to isolate page traffic, Appearance to Tools requested 41 hidden screenshots before and 0 after on both 390px and 1440px. Visible thumbnails decoded on Profile. Offline worker prefetch remains intentional.",
+        "5 targeted Chromium tests passed, including decoding all 41 offline captures, private import cleanup and native upgrade. 4 production checks passed.",
+        "88 Node passed (52021804366), 93 browser passed and 1 skipped (52021804415), smoke passed (52021804346).",
+        "Pages 52021803062 verified at 390px on custom domain and 1440px via redirect."
       ],
-      "remaining": "Measure initial load and rendering cost.",
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Performance against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2912,9 +2919,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.13.6 live",
-  "nextAction": "S105 trace image requests across Appearance to Tools with a fresh context and worker blocked. Cold Tools alone loaded zero hidden captures at 390px and 1440px. A multi-view run showed 41 loaded hidden captures, which may reflect prior navigation. Verify request initiators before changing lazy loading.",
+  "executionStatus": "v5.13.7 live",
+  "nextAction": "S106 check standalone launch and offline navigation in an isolated installed-app profile. Keep actual screen reader speech verification open under S104.",
   "releaseEvidence": "DEVELOPMENT_STATUS.md",
-  "productionCommit": "2800b05928983fe385581dc6c7c95a2b2072d88c",
+  "productionCommit": "a10f52563cbbe2ff8ae4104a51febb899c5e0bb6",
   "branch": "codex/s104-accessibility"
 }
