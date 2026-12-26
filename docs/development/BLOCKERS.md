@@ -1,3 +1,7 @@
+## S106 offline restart v5.13.8
+
+In separate local proxy-failure runs cache entries disappeared after restart. Some runs showed a modified worker and an AdGuard cache. Cause unconfirmed. Offline mode and server shutdown controls passed. No browser protections were changed. S106 reproduce the failing proxy restart with a controlled network error and trace cache removal. Verify OS-installed launch on an isolated device before closing S106.
+
 ## CP08 update for v5.13.0
 
 The earlier source availability blocker is resolved. Slots absent from the photos remain unknown (Engineer 3, Recon 2, Support 2 and 3). Two customization screens are too blurred for confident identification. Additional evidence is needed for missing attachment labels and current equipment. The L115 and DRS-IAR variant differences remain visible. Earlier entries below are historical.

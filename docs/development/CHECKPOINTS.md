@@ -1,3 +1,7 @@
+## CP12 S106 offline recovery v5.13.8
+
+Added offline inventory and restoration in the footer. 65 complete (58.04%), 23 active, 24 pending. Next on codex/s104-accessibility. S106 reproduce the failing proxy restart with a controlled network error and trace cache removal. Verify OS-installed launch on an isolated device before closing S106.
+
 ## CP12 S105 performance v5.13.7
 
 Eliminated duplicate page cache entries per view query. Measured initial page loading and set lazy loading before assigning gallery URLs to prevent hidden requests. 65 complete (58.04%), 23 active, 24 pending. Next on codex/s104-accessibility. S106 check standalone launch and offline navigation in an isolated installed-app profile. Keep actual screen reader speech verification open under S104.

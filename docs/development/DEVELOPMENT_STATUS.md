@@ -1,3 +1,16 @@
+## CP12 S106 offline recovery v5.13.8
+
+Added offline inventory and restoration in the footer. 65 complete (58.04%), 23 active, 24 pending. Next on codex/s104-accessibility. S106 reproduce the failing proxy restart with a controlled network error and trace cache removal. Verify OS-installed launch on an isolated device before closing S106.
+
+Production main at 55c61a0ffa8cc5665000ace10925be88a5c26382.
+
+- Local Chromium passed both cache migrations, seven cold routes and partial recovery with private draft preservation. Four production checks passed.
+- The optional tests/browser/standalone-restart.mjs explicitly registered the worker and stopped its local server. Full Chromium app mode retained 99 of 99 and decoded all 41 screenshots after relaunch. This does not install an OS shortcut.
+- 88 Node passed (52023803384), 94 browser passed and 1 skipped (52023803397), live smoke passed (52023803470).
+- Pages 52023801965 verified at 390px on custom domain and 1440px via redirect. Both showed 99 files, detected 98 after removing one screenshot from disposable storage, restored 99 and decoded all 41 offline.
+
+In separate local proxy-failure runs cache entries disappeared after restart. Some runs showed a modified worker and an AdGuard cache. Cause unconfirmed. Offline mode and server shutdown controls passed. No browser protections were changed.
+
 ## CP12 S105 performance v5.13.7
 
 Eliminated duplicate page cache entries per view query. Measured initial page loading and set lazy loading before assigning gallery URLs to prevent hidden requests. 65 complete (58.04%), 23 active, 24 pending. Next on codex/s104-accessibility. S106 check standalone launch and offline navigation in an isolated installed-app profile. Keep actual screen reader speech verification open under S104.
