@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.5 - Accessible links and leaner offline storage
+
+Content and footer links now have underlines. The FPS comparison has a named group. Filtered page addresses use the installed offline page without storing separate copies for each query.
+
 ## 5.13.4 - Map screenshot controls
 
 The map viewer shows the zoom percentage and names both zoom buttons. Tab to the screenshot to pan with arrow keys. Reset zoom returns to the top left.

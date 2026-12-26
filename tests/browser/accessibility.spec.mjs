@@ -106,3 +106,12 @@ test('map screenshot keyboard zoom, pan, reset and focus return',async({page})=>
   await key('Escape')
   await expect(opener).toBeFocused()
 })
+
+test('inline links and FPS comparison have accessible cues',async({page})=>{
+  await page.goto('/occulta1337/')
+  await expect(page.locator('#bench-chart')).toHaveRole('group')
+  await expect(page.locator('#bench-chart')).toHaveAccessibleName('Average FPS comparison')
+  for(const selector of ['#map-intelligence p a','footer p a']){
+    await expect(page.locator(selector).first()).toHaveCSS('text-decoration-line','underline')
+  }
+})
