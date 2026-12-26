@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "approvedItems": 185,
   "totalSessions": 112,
-  "current": "S73",
-  "microCheckpoint": "CP08 / v5.13.0",
+  "current": "S104",
+  "microCheckpoint": "CP12 S104 keyboard and accessible names",
   "sessions": [
     {
       "id": "S01",
@@ -2691,14 +2691,27 @@
       "id": "S104",
       "checkpoint": "CP12",
       "title": "Accessibility",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Accessibility",
-      "implementation": "",
-      "files": [],
+      "implementation": "Fixed skip-link focus, mobile menu keyboard dismissal and font scale labeling with persistent percentage feedback.",
+      "files": [
+        "index.html",
+        "tests/browser/accessibility.spec.mjs",
+        "sw.js"
+      ],
       "research": [],
-      "commits": [],
-      "tests": [],
-      "remaining": "Accessibility",
+      "commits": [
+        "db6b3fccd041a40b80e75e72736046823b2ffb01"
+      ],
+      "tests": [
+        "5 targeted browser checks including native v5.13.1 migration",
+        "5 targeted Node checks",
+        "88 Node passed (52017666197)",
+        "86 browser passed, 1 skipped (52017666183)",
+        "Live smoke passed (52017666120)",
+        "Pages 52017665077 verified on custom domain at 390px and GitHub redirect at 1440px for slider, persistence and skip link"
+      ],
+      "remaining": "Check keyboard focus order and contrast across themes, then review screen reader announcements.",
       "blockers": [],
       "completionCriteria": "Verify Accessibility against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2849,9 +2862,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.13.0_verified",
-  "nextAction": "Stop at v5.13.0. For future CP08 updates, compare any clearer replacement screens for captures 25 and 30 before changing their tentative titles. Otherwise resume S104 in the next bounded roadmap session.",
-  "releaseEvidence": "RELEASE_5_13.md",
-  "productionCommit": "e1b32ef38f963be8251f8206f71d3884d16a6df6",
-  "branch": "codex/v5.13-loadouts"
+  "executionStatus": "v5.13.2 live, accessibility review in progress",
+  "nextAction": "Check keyboard focus order and contrast across themes, then review screen reader announcements.",
+  "releaseEvidence": "DEVELOPMENT_STATUS.md",
+  "productionCommit": "db6b3fccd041a40b80e75e72736046823b2ffb01",
+  "branch": "codex/s104-accessibility"
 }

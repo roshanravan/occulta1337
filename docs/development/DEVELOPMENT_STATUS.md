@@ -1,3 +1,14 @@
+## CP12 S104 accessibility update for v5.13.2
+
+Fixed skip-link focus, mobile menu keyboard dismissal and font scale labeling with persistent percentage feedback. 63 completed (56.25%), 22 in progress, 27 pending. Production main at db6b3fccd041a40b80e75e72736046823b2ffb01. Next step on codex/s104-accessibility. Check keyboard focus order and contrast across themes, then review screen reader announcements.
+
+- 5 targeted browser checks including native v5.13.1 migration
+- 5 targeted Node checks
+- 88 Node passed (52017666197)
+- 86 browser passed, 1 skipped (52017666183)
+- Live smoke passed (52017666120)
+- Pages 52017665077 verified on custom domain at 390px and GitHub redirect at 1440px for slider, persistence and skip link
+
 ## v5.13.0 deployed and verified
 
 [Release evidence](RELEASE_5_13.md) supersedes the earlier candidate notes. Production e1b32ef. S73 complete for this supplied set including explicit unknowns. S76 and S77 remain open. CP08 has 6 complete and 2 active sessions. Overall 63 of 112 complete (56.25%), 21 active and 28 pending. All 12 checkpoints and the approved scope of 185 items remain. No additional source, third-party permission or live equipment state is implied.
