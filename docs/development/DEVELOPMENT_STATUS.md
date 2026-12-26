@@ -1,3 +1,15 @@
+## CP12 S104 map accessibility v5.13.4
+
+Added named map zoom controls, a live percentage and keyboard panning with reset. Local viewer test used a fixture. Speech verification remains open. 63 complete, 22 active, 27 pending. Next step on codex/s104-accessibility. Check screen reader speech for search and review keyboard focus and contrast outside search.
+
+Production main at 3d1bf5f87f2a0ba50353b2e3ef5ffd595623b2d2.
+
+- 3 local Chromium tests and 4 production checks passed
+- 88 Node passed (52019240311)
+- 88 browser passed, 1 skipped (52019240276)
+- Live smoke passed (52019240281)
+- Pages 52019238181 verified map zoom, keyboard pan, reset and focus return on custom domain at 390px and GitHub redirect at 1440px
+
 ## CP12 S104 search accessibility v5.13.3
 
 Separated headquarters search count announcements from result links. Tested search keyboard navigation and computed text and focus colors across six themes. 63 complete, 22 active, 27 pending. Next step on codex/s104-accessibility. Check screen reader speech for search and review keyboard focus and contrast outside search.

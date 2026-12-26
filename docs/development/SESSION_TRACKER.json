@@ -3,7 +3,7 @@
   "approvedItems": 185,
   "totalSessions": 112,
   "current": "S104",
-  "microCheckpoint": "CP12 S104 search status and focus",
+  "microCheckpoint": "CP12 S104 map viewer",
   "sessions": [
     {
       "id": "S01",
@@ -2693,16 +2693,18 @@
       "title": "Accessibility",
       "status": "in_progress",
       "objective": "Accessibility",
-      "implementation": "Fixed skip-link focus, mobile menu keyboard dismissal and font scale labeling with persistent percentage feedback. Separated headquarters search count announcements from result links.",
+      "implementation": "Fixed skip-link focus, mobile menu keyboard dismissal and font scale labeling with persistent percentage feedback. Separated headquarters search count announcements from result links. Added named map zoom controls, a live percentage and keyboard panning with reset.",
       "files": [
         "index.html",
         "tests/browser/accessibility.spec.mjs",
-        "sw.js"
+        "sw.js",
+        "assets/maps.mjs"
       ],
       "research": [],
       "commits": [
         "db6b3fccd041a40b80e75e72736046823b2ffb01",
-        "0ec922d35a717d204059d4f315a53ac7e8b8284f"
+        "0ec922d35a717d204059d4f315a53ac7e8b8284f",
+        "3d1bf5f87f2a0ba50353b2e3ef5ffd595623b2d2"
       ],
       "tests": [
         "5 targeted browser checks including native v5.13.1 migration",
@@ -2715,7 +2717,12 @@
         "88 Node passed (52018484668)",
         "87 browser passed, 1 skipped (52018484642)",
         "Live smoke passed (52018484702)",
-        "Pages 52018483207 verified search count, ArrowDown and Escape on custom domain at 390px and GitHub redirect at 1440px"
+        "Pages 52018483207 verified search count, ArrowDown and Escape on custom domain at 390px and GitHub redirect at 1440px",
+        "3 local Chromium tests and 4 production checks passed",
+        "88 Node passed (52019240311)",
+        "88 browser passed, 1 skipped (52019240276)",
+        "Live smoke passed (52019240281)",
+        "Pages 52019238181 verified map zoom, keyboard pan, reset and focus return on custom domain at 390px and GitHub redirect at 1440px"
       ],
       "remaining": "Check screen reader speech for search and review keyboard focus and contrast outside search.",
       "blockers": [],
@@ -2868,9 +2875,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.13.3 live, S104 in progress",
+  "executionStatus": "v5.13.4 live, S104 in progress",
   "nextAction": "Check screen reader speech for search and review keyboard focus and contrast outside search.",
   "releaseEvidence": "DEVELOPMENT_STATUS.md",
-  "productionCommit": "0ec922d35a717d204059d4f315a53ac7e8b8284f",
+  "productionCommit": "3d1bf5f87f2a0ba50353b2e3ef5ffd595623b2d2",
   "branch": "codex/s104-accessibility"
 }
