@@ -1,3 +1,39 @@
+## CP13 scope extension — OCCULTA AI & Legendary Misfits Discord (planning only)
+
+Owner approved adding AI and Discord integration to the roadmap on December 25, 2026. Production remains paused at reported v5.13.0; this documentation update authorizes no implementation, infrastructure provisioning, bot installation, API usage, payments or deployment.
+
+Preserve all CP01–CP12 requirements and their 112 sessions as the original baseline. The owner's latest report states 63 completed, 21 active and 28 pending (56.25%); the checked-in baseline tracker currently reports 62 completed, 22 active and 28 pending. Reconcile against release evidence on resumption; do not invent completion or change baseline counts here. CP13 comprises seven additional planned sessions, tracked separately until the successor roadmap schema and tests are reconciled. Neither CP12 nor v6 acceptance is waived.
+
+### CP13 — seven planned sessions (0/7 complete)
+
+| Session | Scope | Acceptance gate | Estimate |
+|---|---|---|---:|
+| AI-01 | Read-only R&D and architecture comparison | Evaluate Cloudflare-native AI, OpenAI, Google Gemini, optional OpenRouter/Groq; verify model availability, quotas, charges, terms, Discord interaction modes and data handling. Record sources and owner decisions. | 2–3 h |
+| AI-02 | Secure shared AI service | Cloudflare Worker backend and provider adapters, server-side secrets, provider/model selection, usage caps, no paid fallback by default, abuse prevention, safe errors and kill switch. | 2–4 h |
+| AI-03 | Website knowledge retrieval | Reuse eligible existing structured data and documents. Version and cite approved public knowledge, handle incomplete/patch-sensitive material, enforce private/public boundaries and exclude restricted data. | 3–5 h |
+| AI-04 | Website assistant | Add accessible, responsive OCCULTA AI chat and intelligent search with source links, optional modes for in-game Battlefield advice, PC hardware, Academy and community/navigation; preserve themes, PWA and non-AI functionality. | 3–5 h |
+| AI-05 | Discord companion | Legendary Misfits bot; slash commands first, scoped mentions and opt-in channels only after feasibility and permissions review. Commands for gaming questions, loadouts, maps, comparisons, hardware, settings, academy, rules, updates, squad requests, feedback and help. Controlled announcements and welcome functions; no unsolicited DMs. | 3–5 h |
+| AI-06 | Protected website-to-Discord control center | Owner-only access with server-side authorization, channel allowlists, read/reply via bot identity, human-approved announcements, AI response review, configurable provider/prompt settings, separate channel/provider controls, usage telemetry, retention controls and audit trail. No user-account impersonation or broad administrator bot permissions. | 4–8 h |
+| AI-07 | Safety, privacy, cost and production-readiness audit | Verify prompt injection defense, rate limits, Discord request signatures, permissions, secret leakage, privacy and consent, age-appropriate interaction, opt-out/deletion, untrusted content, offline fallback, accessibility, provider outages, hard spending boundaries, regression and rollback. Release only on separate explicit authorization. | 3–5 h |
+
+Estimated additional active effort: 20–35 hours, subject to R&D and provider availability. These are planning estimates, not verified durations. Tentative incremental release sequencing: existing quick wins, backend foundation, website assistant, Discord companion, control center, then integrated acceptance. Version numbers will be assigned against the actual release history.
+
+### Architectural constraints
+
+- Preserve GitHub Pages and the existing URLs; Cloudflare hosts only the secure online service. Keep existing offline functionality available when AI is unavailable.
+- Prefer a single shared intelligence service and provider-independent interface. Cloudflare Workers AI is the initial free-only candidate; owner-supplied OpenAI and Google Gemini API credentials are optional, with other providers considered during R&D. OpenAI API charges are separate from ChatGPT Plus.
+- Secrets must stay on the server (Cloudflare secret bindings or equivalent); no API keys, bot tokens, private archives, private journals, chat histories or raw logs in Git, client code, public indexes or browser storage.
+- Free-only mode is the default. Verify actual provider terms/free quotas on implementation, reject requests when limits are reached, never automatically switch to a billable provider or upgrade service, and require explicit approval for any spending. Use per-provider/user/channel rate limits and usage accounting; no paid infrastructure without approval.
+- Use retrieval-grounded answers from authorized public source material, not training on private messages. Respect source permissions and Discord developer rules; do not scrape Discord or use API-derived message content for model training without express permission. Do not index private messages or member content without appropriate authorization. Separate factual, historical, patch-sensitive and unverified content.
+- Restrict the assistant to video-game mechanics, technology and community purposes; no real-world tactical instruction, cheating tools, harassment, or disclosure of private information. Support age-appropriate use and platform eligibility/age requirements. Never give the model arbitrary execution or moderation privileges.
+- Discord HTTP interactions are the initial architecture candidate; continuous message events require a separate persistent Gateway feasibility/permissions decision. Disable unsolicited automation by default and require human approval for consequential community actions.
+
+### Execution hold
+
+No further work until the owner explicitly resumes. Start with AI-01 research and reconcile the original roadmap tracker before implementation. CP13 is an addition, not a replacement of unfinished CP01–CP12 tasks. Record seven new sessions as pending in the successor tracker only after approving the tracker migration and adapting its existing 112-session invariant. No change to production, CI configuration, release authorization or current site functionality in this planning update.
+
+---
+
 ## Quick wins through v5.12.1
 
 Production da4f23489ff8418aed6dd28019cd4ec3bbd9c6c8 and both public URLs verified. [Release evidence](QUICK_WIN_RELEASES.md) supersedes older next actions. S100, S102, S103 and S109 complete for this audit. S110 and S111 active. 62 complete, 22 active, 28 pending of 112 (55.4% by session). Preserve 185 approved items and 12 checkpoints. The v6 release remains open.
