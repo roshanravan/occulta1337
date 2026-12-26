@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.6 - Map note save feedback
+
+Map notes now show whether edits were saved. If browser storage fails, copy the draft or export notes before leaving. An import that cannot save a note leaves its existing draft intact.
+
 ## 5.13.5 - Accessible links and leaner offline storage
 
 Content and footer links now have underlines. The FPS comparison has a named group. Filtered page addresses use the installed offline page without storing separate copies for each query.

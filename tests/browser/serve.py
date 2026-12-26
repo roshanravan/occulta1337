@@ -30,14 +30,14 @@ class Handler(SimpleHTTPRequestHandler):
             worker = Path('sw.js').read_text(encoding='utf8')
             if self.path == '/migration/previous.mjs' or (self.path == '/upgrade/sw.js' and Handler.previous):
                 if self.path == '/upgrade/sw.js':
-                    worker = worker.replace('occulta-hq-v5.13.5', 'occulta-hq-v5.13.4')
+                    worker = worker.replace('occulta-hq-v5.13.6', 'occulta-hq-v5.13.5')
                 else:
                     worker = worker.replace("'./assets/gear/ad1-plus.svg',", "")
                     worker = worker.replace("fetch(e.request,e.request.mode==='navigate'?{cache:'reload'}:undefined)", "fetch(e.request)")
                     worker = worker.split(",'./data/personal-loadouts.json'")[0] + "];self.addEventListener('install'" + worker.split("];self.addEventListener('install'")[1]
                     worker = worker.replace("'./assets/loadout-gallery.mjs',", '')
                     worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
-                    worker = worker.replace('occulta-hq-v5.13.5', 'occulta-hq-v5.9.0')
+                    worker = worker.replace('occulta-hq-v5.13.6', 'occulta-hq-v5.9.0')
                     worker = worker.replace("CORE.map(url=>new Request(new URL(url,self.location.href),{cache:'reload'}))", "CORE")
             if self.path.endswith('.mjs'):
                 worker = 'export function bindWorker(self){' + worker + '}'
