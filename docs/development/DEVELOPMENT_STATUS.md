@@ -1,3 +1,14 @@
+## CP12 S104–S106 v5.13.5
+
+Underlined links and labeled the FPS comparison. Query routes share offline HTML. 63 complete, 24 active, 25 pending. Next on codex/s104-accessibility. Handle unavailable local storage for map notes and verify draft recovery and import validation.
+
+Production main at ba6acdfb6c7fdddf4e4b8d95be8f8a3d3c5245fa.
+
+- Seven Chromium axe-core 4.10.3 scans after fixes, no violations reported for wcag2a, wcag2aa and wcag21aa tags. Manual speech check outstanding.
+- 3 targeted browser checks, 4 production checks and fresh-tab offline test passed locally.
+- 88 Node passed (52020800615), 89 browser passed and 1 skipped (52020800624), smoke passed (52020800673).
+- Pages 52020799725 verified at 390px on custom domain and 1440px via redirect. Both reported zero Chromium installability errors and loaded Appearance offline.
+
 ## CP12 S104 map accessibility v5.13.4
 
 Added named map zoom controls, a live percentage and keyboard panning with reset. Local viewer test used a fixture. Speech verification remains open. 63 complete, 22 active, 27 pending. Next step on codex/s104-accessibility. Check screen reader speech for search and review keyboard focus and contrast outside search.

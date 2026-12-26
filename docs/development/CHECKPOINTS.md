@@ -1,3 +1,7 @@
+## CP12 S104–S106 v5.13.5
+
+Underlined links and labeled the FPS comparison. Query routes share offline HTML. 63 complete, 24 active, 25 pending. Next on codex/s104-accessibility. Handle unavailable local storage for map notes and verify draft recovery and import validation.
+
 ## CP12 S104 map accessibility v5.13.4
 
 Added named map zoom controls, a live percentage and keyboard panning with reset. Local viewer test used a fixture. Speech verification remains open. 63 complete, 22 active, 27 pending. Next step on codex/s104-accessibility. Check screen reader speech for search and review keyboard focus and contrast outside search.
