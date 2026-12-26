@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.2 - Keyboard navigation and reading settings
+
+The font scale slider now announces its name and percentage. Skip to content moves focus to the main region. Keyboard focus is more visible on expandable sections, and leaving the mobile navigation closes its menu.
+
 ## 5.13.1 - Gear
 
 Added the TYPE S AD1 Plus 4-in-1 Electric Air Duster with a local illustration, offline enlargement and a link to the manufacturer gallery.

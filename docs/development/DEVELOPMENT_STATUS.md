@@ -1,3 +1,7 @@
+## v5.13.0 deployed and verified
+
+[Release evidence](RELEASE_5_13.md) supersedes the earlier candidate notes. Production e1b32ef. S73 complete for this supplied set including explicit unknowns. S76 and S77 remain open. CP08 has 6 complete and 2 active sessions. Overall 63 of 112 complete (56.25%), 21 active and 28 pending. All 12 checkpoints and the approved scope of 185 items remain. No additional source, third-party permission or live equipment state is implied.
+
 ## v5.13.0 / CP08
 
 Owner authorization covers verified gameplay observations and screened photos. The 41 source files matched one-to-one and decoded. Public artifacts are 41 cropped and masked WebPs and a gameplay-only projection. Original names, metadata, extraction notes and raw inputs are excluded. Local source checks and 8 targeted Node cases passed. Targeted browser checks passed for offline media, mobile comparison, filtering, navigation, migration, the earlier archive and private cleanup. Use Actions for exact commit gates.

@@ -1,3 +1,7 @@
+## v5.13.0 deployed and verified
+
+[Release evidence](RELEASE_5_13.md) supersedes the earlier candidate notes. Production e1b32ef. S73 complete for this supplied set including explicit unknowns. S76 and S77 remain open. CP08 has 6 complete and 2 active sessions. Overall 63 of 112 complete (56.25%), 21 active and 28 pending. All 12 checkpoints and the approved scope of 185 items remain. No additional source, third-party permission or live equipment state is implied.
+
 ## Quick wins through v5.12.1
 
 Production da4f23489ff8418aed6dd28019cd4ec3bbd9c6c8 and both public URLs verified. [Release evidence](QUICK_WIN_RELEASES.md) supersedes older next actions. S100, S102, S103 and S109 complete for this audit. S110 and S111 active. 62 complete, 22 active, 28 pending of 112 (55.4% by session). Preserve 185 approved items and 12 checkpoints. The v6 release remains open.

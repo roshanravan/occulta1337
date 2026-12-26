@@ -1843,14 +1843,18 @@
       "id": "S73",
       "checkpoint": "CP08",
       "title": "Attachments and stats",
-      "status": "in_progress",
+      "status": "completed",
       "objective": "Attachments and stats",
-      "implementation": "Validated private schema, visible game stats and readable attachment labels; explicit nulls and tentative identity preserved, unknown attachments not invented.",
+      "implementation": "Reviewed all 41 supplied observations. Published only visible fields, preserving zeros, tentative titles and incomplete attachment coverage. Verified the historical values on the public viewer.",
       "files": [
         "assets/private-loadouts.mjs",
         "tests/private-loadouts.test.mjs",
         "index.html",
-        "sw.js"
+        "sw.js",
+        "data/personal-loadouts.json",
+        "assets/personal-loadouts.mjs",
+        "tests/captures.test.mjs",
+        "tests/browser/captures.spec.mjs"
       ],
       "research": [
         "docs/development/CHATGPT_CP08_HANDOVER.md"
@@ -1859,15 +1863,18 @@
         "ca74b7baaa8c2490a4e14de91ec0ba7667cef9c6",
         "6ba23a6682f54c1e49106c90dd0d1a4d8011f6ae",
         "182c13e9423ade98bfce5719e70a3783770acf48",
-        "96823eab782631aa0e9a9a22aaa0406ace813e07"
+        "96823eab782631aa0e9a9a22aaa0406ace813e07",
+        "47c1cb0",
+        "461a6b9",
+        "e1b32ef"
       ],
       "tests": [
-        "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
+        "Source validator and synthetic controls passed",
+        "All 41 reviewed WebPs have only pixel chunks",
+        "Both routes showed all 41 records and decoded every image online and offline"
       ],
-      "remaining": "Confirm blurred photos, additional attachment details and browser presentation.",
-      "blockers": [
-        "Some attachment labels and two identities require clearer owner photos."
-      ],
+      "remaining": "Additional photos may improve coverage. The supplied set is complete.",
+      "blockers": [],
       "completionCriteria": "Verify Attachments and stats against CP08 in APPROVED_SCOPE.md and record evidence."
     },
     {
@@ -2842,9 +2849,9 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.13.0_candidate",
-  "nextAction": "Verify candidate checks, deploy and verify all 41 public records and decodable images on both entry routes.",
-  "releaseEvidence": "QUICK_WIN_RELEASES.md",
-  "productionCommit": "da4f23489ff8418aed6dd28019cd4ec3bbd9c6c8",
+  "executionStatus": "v5.13.0_verified",
+  "nextAction": "Stop at v5.13.0. For future CP08 updates, compare any clearer replacement screens for captures 25 and 30 before changing their tentative titles. Otherwise resume S104 in the next bounded roadmap session.",
+  "releaseEvidence": "RELEASE_5_13.md",
+  "productionCommit": "e1b32ef38f963be8251f8206f71d3884d16a6df6",
   "branch": "codex/v5.13-loadouts"
 }
