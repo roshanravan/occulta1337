@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.8 - Offline file recovery
+
+Use Check offline files in the footer to count stored public files and restore missing ones while connected. The check reports current availability. Browser storage can change after the check.
+
 ## 5.13.7 - Gallery loading
 
 Hidden galleries now defer thumbnail requests until needed. The offline collection still includes all 41 public screenshots.
