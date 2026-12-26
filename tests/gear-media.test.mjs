@@ -5,7 +5,7 @@ test('each Gear item has a unique, local, offline asset with an audit record',()
   const {items}=JSON.parse(readFileSync('docs/development/GEAR_AUDIT.json','utf8'))
   const html=readFileSync('index.html','utf8')
   const sw=readFileSync('sw.js','utf8')
-  assert.equal(items.length,23)
+  assert.equal(items.length,24)
   assert.equal(new Set(items.map(i=>i.asset)).size,items.length)
   let total=0
   for(const item of items){

@@ -40,6 +40,6 @@ test('HQ and PC anchors unique, existing gear and game tools retained',()=>{
   for(const id of ['community','misfits-story','misfits-rules','misfits-members','misfits-hall','misfits-expressions','misfits-gallery','misfits-recruit','misfits-faq','pc-optimization-playbook','pc-optimization-guide','gear-evidence','gallery','loadouts','comms','doctrine','training'])assert.ok(ids.includes(id),id);
   for(const m of page.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(m[1]),m[1]);
   const section=page.slice(page.indexOf('id="gallery"'),page.indexOf('id="field-gallery"'));
-  assert.equal((section.match(/<img\b/g)||[]).length,24);
+  assert.equal((section.match(/<img\b/g)||[]).length,25);
   assert.match(page,/https:\/\/discord\.gg\/xRrCZU8Hd/);
 });

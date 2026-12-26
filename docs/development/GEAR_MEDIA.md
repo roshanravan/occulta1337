@@ -1,3 +1,7 @@
+## v5.13.1 / PC maintenance
+
+[TYPE S AD1 Plus 4-in-1 Electric Air Duster](https://typesauto.com/products/4-in-1-air-duster) added under Accessories. TYPE S lists SKU AC534563-1. The local illustration is original. Manufacturer photos remain linked only. The gallery now has 24 items, 23 illustrations and one public-domain controller reference. Earlier audits describe their original inventories.
+
 ## S84 audit integrated from e779954
 
 [Register](CP09_S84_PHOTOGRAPHY_REGISTER.json) and [handover](CP09_S84_PHOTOGRAPHY_HANDOVER.md). 22 items audited, 10 exact-model leads, 5 variant checks and 7 incomplete identities. No new permissions. Keep the existing photo and 22 labeled illustrations. Further licensing work deferred while independent tasks remain.

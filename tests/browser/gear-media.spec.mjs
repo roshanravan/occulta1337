@@ -6,9 +6,9 @@ test('Gear local media, layout, attribution and keyboard viewer',async({page})=>
   await page.goto('/occulta1337/?view=profile#rig',{waitUntil:'domcontentloaded'})
   await page.click('#rig a[href="#gallery"]')
   const cards=page.locator('#gallery .gear-card')
-  await expect(cards).toHaveCount(23)
+  await expect(cards).toHaveCount(24)
   const pictures=cards.locator('.gear-photo')
-  await expect(pictures).toHaveCount(23)
+  await expect(pictures).toHaveCount(24)
   await pictures.evaluateAll(images=>Promise.all(images.map(img=>{img.loading='eager';return img.decode()})))
   for(const card of await cards.all()){
     const name=await card.locator('h3').textContent()
@@ -28,7 +28,7 @@ test('Gear local media, layout, attribution and keyboard viewer',async({page})=>
     }
   }
   await page.setViewportSize({width:390,height:844})
-  for(const id of ['tower','xbox-one','pedal']){
+  for(const id of ['tower','xbox-one','pedal','ad1-plus']){
     const button=page.locator('#gear-'+id+' button')
     await button.press('Enter')
     await expect(page.locator('#gear-viewer')).toBeVisible()
@@ -58,8 +58,12 @@ test('offline Gear renders the complete local collection',async({page,context})=
   await context.setOffline(true)
   await page.goto(url.href)
   const images=page.locator('#gallery .gear-photo')
-  await expect(images).toHaveCount(23)
+  await expect(images).toHaveCount(24)
   await images.evaluateAll(nodes=>Promise.all(nodes.map(img=>{img.loading='eager';return img.decode()})))
+  await page.click('#gear-ad1-plus button')
+  await expect(page.locator('#gear-view-image')).toHaveAttribute('src',/ad1-plus[.]svg$/)
+  await page.locator('#gear-view-image').evaluate(img=>img.decode())
+  await page.keyboard.press('Escape')
   await page.click('#gear-xbox-one button')
   await expect(page.locator('#gear-caption')).toContainText('Evan-Amos')
   await page.locator('#gear-view-image').evaluate(img=>img.decode())

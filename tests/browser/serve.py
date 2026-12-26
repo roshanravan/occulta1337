@@ -29,14 +29,15 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path in ('/upgrade/sw.js', '/migration/previous.mjs', '/migration/candidate.mjs', '/migration/sw.js'):
             worker = Path('sw.js').read_text(encoding='utf8')
             if self.path == '/migration/previous.mjs' or (self.path == '/upgrade/sw.js' and Handler.previous):
-                worker = worker.replace("fetch(e.request,e.request.mode==='navigate'?{cache:'reload'}:undefined)", "fetch(e.request)")
-                worker = worker.split(",'./data/personal-loadouts.json'")[0] + "];self.addEventListener('install'" + worker.split("];self.addEventListener('install'")[1]
+                worker = worker.replace("'./assets/gear/ad1-plus.svg',", "")
                 if self.path == '/upgrade/sw.js':
-                    worker = worker.replace('occulta-hq-v5.13.0-r2', 'occulta-hq-v5.12.1')
+                    worker = worker.replace('occulta-hq-v5.13.1', 'occulta-hq-v5.13.0-r2')
                 else:
+                    worker = worker.replace("fetch(e.request,e.request.mode==='navigate'?{cache:'reload'}:undefined)", "fetch(e.request)")
+                    worker = worker.split(",'./data/personal-loadouts.json'")[0] + "];self.addEventListener('install'" + worker.split("];self.addEventListener('install'")[1]
                     worker = worker.replace("'./assets/loadout-gallery.mjs',", '')
                     worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
-                    worker = worker.replace('occulta-hq-v5.13.0-r2', 'occulta-hq-v5.9.0')
+                    worker = worker.replace('occulta-hq-v5.13.1', 'occulta-hq-v5.9.0')
                     worker = worker.replace("CORE.map(url=>new Request(new URL(url,self.location.href),{cache:'reload'}))", "CORE")
             if self.path.endswith('.mjs'):
                 worker = 'export function bindWorker(self){' + worker + '}'

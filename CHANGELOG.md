@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.13.1 - Gear
+
+Added the TYPE S AD1 Plus 4-in-1 Electric Air Duster with a local illustration, offline enlargement and a link to the manufacturer gallery.
+
 ## 5.13.0 - Personal Battlefield 6 loadouts
 
 The [loadout archive](https://roshanravan.omg.lol/occulta1337/?view=profile#loadouts) now opens with 8 class slots and 33 weapon screens photographed on December 20, 2026. Browse 41 cropped WebP images, save favorites on this device and compare two captures. Class filters include matching primary and sidearm variants. Select a thumbnail to enlarge it or expand its equipment and stats.

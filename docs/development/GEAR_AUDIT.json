@@ -161,6 +161,13 @@
       "asset": "assets/gear/hilt.svg",
       "source": "https://www.starwars.com/databank/count-dookus-lightsaber",
       "assessment": "Design background only. Replica maker and edition unknown."
+    },
+    {
+      "model": "TYPE S AD1 Plus 4-in-1 Electric Air Duster",
+      "previous": null,
+      "asset": "assets/gear/ad1-plus.svg",
+      "source": "https://typesauto.com/products/4-in-1-air-duster",
+      "assessment": "Owner confirmed AD1 Plus. Manufacturer SKU AC534563-1. Original illustration used because photo redistribution rights are unverified."
     }
   ]
 }
