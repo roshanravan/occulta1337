@@ -10,7 +10,8 @@ import { comms } from '../assets/comms-data.mjs'
 import { tips as fieldcraftTips, guides as fieldcraftGuides } from '../assets/fieldcraft-data.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const read = rel => readFileSync(path.join(ROOT, rel), 'utf8')
+export const normalizeLineEndings = text => String(text ?? '').replace(/\r\n?/g, '\n')
+const read = rel => normalizeLineEndings(readFileSync(path.join(ROOT, rel), 'utf8'))
 const readJson = rel => JSON.parse(read(rel))
 
 const stripTags = html => html
@@ -49,17 +50,17 @@ export function buildKnowledgeIndex() {
   const entries = []
   const add = entry => {
     entries.push({
-      id: entry.id,
-      domain: entry.domain,
-      title: entry.title,
-      summary: entry.summary,
-      content: entry.content,
-      keywords: [...new Set((entry.keywords || []).map(k => String(k).toLowerCase().trim()).filter(Boolean))],
-      sourceFile: entry.sourceFile,
-      anchor: entry.anchor || '',
-      view: entry.view || '',
+      id: normalizeLineEndings(entry.id),
+      domain: normalizeLineEndings(entry.domain),
+      title: normalizeLineEndings(entry.title),
+      summary: normalizeLineEndings(entry.summary),
+      content: normalizeLineEndings(entry.content),
+      keywords: [...new Set((entry.keywords || []).map(k => normalizeLineEndings(k).toLowerCase().trim()).filter(Boolean))],
+      sourceFile: normalizeLineEndings(entry.sourceFile),
+      anchor: normalizeLineEndings(entry.anchor || ''),
+      view: normalizeLineEndings(entry.view || ''),
       verified: entry.verified !== false,
-      caveat: entry.caveat || ''
+      caveat: normalizeLineEndings(entry.caveat || '')
     })
   }
 

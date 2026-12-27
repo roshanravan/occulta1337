@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { buildKnowledgeIndex } from '../tools/build_knowledge_index.mjs'
+import { buildKnowledgeIndex, normalizeLineEndings } from '../tools/build_knowledge_index.mjs'
 import { composeLocalAnswer, detectGatedTopic, searchKnowledge } from '../assets/concierge-rag.mjs'
 import {
   DEFAULT_CONCIERGE_CONFIG,
@@ -21,8 +21,14 @@ import {
 const diskIndex = JSON.parse(readFileSync('data/occulta-knowledge-index.json', 'utf8'))
 
 test('knowledge index matches deterministic generator and respects privacy/policy boundaries', () => {
+  const rawDisk = readFileSync('data/occulta-knowledge-index.json', 'utf8')
   const fresh = buildKnowledgeIndex()
+  const freshRepeat = buildKnowledgeIndex()
   assert.deepEqual(diskIndex, fresh)
+  assert.equal(JSON.stringify(fresh), JSON.stringify(freshRepeat))
+  assert.equal(normalizeLineEndings('a\r\nb\rc\n'), 'a\nb\nc\n')
+  assert.equal(rawDisk.includes('\\r'), false, 'generated JSON must not contain escaped CR characters')
+  assert.equal(rawDisk.includes('\r'), false, 'generated JSON file must use LF line endings')
   assert.equal(diskIndex.schemaVersion, 1)
   assert.equal(diskIndex.canonicalUrl, 'https://roshanravan.omg.lol/occulta1337/')
   assert.ok(diskIndex.entryCount >= 200, 'expected >= 200 grounded entries (173 slang + 20 maps + 10 fieldcraft + core)')
@@ -30,6 +36,7 @@ test('knowledge index matches deterministic generator and respects privacy/polic
   assert.doesNotMatch(rawJson, /OCCULTA1337_Private_Loadout_Extraction|loadout\.zip|discord_bot_token/i)
   for (const entry of diskIndex.entries) {
     assert.ok(entry.id && entry.domain && entry.title && entry.summary && entry.sourceFile, entry.id)
+    assert.equal(entry.content.includes('\r'), false, `CR leaked into ${entry.id}`)
   }
 })
 
