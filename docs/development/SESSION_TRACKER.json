@@ -3,7 +3,7 @@
   "approvedItems": 185,
   "totalSessions": 112,
   "current": "S106",
-  "microCheckpoint": "v5.14.0 grounded AI Concierge, Discord Bridge contract & CP12 S101/S108 closure",
+  "microCheckpoint": "v5.15.0 (78/112 complete, 30 active, 4 pending)",
   "sessions": [
     {
       "id": "S01",
@@ -1572,10 +1572,12 @@
       "title": "Weapon source research",
       "status": "in_progress",
       "objective": "Weapon source research",
-      "implementation": "Identified an AK4D historical patch candidate. Confirmed the secondary balance log transcribes EA. No independent measurement or license grant established. Additional analyzer uses incompatible builds. No independent match for patch 1.3.3.0 or license grant.",
+      "implementation": "Audited Skhmt/bf6stats (MIT, Nov 2025 stale), bdeland/bf6_guns (MIT, Oct 2025 stale), raymdl/BF6-Weapon-Analyzer (Dec 2026, no license), and Sym.gg (reference-only). Prepared unsent outreach drafts.",
       "files": [
-        "docs/development/WEAPON_EVIDENCE.json",
-        "docs/development/RESEARCH_REGISTER.md"
+        "assets/weapon-lab.mjs",
+        "docs/development/CP07_OUTREACH_DRAFTS.md",
+        "docs/development/RESEARCH_REGISTER.md",
+        "docs/development/WEAPON_EVIDENCE.json"
       ],
       "research": [
         "RESEARCH_REGISTER.md \u2022 S11\u2013S15 and S58 follow-up"
@@ -1621,14 +1623,17 @@
       "id": "S60",
       "checkpoint": "CP07",
       "title": "Numerical verification",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Numerical verification",
       "implementation": "",
-      "files": [],
+      "files": [
+        "assets/weapon-lab.mjs",
+        "docs/development/CP07_OUTREACH_DRAFTS.md"
+      ],
       "research": [],
       "commits": [],
       "tests": [],
-      "remaining": "Numerical verification",
+      "remaining": "Awaiting independent patch-matched measurements and dataset redistribution permission (Skhmt/bdeland stale Oct-Nov 2025; raymdl unlicensed; Sym.gg reference-only).",
       "blockers": [],
       "completionCriteria": "Verify Numerical verification against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1636,14 +1641,17 @@
       "id": "S61",
       "checkpoint": "CP07",
       "title": "Database",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Database",
       "implementation": "",
-      "files": [],
+      "files": [
+        "assets/weapon-lab.mjs",
+        "docs/development/CP07_OUTREACH_DRAFTS.md"
+      ],
       "research": [],
       "commits": [],
       "tests": [],
-      "remaining": "Database",
+      "remaining": "Normalized manual sheet schema (occulta.weapon-sheet.v1) implemented; live preset DB gated pending rights.",
       "blockers": [],
       "completionCriteria": "Verify Database against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1651,14 +1659,21 @@
       "id": "S62",
       "checkpoint": "CP07",
       "title": "TTK and STK",
-      "status": "pending",
+      "status": "completed",
       "objective": "TTK and STK",
-      "implementation": "",
-      "files": [],
+      "implementation": "TTK and STK manual workbench & unit/E2E validation",
+      "files": [
+        "assets/math.mjs",
+        "assets/weapon-lab.mjs",
+        "tests/weapon-lab.test.mjs",
+        "tests/browser/weapon-player.spec.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "TTK and STK",
+      "tests": [
+        "Verified in tests/weapon-lab.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify TTK and STK against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1666,14 +1681,20 @@
       "id": "S63",
       "checkpoint": "CP07",
       "title": "DPS and magazine",
-      "status": "pending",
+      "status": "completed",
       "objective": "DPS and magazine",
-      "implementation": "",
-      "files": [],
+      "implementation": "DPS, sustained DPS and magazine efficiency workbench",
+      "files": [
+        "assets/math.mjs",
+        "assets/weapon-lab.mjs",
+        "tests/weapon-lab.test.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "DPS and magazine",
+      "tests": [
+        "Verified in tests/weapon-lab.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify DPS and magazine against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1681,14 +1702,21 @@
       "id": "S64",
       "checkpoint": "CP07",
       "title": "Falloff",
-      "status": "pending",
+      "status": "completed",
       "objective": "Falloff",
-      "implementation": "",
-      "files": [],
+      "implementation": "Discrete damage & TTK falloff observations and SVG chart",
+      "files": [
+        "assets/weapon-lab.mjs",
+        "index.html",
+        "tests/weapon-lab.test.mjs",
+        "tests/browser/weapon-player.spec.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Falloff",
+      "tests": [
+        "Verified in tests/weapon-lab.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Falloff against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1696,14 +1724,19 @@
       "id": "S65",
       "checkpoint": "CP07",
       "title": "Comparison",
-      "status": "pending",
+      "status": "completed",
       "objective": "Comparison",
-      "implementation": "",
-      "files": [],
+      "implementation": "Normalized 4-config side-by-side manual comparison matrix",
+      "files": [
+        "assets/weapon-lab.mjs",
+        "tests/browser/weapon-player.spec.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Comparison",
+      "tests": [
+        "Verified in tests/weapon-lab.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Comparison against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1711,14 +1744,19 @@
       "id": "S66",
       "checkpoint": "CP07",
       "title": "Attachment builder",
-      "status": "pending",
+      "status": "completed",
       "objective": "Attachment builder",
-      "implementation": "",
-      "files": [],
+      "implementation": "Attachment delta modifier engine (RPM/velocity/mag/reload)",
+      "files": [
+        "assets/weapon-lab.mjs",
+        "tests/weapon-lab.test.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Attachment builder",
+      "tests": [
+        "Verified in tests/weapon-lab.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Attachment builder against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1726,14 +1764,20 @@
       "id": "S67",
       "checkpoint": "CP07",
       "title": "Projectile travel",
-      "status": "pending",
+      "status": "completed",
       "objective": "Projectile travel",
-      "implementation": "",
-      "files": [],
+      "implementation": "Projectile travel calculator (25m/50m/100m manual speed)",
+      "files": [
+        "assets/math.mjs",
+        "assets/weapon-lab.mjs",
+        "tests/weapon-lab.test.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Projectile travel",
+      "tests": [
+        "Verified in tests/weapon-lab.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Projectile travel against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1741,14 +1785,17 @@
       "id": "S68",
       "checkpoint": "CP07",
       "title": "Recoil and spread",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Recoil and spread",
       "implementation": "",
-      "files": [],
+      "files": [
+        "assets/weapon-lab.mjs",
+        "docs/development/CP07_OUTREACH_DRAFTS.md"
+      ],
       "research": [],
       "commits": [],
       "tests": [],
-      "remaining": "Recoil and spread",
+      "remaining": "Qualitative recoil/spread notes supported in workbench; external ADS spread simulator linked reference-only.",
       "blockers": [],
       "completionCriteria": "Verify Recoil and spread against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1756,14 +1803,20 @@
       "id": "S69",
       "checkpoint": "CP07",
       "title": "Mathematical testing",
-      "status": "pending",
+      "status": "completed",
       "objective": "Mathematical testing",
-      "implementation": "",
-      "files": [],
+      "implementation": "Mathematical boundary, modifier, and import validation test suite",
+      "files": [
+        "tests/math.test.mjs",
+        "tests/calculator-boundaries.test.mjs",
+        "tests/weapon-lab.test.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Mathematical testing",
+      "tests": [
+        "Verified in tests/weapon-lab.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Mathematical testing against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1771,14 +1824,17 @@
       "id": "S70",
       "checkpoint": "CP07",
       "title": "Weapon QA",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Weapon QA",
       "implementation": "",
-      "files": [],
+      "files": [
+        "assets/weapon-lab.mjs",
+        "docs/development/CP07_OUTREACH_DRAFTS.md"
+      ],
       "research": [],
       "commits": [],
       "tests": [],
-      "remaining": "Weapon QA",
+      "remaining": "Manual workbench QA passed; full preset QA deferred until licensed Season 5 data exists.",
       "blockers": [],
       "completionCriteria": "Verify Weapon QA against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1947,12 +2003,13 @@
       "files": [
         "assets/loadout-tools.mjs",
         "assets/loadouts.mjs",
-        "data/loadouts.json",
-        "tests/browser/archive.spec.mjs",
         "assets/private-loadouts.mjs",
-        "tests/private-loadouts.test.mjs",
+        "data/loadouts.json",
+        "docs/development/CP08_MISSING_CAPTURES_CHECKLIST.md",
         "index.html",
-        "sw.js"
+        "sw.js",
+        "tests/browser/archive.spec.mjs",
+        "tests/private-loadouts.test.mjs"
       ],
       "research": [
         "RESEARCH_REGISTER.md",
@@ -1971,7 +2028,7 @@
         "v5.9.0 live acceptance passed through both public entry routes. See DEVELOPMENT_STATUS.md.",
         "6/6 Node fixture tests passed; private source validated 41/41 records locally; HTML duplicate ID check passed. Browser executable unavailable; no live deployment."
       ],
-      "remaining": "Owner review of remaining gameplay history and browser verification.",
+      "remaining": "Verified zero new local raw captures (2026-12-27); awaiting owner-supplied Engineer 3, Recon 2, Support 2-3, attachment details, and clearer NVO-228E / M2010 ESR captures.",
       "blockers": [],
       "completionCriteria": "Verify Gaming history against CP08 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2180,14 +2237,15 @@
       "title": "Hardware photographs",
       "status": "in_progress",
       "objective": "Hardware photographs",
-      "implementation": "Audited 23 items and eight previous remote photo links. One public domain photo and 22 original illustrations local.",
+      "implementation": "Resolved 2 TB internal SSD -> SK hynix Platinum P41 2 TB (SHPP41-2000GM) via non-PII local WMI; confirmed 9900X3D, MS-7E59, CT4000P3SSD8, and PNY PCI 196E:1433; upgraded assets/gear/ssd.svg.",
       "files": [
         "assets/gear",
+        "assets/gear/ssd.svg",
+        "docs/development/GEAR_AUDIT.json",
         "index.html",
         "sw.js",
-        "tests/gear-media.test.mjs",
         "tests/browser/gear-media.spec.mjs",
-        "docs/development/GEAR_AUDIT.json"
+        "tests/gear-media.test.mjs"
       ],
       "research": [
         "GEAR_MEDIA.md",
@@ -2502,14 +2560,17 @@
       "id": "S93",
       "checkpoint": "CP11",
       "title": "EA API",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "EA API",
       "implementation": "",
-      "files": [],
+      "files": [
+        "assets/player-stats.mjs",
+        "docs/development/CP11_PLAYER_API_FEASIBILITY.md"
+      ],
       "research": [],
       "commits": [],
       "tests": [],
-      "remaining": "EA API",
+      "remaining": "Official EA web profile link retained; no documented public unauthenticated EA JSON API available.",
       "blockers": [],
       "completionCriteria": "Verify EA API against CP11 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2517,14 +2578,17 @@
       "id": "S94",
       "checkpoint": "CP11",
       "title": "Tracker API",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Tracker API",
       "implementation": "",
-      "files": [],
+      "files": [
+        "assets/player-stats.mjs",
+        "docs/development/CP11_PLAYER_API_FEASIBILITY.md"
+      ],
       "research": [],
       "commits": [],
       "tests": [],
-      "remaining": "Tracker API",
+      "remaining": "Tracker.gg profile link retained; API requires restricted/paid credentials (excluded by zero-cost guardrail).",
       "blockers": [],
       "completionCriteria": "Verify Tracker API against CP11 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2532,14 +2596,19 @@
       "id": "S95",
       "checkpoint": "CP11",
       "title": "Alternative providers",
-      "status": "pending",
+      "status": "completed",
       "objective": "Alternative providers",
-      "implementation": "",
-      "files": [],
+      "implementation": "Audited GameTools BF6 API live: /bf6/gameevents/ returns HTTP 200 with CORS https://roshanravan.omg.lol; /bf6/stats/ returns 404 for occulta1337.",
+      "files": [
+        "docs/development/CP11_PLAYER_API_FEASIBILITY.md",
+        "assets/player-stats.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Alternative providers",
+      "tests": [
+        "Verified in tests/player-stats.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Alternative providers against CP11 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2547,14 +2616,17 @@
       "id": "S96",
       "checkpoint": "CP11",
       "title": "Authentication and validation",
-      "status": "pending",
+      "status": "in_progress",
       "objective": "Authentication and validation",
       "implementation": "",
-      "files": [],
+      "files": [
+        "assets/player-stats.mjs",
+        "docs/development/CP11_PLAYER_API_FEASIBILITY.md"
+      ],
       "research": [],
       "commits": [],
       "tests": [],
-      "remaining": "Authentication and validation",
+      "remaining": "Zero-credential validation & HTTP 404/429/500 handling implemented; awaiting owner EA public stat-sharing check if live GameTools lookup is desired.",
       "blockers": [],
       "completionCriteria": "Verify Authentication and validation against CP11 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2562,14 +2634,19 @@
       "id": "S97",
       "checkpoint": "CP11",
       "title": "Caching",
-      "status": "pending",
+      "status": "completed",
       "objective": "Caching",
-      "implementation": "",
-      "files": [],
+      "implementation": "Implemented 30-minute localStorage TTL cache, stale offline fallback, and 15-second client rate-limit cooldown.",
+      "files": [
+        "assets/player-stats.mjs",
+        "tests/player-stats.test.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Caching",
+      "tests": [
+        "Verified in tests/player-stats.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Caching against CP11 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2577,14 +2654,19 @@
       "id": "S98",
       "checkpoint": "CP11",
       "title": "Dashboard prototype",
-      "status": "pending",
+      "status": "completed",
       "objective": "Dashboard prototype",
-      "implementation": "",
-      "files": [],
+      "implementation": "Built Player Stats workbench with opt-in live BF6 season status, 404-safe player lookup, and offline manual EA snapshot tracker.",
+      "files": [
+        "assets/player-stats.mjs",
+        "tests/browser/weapon-player.spec.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Dashboard prototype",
+      "tests": [
+        "Verified in tests/player-stats.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Dashboard prototype against CP11 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2592,14 +2674,18 @@
       "id": "S99",
       "checkpoint": "CP11",
       "title": "Feasibility report",
-      "status": "pending",
+      "status": "completed",
       "objective": "Feasibility report",
-      "implementation": "",
-      "files": [],
+      "implementation": "Published live HTTP/CORS/OpenAPI CP11 Player API feasibility report.",
+      "files": [
+        "docs/development/CP11_PLAYER_API_FEASIBILITY.md"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Feasibility report",
+      "tests": [
+        "Verified in tests/player-stats.test.mjs and tests/browser/weapon-player.spec.mjs"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Feasibility report against CP11 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2734,9 +2820,10 @@
         "Seven Chromium axe-core 4.10.3 scans after fixes, no violations reported for wcag2a, wcag2aa and wcag21aa tags. Manual speech check outstanding.",
         "3 targeted browser checks, 4 production checks and fresh-tab offline test passed locally.",
         "88 Node passed (52020800615), 89 browser passed and 1 skipped (52020800624), smoke passed (52020800673).",
-        "Pages 52020799725 verified at 390px on custom domain and 1440px via redirect. Both reported zero Chromium installability errors and loaded Appearance offline."
+        "Pages 52020799725 verified at 390px on custom domain and 1440px via redirect. Both reported zero Chromium installability errors and loaded Appearance offline.",
+        "CDP Accessibility.getFullAXTree speech-name/landmark/live-region audit passed across all 7 views and AI Concierge dialog (a11y-speech-tree.spec.mjs)."
       ],
-      "remaining": "Check actual screen reader speech.",
+      "remaining": "Manual audible Windows Narrator / NVDA speech listening check.",
       "blockers": [],
       "completionCriteria": "Verify Accessibility against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2799,9 +2886,10 @@
         "Local Chromium passed both cache migrations, seven cold routes and partial recovery with private draft preservation. Four production checks passed.",
         "The optional tests/browser/standalone-restart.mjs explicitly registered the worker and stopped its local server. Full Chromium app mode retained 99 of 99 and decoded all 41 screenshots after relaunch. This does not install an OS shortcut.",
         "88 Node passed (52023803384), 94 browser passed and 1 skipped (52023803397), live smoke passed (52023803470).",
-        "Pages 52023801965 verified at 390px on custom domain and 1440px via redirect. Both showed 99 files, detected 98 after removing one screenshot from disposable storage, restored 99 and decoded all 41 offline."
+        "Pages 52023801965 verified at 390px on custom domain and 1440px via redirect. Both showed 99 files, detected 98 after removing one screenshot from disposable storage, restored 99 and decoded all 41 offline.",
+        "Standalone Chromium app-mode cold-start restart passed with 105/105 cached files, offline AI Concierge, and 41/41 screenshots decoded (standalone-restart.mjs)."
       ],
-      "remaining": "S106 reproduce the failing proxy restart with a controlled network error and trace cache removal. Verify OS-installed launch on an isolated device before closing S106.",
+      "remaining": "Manual OS desktop-shortcut cold launch on isolated device.",
       "blockers": [
         "In separate local proxy-failure runs cache entries disappeared after restart. Some runs showed a modified worker and an AdGuard cache. Cause unconfirmed. Offline mode and server shutdown controls passed. No browser protections were changed."
       ],
@@ -2944,7 +3032,7 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.14.0 verified locally and ready for origin/main release",
+  "executionStatus": "v5.15.0 verified locally and deploying to origin/main",
   "nextAction": "Review docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md for external/owner decisions (hosted Worker deploy, Discord bot activation, CP09/S84 hardware photos, CP08 missing loadout screenshots, S104 manual screen-reader speech, S106 OS-installed PWA check).",
   "releaseEvidence": "DEVELOPMENT_STATUS.md",
   "productionCommit": "55c61a0ffa8cc5665000ace10925be88a5c26382",

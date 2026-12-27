@@ -1,3 +1,7 @@
+## v5.15.0 — CP07 Manual Workbench, CP11 Player Stats Architecture, CP08/CP09/CP12 Progress
+
+Baseline progress: **78 complete (69.64%)**, 30 active, 4 pending (185 approved requirements / 112 sessions / 12 checkpoints preserved; CP13 AI & Discord tracked separately). Remaining unclosed sessions are gated strictly on owner-supplied media/captures (`S76/S77`, `S83/S84`), third-party dataset licensing/patch verification (`S58–S61/S68/S70`), EA public stat-sharing/provider indexing (`S93/S94/S96`), BF6 runtime validation (`CP03`/`CP06`), member consent (`CP10`), manual audible screen-reader/OS-shortcut checks (`S104/S106`), and final `v6` acceptance (`S110–S112`).
+
 ## v5.14.0 — CP12 S101/S108 + CP13 offline-first AI Concierge & Discord Bridge contract
 
 Baseline progress: **67 complete (59.82%)**, 23 active, 22 pending (185 approved requirements / 112 sessions / 12 checkpoints preserved). Separately tracked CP13 AI & Discord extension now delivers grounded local knowledge indexing (`AI-03`), the offline-capable OCCULTA AI Concierge widget (`AI-04`), and the disabled-by-default Discord Bridge contract & Worker stub (`AI-02`/`AI-05` foundation). Hosted Worker deployment, bot registration, and external blockers are queued for owner sign-off in `docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md`.

@@ -1,5 +1,14 @@
 # Changelog
 
+## 5.15.0 - CP07 Weapon Lab workbench, CP11 GameTools player stats & CP09/CP12 upgrades
+
+- **CI determinism fix (`6501238`):** Normalized CRLF/LF line endings in `tools/build_knowledge_index.mjs` with cross-platform regression tests, turning GitHub Actions `Quality checks` green (94/94 → expanded to 103/103).
+- **CP07 Weapon Intelligence Lab (`assets/weapon-lab.mjs`):** Added normalized multi-weapon manual comparison workbench (up to 4 configs), attachment modifier deltas (RPM/velocity/mag/reload), sustained DPS, projectile travel times, accessible SVG TTK chart, custom JSON sheet export/import, and a live 4-source licensing/patch audit table (`Skhmt/bf6stats`, `bdeland/bf6_guns`, `raymdl/BF6-Weapon-Analyzer`, `Sym.gg`). Prepared unsent outreach drafts in `docs/development/CP07_OUTREACH_DRAFTS.md`. Unverified presets remain strictly gated.
+- **CP11 Player Statistics (`assets/player-stats.mjs`):** Documented live GameTools BF6 API feasibility (`docs/development/CP11_PLAYER_API_FEASIBILITY.md`), integrated zero-auth opt-in live BF6 Season status (`GET /bf6/gameevents/`, CORS verified for `roshanravan.omg.lol`), added opt-in `GET /bf6/stats/` lookup with explicit `idle/loading/ready/stale/unavailable/offline` states and 30m TTL cache + cooldown (handling HTTP 404 honestly without fabricating metrics), and built an offline manual EA season snapshot tracker.
+- **CP08 Loadouts & CP09 Hardware:** Confirmed non-PII local PC hardware models on the owner's PowerSpec G913 (`SK hynix Platinum P41 2 TB / SHPP41-2000GM`, `AMD Ryzen 9 9900X3D`, `MSI MAG X870E TOMAHAWK WIFI MS-7E59`, `Crucial P3 4 TB CT4000P3SSD8`, `PNY RTX 5080 PCI 196E:1433`), upgraded `assets/gear/ssd.svg` to an M.2 2280 NVMe schematic, and added the exact CP08 missing-captures checklist (`#loadout-missing-checklist` & `docs/development/CP08_MISSING_CAPTURES_CHECKLIST.md`).
+- **CP12 Accessibility & Standalone PWA:** Added CDP Accessibility Tree speech-name/landmark/live-region audit (`tests/browser/a11y-speech-tree.spec.mjs`) and upgraded `tests/browser/standalone-restart.mjs` to auto-resolve local Chromium, clean temp profiles, and verify offline AI Concierge operation after cold app-mode restart.
+- **Offline cache:** Upgraded service worker cache namespace to `occulta-hq-v5.15.0` (105 core assets) while retiring older `occulta-hq-*` caches and preserving all local user data.
+
 ## 5.14.0 - Grounded AI Concierge, Discord Bridge contract & UX/a11y polish
 
 - **OCCULTA AI Concierge (offline-first):** Added a dark tactical-orange floating assistant drawer (`assets/concierge-widget.mjs`) backed by a build-time grounded knowledge index (`data/occulta-knowledge-index.json`, 221 repo entries via `tools/build_knowledge_index.mjs`) and pure retrieval/guardrail engine (`assets/concierge-rag.mjs`).

@@ -1,3 +1,7 @@
+## v5.15.0 — CP07 Workbench, CP11 GameTools Architecture, CP08/CP09/CP12 Advances
+
+Shipped `v5.15.0` (`occulta-hq-v5.15.0`, 105 cached public files) after repairing the `52067543361` CRLF CI failure (`6501238`). Baseline progress: **78 complete (69.64%)**, 30 active, 4 pending (185 items / 112 sessions / 12 checkpoints preserved; CP13 tracked separately).
+
 ## v5.14.0 — Grounded AI Concierge, UX/a11y polish & CP12 S101/S108 closure
 
 Shipped `v5.14.0` (`occulta-hq-v5.14.0`) with 94 Node and 96 Playwright browser checks passing (1 opt-in smoke skipped). Baseline progress: **67 complete (59.82%)**, 23 active, 22 pending (`S101` and `S108` completed; `S104` manual screen-reader speech, `S106` OS-installed shortcut, and external blockers remain open). CP13 AI & Discord extension tracked separately (`AI-03` & `AI-04` offline-first implemented; Discord bridge disabled by default pending review in `docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md`).

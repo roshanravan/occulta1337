@@ -1,40 +1,40 @@
 {
-  "checked": "2026-12-20",
+  "checked": "2026-12-27",
   "items": [
     {
       "model": "PowerSpec G913",
       "previous": "https://adimages.microcenter.com/images_specs_pc_g913.png",
       "asset": "assets/gear/tower.svg",
       "source": "https://powerspec.com/product/700439",
-      "assessment": "Micro Center image returned 403. Manufacturer identifies the G913. No reuse grant verified."
+      "assessment": "Micro Center image returned 403. Confirmed MicroElectronics G913 + AMD Ryzen 9 9900X3D via local WMI (no serials). No photo reuse grant verified."
     },
     {
       "model": "PNY GeForce RTX 5080",
       "previous": "https://api.pcmix.com/uploads/pny-geforce-rtx-5080-triple-fan-16gb-gddr7-reflex-2-rtx-ai-dlss4-vcg508016tfxpb1.webp",
       "asset": "assets/gear/gpu.svg",
       "source": "https://www.pny.com/geforce-rtx-5080-models",
-      "assessment": "PCMix image showed a particular triple-fan retail variant. Exact board SKU unconfirmed."
+      "assessment": "Confirmed NVIDIA RTX 5080 with PNY PCI subsystem 196E:1433 via local WMI (no serials). Exact retail shroud/RGB SKU awaits visual confirmation; no photo reuse grant."
     },
     {
       "model": "MSI MAG X870E TOMAHAWK WIFI",
       "previous": "https://storage-asset.msi.com/global/picture/image/feature/mb/X870/mag-x870e-tomahawk-wifi/msi-x870e-tomahawk-wifi-with-msi-components.png",
       "asset": "assets/gear/board.svg",
       "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-WIFI/Specification",
-      "assessment": "MSI image included a whole component bundle. No standalone reproduction grant verified."
+      "assessment": "Confirmed MAG X870E TOMAHAWK WIFI (MS-7E59) via local WMI. MSI image included a whole component bundle; no standalone reproduction grant verified."
     },
     {
-      "model": "2 TB internal SSD",
+      "model": "SK hynix Platinum P41 2 TB (SHPP41-2000GM)",
       "previous": "category icon",
       "asset": "assets/gear/ssd.svg",
-      "source": null,
-      "assessment": "Capacity known. Model, vendor and form factor unconfirmed."
+      "source": "https://ssd.skhynix.com/platinum_p41/",
+      "assessment": "Resolved from 2 TB internal SSD via local Win32_DiskDrive (SHPP41-2000GM, no serials). Upgraded to M.2 2280 NVMe illustration; no third-party photo reuse grant."
     },
     {
       "model": "Crucial P3 4 TB",
       "previous": "category icon",
       "asset": "assets/gear/p3.svg",
       "source": "https://www.scan.co.uk/products/4tb-crucial-p3-m2-22x80-pcie-30-x4-nvme-ssd-3d-nand-3500mb-s-read-3000mb-s-write",
-      "assessment": "Retailer CT4000P3SSD8 reference only. No photo reuse grant verified."
+      "assessment": "Confirmed exact model CT4000P3SSD8 via local Win32_DiskDrive (no serials). No photo reuse grant verified."
     },
     {
       "model": "SABRENT Rocket Q 8 TB",
