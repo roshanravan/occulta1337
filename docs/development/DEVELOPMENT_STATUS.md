@@ -1,3 +1,11 @@
+## v5.14.0 — Grounded AI Concierge, Discord Bridge contract, UX/a11y polish & Windows runner hardening
+
+Released directly on `main` (2026-12-27). Baseline progress: **67 of 112 complete (59.82%)**, 23 active, 22 pending across all 185 approved items and 12 checkpoints (`S101` UI consistency and `S108` full regression verified). CP13 AI & Discord extension tracked separately (`AI-03` local knowledge retrieval and `AI-04` offline-first website concierge implemented; `AI-02`/`AI-05`/`AI-06`/`AI-07` contract & disabled-by-default Worker stub ready pending owner review in `docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md`).
+
+- **Automated verification:** 94/94 Node tests passed (`node --test tests/*.test.mjs`); 96/96 executed Playwright Chromium tests passed (1 opt-in live smoke skipped, 0 failed) via hardened `python tests/browser/run_local.py`.
+- **Cache migration:** Unique `occulta-hq-v5.14.0` namespace verified for both synthetic `v5.9.0 → v5.14.0` and native persistent Chromium `v5.13.8 → v5.14.0` upgrades without losing localStorage data or unrelated caches.
+- **Guardrails intact:** Zero private files/PII committed, zero fabricated weapon stats, zero unlicensed stock hardware photos, zero secrets/tokens, `GTFO` preserved, canonical URL `https://roshanravan.omg.lol/occulta1337/`.
+
 ## CP12 S106 offline recovery v5.13.8
 
 Added offline inventory and restoration in the footer. 65 complete (58.04%), 23 active, 24 pending. Next on codex/s104-accessibility. S106 reproduce the failing proxy restart with a controlled network error and trace cache removal. Verify OS-installed launch on an isolated device before closing S106.

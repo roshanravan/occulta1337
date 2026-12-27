@@ -1,0 +1,17 @@
+# Copy to an untracked local wrangler.toml only after owner approval.
+# NEVER commit secrets, tokens, or live webhook URLs.
+name = "occulta1337-concierge-bridge"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+DISCORD_BRIDGE_ENABLED = "false"
+ALLOWED_ORIGIN = "https://roshanravan.omg.lol"
+# Comma-separated numeric Discord channel snowflakes (17-22 digits)
+ALLOWED_CHANNEL_IDS = ""
+
+# Set encrypted secrets via Wrangler CLI (never in this file):
+#   wrangler secret put DISCORD_PUBLIC_KEY
+#   wrangler secret put DISCORD_WEBHOOK_URL
+#   wrangler secret put BRIDGE_OWNER_TOKEN
+#   wrangler secret put TURNSTILE_SECRET_KEY

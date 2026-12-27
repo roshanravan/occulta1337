@@ -3,7 +3,7 @@
   "approvedItems": 185,
   "totalSessions": 112,
   "current": "S106",
-  "microCheckpoint": "CP12 S106 offline inventory and repair",
+  "microCheckpoint": "v5.14.0 grounded AI Concierge, Discord Bridge contract & CP12 S101/S108 closure",
   "sessions": [
     {
       "id": "S01",
@@ -276,7 +276,7 @@
         "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up",
+        "RESEARCH_REGISTER.md \u2022 S11\u2013S15 and S58 follow-up",
         "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
@@ -307,7 +307,7 @@
         "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up",
+        "RESEARCH_REGISTER.md \u2022 S11\u2013S15 and S58 follow-up",
         "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
@@ -338,7 +338,7 @@
         "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up",
+        "RESEARCH_REGISTER.md \u2022 S11\u2013S15 and S58 follow-up",
         "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
@@ -393,7 +393,7 @@
         "docs/development/CHATGPT_CP03_HANDOVER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up",
+        "RESEARCH_REGISTER.md \u2022 S11\u2013S15 and S58 follow-up",
         "docs/development/CP03_EVIDENCE_2026-12-21.json"
       ],
       "commits": [
@@ -474,7 +474,7 @@
       "tests": [
         "CP03 evidence integrity: 6/6 targeted Node tests passed; no live game or browser verification."
       ],
-      "remaining": "Expand coverage to quality-controlled 200–300 useful distinct tips, without padding.",
+      "remaining": "Expand coverage to quality-controlled 200\u2013300 useful distinct tips, without padding.",
       "blockers": [
         "Candidate list not production-ready."
       ],
@@ -553,7 +553,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -584,7 +584,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -615,7 +615,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -646,7 +646,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -677,7 +677,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -708,7 +708,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -739,7 +739,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -770,7 +770,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -801,7 +801,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -832,7 +832,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -863,7 +863,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -894,7 +894,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -925,7 +925,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -956,7 +956,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -987,7 +987,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -1018,7 +1018,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -1049,7 +1049,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -1080,7 +1080,7 @@
         "tests/fieldcraft.test.mjs"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • December 20"
+        "RESEARCH_REGISTER.md \u2022 December 20"
       ],
       "commits": [
         "77ec5d6",
@@ -1578,7 +1578,7 @@
         "docs/development/RESEARCH_REGISTER.md"
       ],
       "research": [
-        "RESEARCH_REGISTER.md • S11–S15 and S58 follow-up"
+        "RESEARCH_REGISTER.md \u2022 S11\u2013S15 and S58 follow-up"
       ],
       "commits": [
         "b7cb32e",
@@ -2632,14 +2632,21 @@
       "id": "S101",
       "checkpoint": "CP12",
       "title": "UI consistency",
-      "status": "pending",
+      "status": "completed",
       "objective": "UI consistency",
-      "implementation": "",
-      "files": [],
+      "implementation": "Audited UI consistency across home, six focused views, six themes, reading high-contrast mode, modal focus trapping (#gear-viewer and #occulta-ai-drawer), PWA update toast, and 320px-3440px responsive grids.",
+      "files": [
+        "index.html",
+        "assets/concierge-widget.mjs",
+        "tests/browser/viewport-audit.spec.mjs",
+        "tests/browser/concierge.spec.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "UI consistency",
+      "tests": [
+        "96/96 executed Playwright Chromium tests passed (1 opt-in live smoke skipped, 0 failed) including 320px-3440px viewport audit and 6-theme contrast checks."
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify UI consistency against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2830,14 +2837,23 @@
       "id": "S108",
       "checkpoint": "CP12",
       "title": "Regression",
-      "status": "pending",
+      "status": "completed",
       "objective": "Regression",
-      "implementation": "",
-      "files": [],
+      "implementation": "Hardened Windows Playwright runner teardown (tests/browser/serve.py, tests/browser/run_local.py) and passed full automated Node + Playwright Chromium regression suites including native v5.13.8 -> v5.14.0 and v5.9.0 -> v5.14.0 cache migrations.",
+      "files": [
+        "tests/browser/serve.py",
+        "tests/browser/run_local.py",
+        "tests/concierge.test.mjs",
+        "tests/browser/concierge.spec.mjs",
+        "tests/browser/integration.spec.mjs"
+      ],
       "research": [],
       "commits": [],
-      "tests": [],
-      "remaining": "Regression",
+      "tests": [
+        "94/94 Node tests passed (node --test tests/*.test.mjs)",
+        "96/96 executed Playwright Chromium tests passed (1 opt-in live smoke skipped, 0 failed)"
+      ],
+      "remaining": "",
       "blockers": [],
       "completionCriteria": "Verify Regression against CP12 in APPROVED_SCOPE.md and record evidence."
     },
@@ -2928,9 +2944,57 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.13.8 live, standalone verification in progress",
-  "nextAction": "S106 reproduce the failing proxy restart with a controlled network error and trace cache removal. Verify OS-installed launch on an isolated device before closing S106.",
+  "executionStatus": "v5.14.0 verified locally and ready for origin/main release",
+  "nextAction": "Review docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md for external/owner decisions (hosted Worker deploy, Discord bot activation, CP09/S84 hardware photos, CP08 missing loadout screenshots, S104 manual screen-reader speech, S106 OS-installed PWA check).",
   "releaseEvidence": "DEVELOPMENT_STATUS.md",
   "productionCommit": "55c61a0ffa8cc5665000ace10925be88a5c26382",
-  "branch": "codex/s104-accessibility"
+  "branch": "main",
+  "cp13Extension": {
+    "status": "offline_concierge_and_bridge_contract_ready",
+    "note": "Tracked separately from the 185-item / 112-session CP01-CP12 baseline.",
+    "sessions": [
+      {
+        "id": "AI-01",
+        "title": "Read-only R&D and architecture comparison",
+        "status": "completed",
+        "evidence": "docs/discord-bridge.md, docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md"
+      },
+      {
+        "id": "AI-02",
+        "title": "Secure shared AI service & Worker stub",
+        "status": "in_progress",
+        "evidence": "assets/concierge-adapter.mjs, tools/discord-bridge/worker.mjs (disabled by default, zero secrets)"
+      },
+      {
+        "id": "AI-03",
+        "title": "Website knowledge retrieval",
+        "status": "completed",
+        "evidence": "tools/build_knowledge_index.mjs, data/occulta-knowledge-index.json (221 entries), assets/concierge-rag.mjs"
+      },
+      {
+        "id": "AI-04",
+        "title": "Website assistant widget",
+        "status": "completed",
+        "evidence": "assets/concierge-widget.mjs, tests/browser/concierge.spec.mjs"
+      },
+      {
+        "id": "AI-05",
+        "title": "Discord companion",
+        "status": "in_progress",
+        "evidence": "docs/discord-bridge.md, tools/discord-bridge/schema.json, worker.mjs stub (disabled pending owner sign-off)"
+      },
+      {
+        "id": "AI-06",
+        "title": "Protected website-to-Discord control center",
+        "status": "pending",
+        "evidence": "Deferred pending owner approval in docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md"
+      },
+      {
+        "id": "AI-07",
+        "title": "Safety, privacy, cost and production-readiness audit",
+        "status": "pending",
+        "evidence": "Required before enabling live Worker or Discord bot"
+      }
+    ]
+  }
 }

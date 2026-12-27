@@ -1,3 +1,7 @@
+## v5.14.0 — Grounded AI Concierge, UX/a11y polish & CP12 S101/S108 closure
+
+Shipped `v5.14.0` (`occulta-hq-v5.14.0`) with 94 Node and 96 Playwright browser checks passing (1 opt-in smoke skipped). Baseline progress: **67 complete (59.82%)**, 23 active, 22 pending (`S101` and `S108` completed; `S104` manual screen-reader speech, `S106` OS-installed shortcut, and external blockers remain open). CP13 AI & Discord extension tracked separately (`AI-03` & `AI-04` offline-first implemented; Discord bridge disabled by default pending review in `docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md`).
+
 ## CP12 S106 offline recovery v5.13.8
 
 Added offline inventory and restoration in the footer. 65 complete (58.04%), 23 active, 24 pending. Next on codex/s104-accessibility. S106 reproduce the failing proxy restart with a controlled network error and trace cache removal. Verify OS-installed launch on an isolated device before closing S106.

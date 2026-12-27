@@ -1,9 +1,48 @@
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import urlsplit
+import os
 from pathlib import Path
+import signal
+import sys
+from urllib.parse import urlsplit
+
+BENIGN_SOCKET_ERRORS = (ConnectionResetError, ConnectionAbortedError, BrokenPipeError)
+QUIET = os.environ.get('OCCULTA_SERVE_QUIET') == '1'
+
+
+class QuietThreadingHTTPServer(ThreadingHTTPServer):
+    daemon_threads = True
+    allow_reuse_address = True
+    request_queue_size = 128
+
+    def handle_error(self, request, client_address):
+        _, exc, _ = sys.exc_info()
+        if isinstance(exc, BENIGN_SOCKET_ERRORS):
+            return
+        if isinstance(exc, OSError) and getattr(exc, 'winerror', None) in (10053, 10054):
+            return
+        super().handle_error(request, client_address)
+
+
 class Handler(SimpleHTTPRequestHandler):
     previous = True
     protocol_version = 'HTTP/1.1'
+
+    def log_message(self, format, *args):
+        if QUIET:
+            return
+        super().log_message(format, *args)
+
+    def handle_one_request(self):
+        try:
+            super().handle_one_request()
+        except BENIGN_SOCKET_ERRORS:
+            self.close_connection = True
+        except OSError as exc:
+            if getattr(exc, 'winerror', None) in (10053, 10054):
+                self.close_connection = True
+            else:
+                raise
+
     def do_GET(self):
         # Local-only upgrade fixture. Keep published worker and release ID intact.
         if self.path == '/upgrade/?old':
@@ -30,14 +69,28 @@ class Handler(SimpleHTTPRequestHandler):
             worker = Path('sw.js').read_text(encoding='utf8')
             if self.path == '/migration/previous.mjs' or (self.path == '/upgrade/sw.js' and Handler.previous):
                 if self.path == '/upgrade/sw.js':
-                    worker = worker.replace('occulta-hq-v5.13.8', 'occulta-hq-v5.13.7')
+                    worker = worker.replace('occulta-hq-v5.14.0', 'occulta-hq-v5.13.8')
+                    for new_entry in (
+                        ",'./data/occulta-knowledge-index.json'",
+                        ",'./assets/concierge-rag.mjs'",
+                        ",'./assets/concierge-adapter.mjs'",
+                        ",'./assets/concierge-widget.mjs'",
+                    ):
+                        worker = worker.replace(new_entry, '')
                 else:
                     worker = worker.replace("'./assets/gear/ad1-plus.svg',", "")
                     worker = worker.replace("fetch(e.request,e.request.mode==='navigate'?{cache:'reload'}:undefined)", "fetch(e.request)")
                     worker = worker.split(",'./data/personal-loadouts.json'")[0] + "];self.addEventListener('install'" + worker.split("];self.addEventListener('install'")[1]
                     worker = worker.replace("'./assets/loadout-gallery.mjs',", '')
                     worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
-                    worker = worker.replace('occulta-hq-v5.13.8', 'occulta-hq-v5.9.0')
+                    for new_entry in (
+                        "'./data/occulta-knowledge-index.json',",
+                        "'./assets/concierge-rag.mjs',",
+                        "'./assets/concierge-adapter.mjs',",
+                        "'./assets/concierge-widget.mjs',",
+                    ):
+                        worker = worker.replace(new_entry, '')
+                    worker = worker.replace('occulta-hq-v5.14.0', 'occulta-hq-v5.9.0')
                     worker = worker.replace(",{cache:'reload'}))", "))")
             if self.path.endswith('.mjs'):
                 worker = 'export function bindWorker(self){' + worker + '}'
@@ -59,5 +112,23 @@ class Handler(SimpleHTTPRequestHandler):
         if p.startswith('/migration/'):
             p = p[len('/migration'):]
         return super().translate_path(p)
-ThreadingHTTPServer.request_queue_size = 128
-ThreadingHTTPServer(('127.0.0.1', 8080), Handler).serve_forever()
+
+
+def main():
+    httpd = QuietThreadingHTTPServer(('127.0.0.1', 8080), Handler)
+
+    def _stop(_signum, _frame):
+        raise KeyboardInterrupt()
+
+    signal.signal(signal.SIGTERM, _stop)
+    signal.signal(signal.SIGINT, _stop)
+    try:
+        httpd.serve_forever(poll_interval=0.2)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        httpd.server_close()
+
+
+if __name__ == '__main__':
+    main()

@@ -1,5 +1,13 @@
 # Changelog
 
+## 5.14.0 - Grounded AI Concierge, Discord Bridge contract & UX/a11y polish
+
+- **OCCULTA AI Concierge (offline-first):** Added a dark tactical-orange floating assistant drawer (`assets/concierge-widget.mjs`) backed by a build-time grounded knowledge index (`data/occulta-knowledge-index.json`, 221 repo entries via `tools/build_knowledge_index.mjs`) and pure retrieval/guardrail engine (`assets/concierge-rag.mjs`).
+- **Citations & explicit refusals:** Every answer cites repo files and jump links; unverified weapon numerical stats (preserving Sym.gg reference-only rules), blocked BF6 Player API queries (CP11 HTTP 404), conflicting vehicle seat counts (CP03), raw private archives, and unlicensed hardware photos trigger explicit refusal guardrails.
+- **Adapter & Discord Bridge (disabled by default):** Added `assets/concierge-adapter.mjs` (offline local RAG default, optional Cloudflare Worker proxy + Turnstile + client rate-limiting hooks, local-only Discord draft copy), `docs/discord-bridge.md`, `tools/discord-bridge/schema.json`, `tools/discord-bridge/worker.mjs` (Ed25519 signature check + channel allowlist + kill switch), and `wrangler.toml.example`. Zero secrets in Git or frontend.
+- **UX, a11y & PWA polish:** Added non-intrusive PWA update-ready toast (`#pwa-update-toast`), keyboard focus trapping and return-focus restoration for `#gear-viewer` and `#occulta-ai-drawer`, improved `#hq-search` exact-match ranking, and hardened Windows Playwright test teardown (`tests/browser/serve.py` and `tests/browser/run_local.py`).
+- **Offline cache:** Upgraded service worker cache namespace to `occulta-hq-v5.14.0` (103 core assets) while retiring older `occulta-hq-*` caches and preserving all local user data and unrelated caches.
+
 ## 5.13.8 - Offline file recovery
 
 Use Check offline files in the footer to count stored public files and restore missing ones while connected. The check reports current availability. Browser storage can change after the check.

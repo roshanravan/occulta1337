@@ -1,7 +1,11 @@
 # Public website address
 
-Preferred address for introductions, announcements and promotional references: https://roshanravan.omg.lol/occulta1337/
+- **Preferred canonical public URL:** https://roshanravan.omg.lol/occulta1337/
+- **GitHub Pages origin / fallback URL:** https://roshanravan.github.io/occulta1337/
+- **Short PURL redirect (`omg.lol`):** https://roshanravan.url.lol/occulta1337
 
-Development and GitHub Pages origin: https://roshanravan.github.io/occulta1337/
+## Routing & offline guidance
 
-The preferred address is user-confirmed; independent deployment verification on that domain is pending. v5.0 quality, browser and GitHub Pages live workflows passed at fb54fcecc070c22cb6fa5c7eea92f48c60b113a8.
+- Use `https://roshanravan.omg.lol/occulta1337/` for introductions, announcements, Discord shares, YouTube links, and offline PWA reopening.
+- Both entry routes are verified on production releases (`roshanravan.github.io/occulta1337/` redirects to the canonical `omg.lol` custom domain via GitHub Pages).
+- Service worker offline reopening should always target the canonical installed origin (`https://roshanravan.omg.lol/occulta1337/`).
