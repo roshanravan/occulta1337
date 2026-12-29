@@ -69,10 +69,10 @@ class Handler(SimpleHTTPRequestHandler):
             worker = Path('sw.js').read_text(encoding='utf8')
             if self.path == '/migration/previous.mjs' or (self.path == '/upgrade/sw.js' and Handler.previous):
                 if self.path == '/upgrade/sw.js':
-                    worker = worker.replace('occulta-hq-v5.15.0', 'occulta-hq-v5.14.0')
+                    worker = worker.replace('occulta-hq-v5.16.0', 'occulta-hq-v5.15.0')
                     for new_entry in (
-                        ",'./assets/weapon-lab.mjs'",
-                        ",'./assets/player-stats.mjs'",
+                        ",'./data/roze-builds-2.1.3.0.json'",
+                        ",'./assets/roze-explorer.mjs'",
                     ):
                         worker = worker.replace(new_entry, '')
                 else:
@@ -82,15 +82,17 @@ class Handler(SimpleHTTPRequestHandler):
                     worker = worker.replace("'./assets/loadout-gallery.mjs',", '')
                     worker = worker.replace("'./assets/private-loadouts.mjs','./assets/community-hq.mjs',", '')
                     for new_entry in (
+                        "'./data/roze-builds-2.1.3.0.json',",
                         "'./data/occulta-knowledge-index.json',",
                         "'./assets/concierge-rag.mjs',",
                         "'./assets/concierge-adapter.mjs',",
                         "'./assets/concierge-widget.mjs',",
                         "'./assets/weapon-lab.mjs',",
+                        "'./assets/roze-explorer.mjs',",
                         "'./assets/player-stats.mjs',",
                     ):
                         worker = worker.replace(new_entry, '')
-                    worker = worker.replace('occulta-hq-v5.15.0', 'occulta-hq-v5.9.0')
+                    worker = worker.replace('occulta-hq-v5.16.0', 'occulta-hq-v5.9.0')
                     worker = worker.replace(",{cache:'reload'}))", "))")
             if self.path.endswith('.mjs'):
                 worker = 'export function bindWorker(self){' + worker + '}'

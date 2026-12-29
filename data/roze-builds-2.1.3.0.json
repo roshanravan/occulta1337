@@ -1,0 +1,6063 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "roze-bf6-2.1.3.0-builds",
+  "provenance": {
+    "source": "ROZE Data-Optimized Weapon Builds (made for Enders)",
+    "sourceUrl": "https://docs.google.com/document/d/1w4TlREPJtB2onm7HinKaBMspNcmcKlv6XJIHCpoP5Jc/edit",
+    "localSourceFile": "docs/research/roze-bf6-2.1.3.0-builds.md",
+    "patchBaseline": "BF6 multiplayer 2.1.3.0 (hotfixes through December 8, 2026)",
+    "upstreamSimReference": "https://github.com/raymdl/BF6-Weapon-Analyzer/tree/2a6aaa7e019affca1fbd48474743623638e49c27",
+    "upstreamPatchRecord": "https://github.com/raymdl/BF6-Weapon-Analyzer/blob/2a6aaa7e019affca1fbd48474743623638e49c27/data/provenance/live-baseline.json",
+    "licensingStatus": "third_party_community_reference_unlicensed_upstream",
+    "licensingNote": "Community simulation & build reference attributed to ROZE (made for Enders) using raymdl/BF6-Weapon-Analyzer data (no declared open-source license). Does not replace or waive OCCULTA1337 Weapon Data Policy or Sym.gg reference-only gates."
+  },
+  "testConditions": {
+    "convention": "kht's BFV chart convention",
+    "tickRateHz": 60,
+    "shotLimit": "15 shots or 1 magazine, whichever comes first",
+    "attemptsPerStance": 100000,
+    "stances": [
+      "stationary",
+      "strafing"
+    ],
+    "targetHp": 100,
+    "targetState": "Stationary, fully exposed",
+    "reticleStart": "90% chest / 10% head",
+    "defaultStrafeSplitPct": 50,
+    "weightingRule": "Weight kill rates by attempts and mean FTK by successful kills.",
+    "recoilModel": "PC recoil values; 80% vertical compensation, 50% predictable horizontal drift compensation, random horizontal intact; every 10 ms corrects 3% of horizontal error seen 160 ms earlier; no correction for random spread.",
+    "includesTravelTime": true,
+    "separateFromFtk": [
+      "ADS time",
+      "sprint-out time"
+    ],
+    "omissions": [
+      "tracking",
+      "sway",
+      "cover",
+      "reloads",
+      "aim assist",
+      "network delay"
+    ],
+    "opticAssumption": "All builds include a 10-point optic; LMG ADS times are on Support; SMG hipfire figures are on Engineer."
+  },
+  "summaryCounts": {
+    "movingSpreadRanges": 9,
+    "movingAdsWeapons": 45,
+    "ftkRows": 54,
+    "builds": 55,
+    "featuredComparisons": 7
+  },
+  "classNotes": {
+    "ARs": "I’d use the B36A4 for general play, the TR-7 inside 15 m and the SOR-556 for longer ranges. All three ADS in 250 ms. Unless specified, kill rates are simulated over 15 shots or one mag, whichever comes first. See the FTK tables tab for test conditions.",
+    "Carbines": "I’ve kept these at 200 ms ADS. The most useful distinction between the 4BTK carbines is what happens after 9 m. The M4, BROD, QBZ and GRT drop to 21.56 damage. The M277 keeps its 26.05 through 75 m.",
+    "SMGs": "I’d been putting a CQB Suppressor on practically every SMG. Take it off the PW5 and PP-19 and you can have Synthetic Tip, 120 mW Blue and 0.76° moving hipfire on the same gun. I’d keep the suppressor on the PW7, UMG and burst SL9.",
+    "LMGs": "ADS times below are on Support. Of the machine rifles I’d use the DRS for 0–30 m, the RPK-74M for general play and the KTS if I was regularly taking fights at 50 m or more.",
+    "DMRs": "I’m assuming you fire at the ROF cap. I’d use the LMR27 out to 60 m and the SVK past that. Both are considerably easier to use at their respective ROF caps than the M39 and SVDM."
+  },
+  "movingSpreadSummary": [
+    {
+      "rangeM": 10,
+      "spread032Pct": 98.4,
+      "spread022Pct": 98.7,
+      "gainPp": 0.4,
+      "gunsImproved": 42,
+      "totalGuns": 45
+    },
+    {
+      "rangeM": 20,
+      "spread032Pct": 86.4,
+      "spread022Pct": 88.7,
+      "gainPp": 2.3,
+      "gunsImproved": 45,
+      "totalGuns": 45
+    },
+    {
+      "rangeM": 25,
+      "spread032Pct": 78.3,
+      "spread022Pct": 81.5,
+      "gainPp": 3.2,
+      "gunsImproved": 45,
+      "totalGuns": 45
+    },
+    {
+      "rangeM": 30,
+      "spread032Pct": 70.3,
+      "spread022Pct": 74.3,
+      "gainPp": 4,
+      "gunsImproved": 45,
+      "totalGuns": 45
+    },
+    {
+      "rangeM": 35,
+      "spread032Pct": 62.9,
+      "spread022Pct": 67.6,
+      "gainPp": 4.7,
+      "gunsImproved": 45,
+      "totalGuns": 45
+    },
+    {
+      "rangeM": 40,
+      "spread032Pct": 56.3,
+      "spread022Pct": 61.5,
+      "gainPp": 5.2,
+      "gunsImproved": 45,
+      "totalGuns": 45
+    },
+    {
+      "rangeM": 50,
+      "spread032Pct": 46,
+      "spread022Pct": 51.2,
+      "gainPp": 5.2,
+      "gunsImproved": 45,
+      "totalGuns": 45
+    },
+    {
+      "rangeM": 60,
+      "spread032Pct": 38.4,
+      "spread022Pct": 43.2,
+      "gainPp": 4.8,
+      "gunsImproved": 45,
+      "totalGuns": 45
+    },
+    {
+      "rangeM": 75,
+      "spread032Pct": 29.1,
+      "spread022Pct": 34.9,
+      "gainPp": 5.8,
+      "gunsImproved": 45,
+      "totalGuns": 45
+    }
+  ],
+  "movingAdsByWeapon": [
+    {
+      "id": "b36a4",
+      "weapon": "B36A4",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 87.2,
+          "spread022Pct": 90.1,
+          "gainPp": 2.9
+        },
+        "30": {
+          "spread032Pct": 69,
+          "spread022Pct": 73.2,
+          "gainPp": 4.2
+        },
+        "40": {
+          "spread032Pct": 53.7,
+          "spread022Pct": 58.7,
+          "gainPp": 5
+        },
+        "60": {
+          "spread032Pct": 36.2,
+          "spread022Pct": 39.7,
+          "gainPp": 3.5
+        },
+        "75": {
+          "spread032Pct": 27.5,
+          "spread022Pct": 32,
+          "gainPp": 4.5
+        }
+      }
+    },
+    {
+      "id": "ef88",
+      "weapon": "EF88",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 90.4,
+          "spread022Pct": 93,
+          "gainPp": 2.6
+        },
+        "30": {
+          "spread032Pct": 73.3,
+          "spread022Pct": 77.9,
+          "gainPp": 4.6
+        },
+        "40": {
+          "spread032Pct": 57.6,
+          "spread022Pct": 63.4,
+          "gainPp": 5.8
+        },
+        "60": {
+          "spread032Pct": 38.6,
+          "spread022Pct": 43,
+          "gainPp": 4.4
+        },
+        "75": {
+          "spread032Pct": 29.5,
+          "spread022Pct": 34.6,
+          "gainPp": 5.1
+        }
+      }
+    },
+    {
+      "id": "l85a3",
+      "weapon": "L85A3",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 93.3,
+          "spread022Pct": 95.4,
+          "gainPp": 2.1
+        },
+        "30": {
+          "spread032Pct": 78,
+          "spread022Pct": 82.9,
+          "gainPp": 4.9
+        },
+        "40": {
+          "spread032Pct": 62.4,
+          "spread022Pct": 69,
+          "gainPp": 6.6
+        },
+        "60": {
+          "spread032Pct": 42,
+          "spread022Pct": 47.6,
+          "gainPp": 5.6
+        },
+        "75": {
+          "spread032Pct": 32,
+          "spread022Pct": 38.2,
+          "gainPp": 6.2
+        }
+      }
+    },
+    {
+      "id": "sor-556",
+      "weapon": "SOR-556",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 96.7,
+          "spread022Pct": 97.7,
+          "gainPp": 1
+        },
+        "30": {
+          "spread032Pct": 86.7,
+          "spread022Pct": 91.5,
+          "gainPp": 4.8
+        },
+        "40": {
+          "spread032Pct": 72.6,
+          "spread022Pct": 80.7,
+          "gainPp": 8.1
+        },
+        "60": {
+          "spread032Pct": 49,
+          "spread022Pct": 57.9,
+          "gainPp": 8.9
+        },
+        "75": {
+          "spread032Pct": 37.1,
+          "spread022Pct": 46.3,
+          "gainPp": 9.2
+        }
+      }
+    },
+    {
+      "id": "mk-24",
+      "weapon": "Mk 24",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 82.2,
+          "spread022Pct": 85.4,
+          "gainPp": 3.2
+        },
+        "30": {
+          "spread032Pct": 63.1,
+          "spread022Pct": 67.5,
+          "gainPp": 4.4
+        },
+        "40": {
+          "spread032Pct": 49,
+          "spread022Pct": 53.8,
+          "gainPp": 4.8
+        },
+        "60": {
+          "spread032Pct": 33.2,
+          "spread022Pct": 37.1,
+          "gainPp": 3.9
+        },
+        "75": {
+          "spread032Pct": 25.1,
+          "spread022Pct": 30.4,
+          "gainPp": 5.3
+        }
+      }
+    },
+    {
+      "id": "ak4d",
+      "weapon": "AK4D",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 86.6,
+          "spread022Pct": 89.8,
+          "gainPp": 3.2
+        },
+        "30": {
+          "spread032Pct": 67.4,
+          "spread022Pct": 72.2,
+          "gainPp": 4.8
+        },
+        "40": {
+          "spread032Pct": 51.8,
+          "spread022Pct": 57.2,
+          "gainPp": 5.4
+        },
+        "60": {
+          "spread032Pct": 34.9,
+          "spread022Pct": 38.8,
+          "gainPp": 3.9
+        },
+        "75": {
+          "spread032Pct": 26.5,
+          "spread022Pct": 31.5,
+          "gainPp": 5
+        }
+      }
+    },
+    {
+      "id": "tr-7",
+      "weapon": "TR-7",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 61.4,
+          "spread022Pct": 63.6,
+          "gainPp": 2.2
+        },
+        "30": {
+          "spread032Pct": 43.5,
+          "spread022Pct": 45.6,
+          "gainPp": 2.1
+        },
+        "40": {
+          "spread032Pct": 33.5,
+          "spread022Pct": 35.5,
+          "gainPp": 2
+        },
+        "60": {
+          "spread032Pct": 23.3,
+          "spread022Pct": 25,
+          "gainPp": 1.7
+        },
+        "75": {
+          "spread032Pct": 17.8,
+          "spread022Pct": 21,
+          "gainPp": 3.2
+        }
+      }
+    },
+    {
+      "id": "m433",
+      "weapon": "M433",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 75.8,
+          "spread022Pct": 78.5,
+          "gainPp": 2.7
+        },
+        "30": {
+          "spread032Pct": 57.1,
+          "spread022Pct": 60.5,
+          "gainPp": 3.4
+        },
+        "40": {
+          "spread032Pct": 44.2,
+          "spread022Pct": 47.7,
+          "gainPp": 3.5
+        },
+        "60": {
+          "spread032Pct": 30.2,
+          "spread022Pct": 33.1,
+          "gainPp": 2.9
+        },
+        "75": {
+          "spread032Pct": 23,
+          "spread022Pct": 27.2,
+          "gainPp": 4.2
+        }
+      }
+    },
+    {
+      "id": "vcr-2",
+      "weapon": "VCR-2",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 72.9,
+          "spread022Pct": 75.3,
+          "gainPp": 2.4
+        },
+        "30": {
+          "spread032Pct": 54.3,
+          "spread022Pct": 57.4,
+          "gainPp": 3.1
+        },
+        "40": {
+          "spread032Pct": 41.9,
+          "spread022Pct": 45,
+          "gainPp": 3.1
+        },
+        "60": {
+          "spread032Pct": 28.6,
+          "spread022Pct": 31,
+          "gainPp": 2.4
+        },
+        "75": {
+          "spread032Pct": 21.7,
+          "spread022Pct": 25.5,
+          "gainPp": 3.8
+        }
+      }
+    },
+    {
+      "id": "kord-6p67",
+      "weapon": "KORD 6P67",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 91.6,
+          "spread022Pct": 94.1,
+          "gainPp": 2.5
+        },
+        "30": {
+          "spread032Pct": 75.8,
+          "spread022Pct": 80.1,
+          "gainPp": 4.3
+        },
+        "40": {
+          "spread032Pct": 61.2,
+          "spread022Pct": 66.8,
+          "gainPp": 5.6
+        },
+        "60": {
+          "spread032Pct": 41.9,
+          "spread022Pct": 46.8,
+          "gainPp": 4.9
+        },
+        "75": {
+          "spread032Pct": 32.2,
+          "spread022Pct": 38,
+          "gainPp": 5.8
+        }
+      }
+    },
+    {
+      "id": "m16-auto",
+      "weapon": "M16 auto",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 81.4,
+          "spread022Pct": 84.2,
+          "gainPp": 2.8
+        },
+        "30": {
+          "spread032Pct": 62.1,
+          "spread022Pct": 65.2,
+          "gainPp": 3.1
+        },
+        "40": {
+          "spread032Pct": 47.7,
+          "spread022Pct": 51.2,
+          "gainPp": 3.5
+        },
+        "60": {
+          "spread032Pct": 32.1,
+          "spread022Pct": 34.3,
+          "gainPp": 2.2
+        },
+        "75": {
+          "spread032Pct": 24.3,
+          "spread022Pct": 27.8,
+          "gainPp": 3.5
+        }
+      }
+    },
+    {
+      "id": "nvo-228e",
+      "weapon": "NVO-228E",
+      "weaponClass": "ARs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 89.2,
+          "spread022Pct": 92.1,
+          "gainPp": 2.9
+        },
+        "30": {
+          "spread032Pct": 71.6,
+          "spread022Pct": 76.4,
+          "gainPp": 4.8
+        },
+        "40": {
+          "spread032Pct": 56.2,
+          "spread022Pct": 62.2,
+          "gainPp": 6
+        },
+        "60": {
+          "spread032Pct": 38.2,
+          "spread022Pct": 42.8,
+          "gainPp": 4.6
+        },
+        "75": {
+          "spread032Pct": 29,
+          "spread022Pct": 34.9,
+          "gainPp": 5.9
+        }
+      }
+    },
+    {
+      "id": "m4a1",
+      "weapon": "M4A1",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 78.4,
+          "spread022Pct": 81.1,
+          "gainPp": 2.7
+        },
+        "30": {
+          "spread032Pct": 59.4,
+          "spread022Pct": 62.7,
+          "gainPp": 3.3
+        },
+        "40": {
+          "spread032Pct": 45.9,
+          "spread022Pct": 49.5,
+          "gainPp": 3.6
+        },
+        "60": {
+          "spread032Pct": 31.3,
+          "spread022Pct": 33.9,
+          "gainPp": 2.6
+        },
+        "75": {
+          "spread032Pct": 23.8,
+          "spread022Pct": 27.7,
+          "gainPp": 3.9
+        }
+      }
+    },
+    {
+      "id": "brod-3",
+      "weapon": "BROD 3",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 83,
+          "spread022Pct": 85.9,
+          "gainPp": 2.9
+        },
+        "30": {
+          "spread032Pct": 64.2,
+          "spread022Pct": 68.1,
+          "gainPp": 3.9
+        },
+        "40": {
+          "spread032Pct": 49.9,
+          "spread022Pct": 54.3,
+          "gainPp": 4.4
+        },
+        "60": {
+          "spread032Pct": 33.8,
+          "spread022Pct": 37.1,
+          "gainPp": 3.3
+        },
+        "75": {
+          "spread032Pct": 25.7,
+          "spread022Pct": 30.3,
+          "gainPp": 4.6
+        }
+      }
+    },
+    {
+      "id": "qbz-192",
+      "weapon": "QBZ-192",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 90.9,
+          "spread022Pct": 93.2,
+          "gainPp": 2.3
+        },
+        "30": {
+          "spread032Pct": 74.1,
+          "spread022Pct": 78.6,
+          "gainPp": 4.5
+        },
+        "40": {
+          "spread032Pct": 58.1,
+          "spread022Pct": 63.8,
+          "gainPp": 5.7
+        },
+        "60": {
+          "spread032Pct": 38.3,
+          "spread022Pct": 42.5,
+          "gainPp": 4.2
+        },
+        "75": {
+          "spread032Pct": 28.8,
+          "spread022Pct": 33.7,
+          "gainPp": 4.9
+        }
+      }
+    },
+    {
+      "id": "grt-auto",
+      "weapon": "GRT auto",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 83.5,
+          "spread022Pct": 86.4,
+          "gainPp": 2.9
+        },
+        "30": {
+          "spread032Pct": 64.9,
+          "spread022Pct": 68.8,
+          "gainPp": 3.9
+        },
+        "40": {
+          "spread032Pct": 50.5,
+          "spread022Pct": 55.1,
+          "gainPp": 4.6
+        },
+        "60": {
+          "spread032Pct": 34.4,
+          "spread022Pct": 37.8,
+          "gainPp": 3.4
+        },
+        "75": {
+          "spread032Pct": 26.2,
+          "spread022Pct": 30.9,
+          "gainPp": 4.7
+        }
+      }
+    },
+    {
+      "id": "m277",
+      "weapon": "M277",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 78,
+          "spread022Pct": 80.7,
+          "gainPp": 2.7
+        },
+        "30": {
+          "spread032Pct": 58.2,
+          "spread022Pct": 61.3,
+          "gainPp": 3.1
+        },
+        "40": {
+          "spread032Pct": 44.5,
+          "spread022Pct": 47.4,
+          "gainPp": 2.9
+        },
+        "60": {
+          "spread032Pct": 30,
+          "spread022Pct": 31.9,
+          "gainPp": 1.9
+        },
+        "75": {
+          "spread032Pct": 22.7,
+          "spread022Pct": 26,
+          "gainPp": 3.3
+        }
+      }
+    },
+    {
+      "id": "m417-a2",
+      "weapon": "M417 A2",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 85.8,
+          "spread022Pct": 88.8,
+          "gainPp": 3
+        },
+        "30": {
+          "spread032Pct": 66.8,
+          "spread022Pct": 71.1,
+          "gainPp": 4.3
+        },
+        "40": {
+          "spread032Pct": 51.5,
+          "spread022Pct": 56.5,
+          "gainPp": 5
+        },
+        "60": {
+          "spread032Pct": 34.5,
+          "spread022Pct": 38.2,
+          "gainPp": 3.7
+        },
+        "75": {
+          "spread032Pct": 26.2,
+          "spread022Pct": 30.9,
+          "gainPp": 4.7
+        }
+      }
+    },
+    {
+      "id": "sor-300sc",
+      "weapon": "SOR-300SC",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 94.5,
+          "spread022Pct": 96.2,
+          "gainPp": 1.7
+        },
+        "30": {
+          "spread032Pct": 80.2,
+          "spread022Pct": 85.1,
+          "gainPp": 4.9
+        },
+        "40": {
+          "spread032Pct": 64.4,
+          "spread022Pct": 71.5,
+          "gainPp": 7.1
+        },
+        "60": {
+          "spread032Pct": 42.8,
+          "spread022Pct": 48.9,
+          "gainPp": 6.1
+        },
+        "75": {
+          "spread032Pct": 32.3,
+          "spread022Pct": 39,
+          "gainPp": 6.7
+        }
+      }
+    },
+    {
+      "id": "sg-553r",
+      "weapon": "SG 553R",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 81.5,
+          "spread022Pct": 84.5,
+          "gainPp": 3
+        },
+        "30": {
+          "spread032Pct": 62.8,
+          "spread022Pct": 66.6,
+          "gainPp": 3.8
+        },
+        "40": {
+          "spread032Pct": 48.8,
+          "spread022Pct": 53,
+          "gainPp": 4.2
+        },
+        "60": {
+          "spread032Pct": 33.3,
+          "spread022Pct": 36.6,
+          "gainPp": 3.3
+        },
+        "75": {
+          "spread032Pct": 25.3,
+          "spread022Pct": 29.9,
+          "gainPp": 4.6
+        }
+      }
+    },
+    {
+      "id": "nsw4",
+      "weapon": "NSW4",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 89.2,
+          "spread022Pct": 91.9,
+          "gainPp": 2.7
+        },
+        "30": {
+          "spread032Pct": 71.3,
+          "spread022Pct": 75.5,
+          "gainPp": 4.2
+        },
+        "40": {
+          "spread032Pct": 55.6,
+          "spread022Pct": 60.7,
+          "gainPp": 5.1
+        },
+        "60": {
+          "spread032Pct": 37.1,
+          "spread022Pct": 40.6,
+          "gainPp": 3.5
+        },
+        "75": {
+          "spread032Pct": 28.1,
+          "spread022Pct": 32.5,
+          "gainPp": 4.4
+        }
+      }
+    },
+    {
+      "id": "ak-205",
+      "weapon": "AK-205",
+      "weaponClass": "Carbines",
+      "byRange": {
+        "20": {
+          "spread032Pct": 98.2,
+          "spread022Pct": 99.2,
+          "gainPp": 1
+        },
+        "30": {
+          "spread032Pct": 94.1,
+          "spread022Pct": 96.4,
+          "gainPp": 2.3
+        },
+        "40": {
+          "spread032Pct": 84.4,
+          "spread022Pct": 91,
+          "gainPp": 6.6
+        },
+        "60": {
+          "spread032Pct": 60.3,
+          "spread022Pct": 72.9,
+          "gainPp": 12.6
+        },
+        "75": {
+          "spread032Pct": 45.2,
+          "spread022Pct": 58.2,
+          "gainPp": 13
+        }
+      }
+    },
+    {
+      "id": "sgx",
+      "weapon": "SGX",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 86.8,
+          "spread022Pct": 89.6,
+          "gainPp": 2.8
+        },
+        "30": {
+          "spread032Pct": 69,
+          "spread022Pct": 72.9,
+          "gainPp": 3.9
+        },
+        "40": {
+          "spread032Pct": 54.1,
+          "spread022Pct": 59,
+          "gainPp": 4.9
+        },
+        "60": {
+          "spread032Pct": 36.8,
+          "spread022Pct": 40.3,
+          "gainPp": 3.5
+        },
+        "75": {
+          "spread032Pct": 28.1,
+          "spread022Pct": 32.7,
+          "gainPp": 4.6
+        }
+      }
+    },
+    {
+      "id": "pw5a3",
+      "weapon": "PW5A3",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 94.6,
+          "spread022Pct": 96.3,
+          "gainPp": 1.7
+        },
+        "30": {
+          "spread032Pct": 80.3,
+          "spread022Pct": 84.9,
+          "gainPp": 4.6
+        },
+        "40": {
+          "spread032Pct": 65.5,
+          "spread022Pct": 71.7,
+          "gainPp": 6.2
+        },
+        "60": {
+          "spread032Pct": 44.3,
+          "spread022Pct": 49.8,
+          "gainPp": 5.5
+        },
+        "75": {
+          "spread032Pct": 33.7,
+          "spread022Pct": 39.6,
+          "gainPp": 5.9
+        }
+      }
+    },
+    {
+      "id": "pp-19",
+      "weapon": "PP-19",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 96.6,
+          "spread022Pct": 97.5,
+          "gainPp": 0.9
+        },
+        "30": {
+          "spread032Pct": 86.4,
+          "spread022Pct": 90.7,
+          "gainPp": 4.3
+        },
+        "40": {
+          "spread032Pct": 72.4,
+          "spread022Pct": 79.8,
+          "gainPp": 7.4
+        },
+        "60": {
+          "spread032Pct": 48.9,
+          "spread022Pct": 56.9,
+          "gainPp": 8
+        },
+        "75": {
+          "spread032Pct": 36.9,
+          "spread022Pct": 45.2,
+          "gainPp": 8.3
+        }
+      }
+    },
+    {
+      "id": "scw-10",
+      "weapon": "SCW-10",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 76.9,
+          "spread022Pct": 79.7,
+          "gainPp": 2.8
+        },
+        "30": {
+          "spread032Pct": 57.8,
+          "spread022Pct": 61.4,
+          "gainPp": 3.6
+        },
+        "40": {
+          "spread032Pct": 44.8,
+          "spread022Pct": 48.4,
+          "gainPp": 3.6
+        },
+        "60": {
+          "spread032Pct": 30.6,
+          "spread022Pct": 33.5,
+          "gainPp": 2.9
+        },
+        "75": {
+          "spread032Pct": 23.3,
+          "spread022Pct": 27.6,
+          "gainPp": 4.3
+        }
+      }
+    },
+    {
+      "id": "rspr",
+      "weapon": "RSPR",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 78.5,
+          "spread022Pct": 81.3,
+          "gainPp": 2.8
+        },
+        "30": {
+          "spread032Pct": 59.2,
+          "spread022Pct": 62.6,
+          "gainPp": 3.4
+        },
+        "40": {
+          "spread032Pct": 45.7,
+          "spread022Pct": 49.2,
+          "gainPp": 3.5
+        },
+        "60": {
+          "spread032Pct": 31.1,
+          "spread022Pct": 33.7,
+          "gainPp": 2.6
+        },
+        "75": {
+          "spread032Pct": 23.7,
+          "spread022Pct": 27.6,
+          "gainPp": 3.9
+        }
+      }
+    },
+    {
+      "id": "kv9",
+      "weapon": "KV9",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 79.4,
+          "spread022Pct": 82,
+          "gainPp": 2.6
+        },
+        "30": {
+          "spread032Pct": 61.7,
+          "spread022Pct": 65,
+          "gainPp": 3.3
+        },
+        "40": {
+          "spread032Pct": 48.3,
+          "spread022Pct": 52.2,
+          "gainPp": 3.9
+        },
+        "60": {
+          "spread032Pct": 33.1,
+          "spread022Pct": 36.3,
+          "gainPp": 3.2
+        },
+        "75": {
+          "spread032Pct": 25.2,
+          "spread022Pct": 29.7,
+          "gainPp": 4.5
+        }
+      }
+    },
+    {
+      "id": "cz3a1",
+      "weapon": "CZ3A1",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 78.5,
+          "spread022Pct": 81,
+          "gainPp": 2.5
+        },
+        "30": {
+          "spread032Pct": 60,
+          "spread022Pct": 63.1,
+          "gainPp": 3.1
+        },
+        "40": {
+          "spread032Pct": 46.6,
+          "spread022Pct": 49.9,
+          "gainPp": 3.3
+        },
+        "60": {
+          "spread032Pct": 31.6,
+          "spread022Pct": 34.1,
+          "gainPp": 2.5
+        },
+        "75": {
+          "spread032Pct": 24.1,
+          "spread022Pct": 27.8,
+          "gainPp": 3.7
+        }
+      }
+    },
+    {
+      "id": "usg-90",
+      "weapon": "USG-90",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 94.3,
+          "spread022Pct": 96,
+          "gainPp": 1.7
+        },
+        "30": {
+          "spread032Pct": 79.7,
+          "spread022Pct": 84.1,
+          "gainPp": 4.4
+        },
+        "40": {
+          "spread032Pct": 65.2,
+          "spread022Pct": 70.8,
+          "gainPp": 5.6
+        },
+        "60": {
+          "spread032Pct": 44.4,
+          "spread022Pct": 49.2,
+          "gainPp": 4.8
+        },
+        "75": {
+          "spread032Pct": 33.8,
+          "spread022Pct": 39.2,
+          "gainPp": 5.4
+        }
+      }
+    },
+    {
+      "id": "pw7a2",
+      "weapon": "PW7A2",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 96.1,
+          "spread022Pct": 97.3,
+          "gainPp": 1.2
+        },
+        "30": {
+          "spread032Pct": 84.2,
+          "spread022Pct": 88.7,
+          "gainPp": 4.5
+        },
+        "40": {
+          "spread032Pct": 70.4,
+          "spread022Pct": 76.6,
+          "gainPp": 6.2
+        },
+        "60": {
+          "spread032Pct": 48.3,
+          "spread022Pct": 54.8,
+          "gainPp": 6.5
+        },
+        "75": {
+          "spread032Pct": 36.8,
+          "spread022Pct": 43.8,
+          "gainPp": 7
+        }
+      }
+    },
+    {
+      "id": "umg-40",
+      "weapon": "UMG-40",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 96.8,
+          "spread022Pct": 97.7,
+          "gainPp": 0.9
+        },
+        "30": {
+          "spread032Pct": 87,
+          "spread022Pct": 91.5,
+          "gainPp": 4.5
+        },
+        "40": {
+          "spread032Pct": 73.3,
+          "spread022Pct": 80.1,
+          "gainPp": 6.8
+        },
+        "60": {
+          "spread032Pct": 50,
+          "spread022Pct": 57.7,
+          "gainPp": 7.7
+        },
+        "75": {
+          "spread032Pct": 37.8,
+          "spread022Pct": 45.8,
+          "gainPp": 8
+        }
+      }
+    },
+    {
+      "id": "sl9-auto",
+      "weapon": "SL9 auto",
+      "weaponClass": "SMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 97.1,
+          "spread022Pct": 98,
+          "gainPp": 0.9
+        },
+        "30": {
+          "spread032Pct": 88.9,
+          "spread022Pct": 93.1,
+          "gainPp": 4.2
+        },
+        "40": {
+          "spread032Pct": 75.5,
+          "spread022Pct": 83.7,
+          "gainPp": 8.2
+        },
+        "60": {
+          "spread032Pct": 51.4,
+          "spread022Pct": 61.4,
+          "gainPp": 10
+        },
+        "75": {
+          "spread032Pct": 38.9,
+          "spread022Pct": 49.1,
+          "gainPp": 10.2
+        }
+      }
+    },
+    {
+      "id": "drs-iar",
+      "weapon": "DRS-IAR",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 87.4,
+          "spread022Pct": 90.3,
+          "gainPp": 2.9
+        },
+        "30": {
+          "spread032Pct": 69.7,
+          "spread022Pct": 74,
+          "gainPp": 4.3
+        },
+        "40": {
+          "spread032Pct": 54.7,
+          "spread022Pct": 60,
+          "gainPp": 5.3
+        },
+        "60": {
+          "spread032Pct": 37.2,
+          "spread022Pct": 41.2,
+          "gainPp": 4
+        },
+        "75": {
+          "spread032Pct": 28.3,
+          "spread022Pct": 33.6,
+          "gainPp": 5.3
+        }
+      }
+    },
+    {
+      "id": "rpkm",
+      "weapon": "RPKM",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 95.1,
+          "spread022Pct": 96.7,
+          "gainPp": 1.6
+        },
+        "30": {
+          "spread032Pct": 81.3,
+          "spread022Pct": 86.8,
+          "gainPp": 5.5
+        },
+        "40": {
+          "spread032Pct": 65.7,
+          "spread022Pct": 73.7,
+          "gainPp": 8
+        },
+        "60": {
+          "spread032Pct": 44.1,
+          "spread022Pct": 51.4,
+          "gainPp": 7.3
+        },
+        "75": {
+          "spread032Pct": 33.6,
+          "spread022Pct": 41.4,
+          "gainPp": 7.8
+        }
+      }
+    },
+    {
+      "id": "kts100",
+      "weapon": "KTS100",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 98.2,
+          "spread022Pct": 99.2,
+          "gainPp": 1
+        },
+        "30": {
+          "spread032Pct": 93.9,
+          "spread022Pct": 96.6,
+          "gainPp": 2.7
+        },
+        "40": {
+          "spread032Pct": 83.1,
+          "spread022Pct": 90.9,
+          "gainPp": 7.8
+        },
+        "60": {
+          "spread032Pct": 59.2,
+          "spread022Pct": 72.1,
+          "gainPp": 12.9
+        },
+        "75": {
+          "spread032Pct": 45.1,
+          "spread022Pct": 58.3,
+          "gainPp": 13.2
+        }
+      }
+    },
+    {
+      "id": "rpk-74m",
+      "weapon": "RPK-74M",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 98,
+          "spread022Pct": 98.9,
+          "gainPp": 0.9
+        },
+        "30": {
+          "spread032Pct": 92.6,
+          "spread022Pct": 95.9,
+          "gainPp": 3.3
+        },
+        "40": {
+          "spread032Pct": 81.2,
+          "spread022Pct": 88.9,
+          "gainPp": 7.7
+        },
+        "60": {
+          "spread032Pct": 57.7,
+          "spread022Pct": 69.3,
+          "gainPp": 11.6
+        },
+        "75": {
+          "spread032Pct": 44,
+          "spread022Pct": 56.2,
+          "gainPp": 12.2
+        }
+      }
+    },
+    {
+      "id": "l110",
+      "weapon": "L110",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 92.7,
+          "spread022Pct": 95.2,
+          "gainPp": 2.5
+        },
+        "30": {
+          "spread032Pct": 77.3,
+          "spread022Pct": 82.5,
+          "gainPp": 5.2
+        },
+        "40": {
+          "spread032Pct": 62.3,
+          "spread022Pct": 69.2,
+          "gainPp": 6.9
+        },
+        "60": {
+          "spread032Pct": 42.5,
+          "spread022Pct": 48.7,
+          "gainPp": 6.2
+        },
+        "75": {
+          "spread032Pct": 32.4,
+          "spread022Pct": 39.6,
+          "gainPp": 7.2
+        }
+      }
+    },
+    {
+      "id": "m123k",
+      "weapon": "M123K",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 86.5,
+          "spread022Pct": 89.4,
+          "gainPp": 2.9
+        },
+        "30": {
+          "spread032Pct": 69.2,
+          "spread022Pct": 73.2,
+          "gainPp": 4
+        },
+        "40": {
+          "spread032Pct": 54.8,
+          "spread022Pct": 59.8,
+          "gainPp": 5
+        },
+        "60": {
+          "spread032Pct": 37.4,
+          "spread022Pct": 41.5,
+          "gainPp": 4.1
+        },
+        "75": {
+          "spread032Pct": 28.4,
+          "spread022Pct": 33.8,
+          "gainPp": 5.4
+        }
+      }
+    },
+    {
+      "id": "m250",
+      "weapon": "M250",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 87.3,
+          "spread022Pct": 90.4,
+          "gainPp": 3.1
+        },
+        "30": {
+          "spread032Pct": 69.4,
+          "spread022Pct": 73.9,
+          "gainPp": 4.5
+        },
+        "40": {
+          "spread032Pct": 54.5,
+          "spread022Pct": 59.8,
+          "gainPp": 5.3
+        },
+        "60": {
+          "spread032Pct": 37.1,
+          "spread022Pct": 41.2,
+          "gainPp": 4.1
+        },
+        "75": {
+          "spread032Pct": 28.2,
+          "spread022Pct": 33.5,
+          "gainPp": 5.3
+        }
+      }
+    },
+    {
+      "id": "m-60",
+      "weapon": "M/60",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 88.7,
+          "spread022Pct": 91.9,
+          "gainPp": 3.2
+        },
+        "30": {
+          "spread032Pct": 70.7,
+          "spread022Pct": 75.9,
+          "gainPp": 5.2
+        },
+        "40": {
+          "spread032Pct": 54.9,
+          "spread022Pct": 61,
+          "gainPp": 6.1
+        },
+        "60": {
+          "spread032Pct": 37,
+          "spread022Pct": 41.8,
+          "gainPp": 4.8
+        },
+        "75": {
+          "spread032Pct": 28,
+          "spread022Pct": 34,
+          "gainPp": 6
+        }
+      }
+    },
+    {
+      "id": "m240l",
+      "weapon": "M240L",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 83.5,
+          "spread022Pct": 86.8,
+          "gainPp": 3.3
+        },
+        "30": {
+          "spread032Pct": 64.2,
+          "spread022Pct": 68.9,
+          "gainPp": 4.7
+        },
+        "40": {
+          "spread032Pct": 49.6,
+          "spread022Pct": 54.5,
+          "gainPp": 4.9
+        },
+        "60": {
+          "spread032Pct": 33.5,
+          "spread022Pct": 37.5,
+          "gainPp": 4
+        },
+        "75": {
+          "spread032Pct": 25.4,
+          "spread022Pct": 30.6,
+          "gainPp": 5.2
+        }
+      }
+    },
+    {
+      "id": "m121-a2",
+      "weapon": "M121 A2",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 80.4,
+          "spread022Pct": 83.7,
+          "gainPp": 3.3
+        },
+        "30": {
+          "spread032Pct": 60.5,
+          "spread022Pct": 65,
+          "gainPp": 4.5
+        },
+        "40": {
+          "spread032Pct": 46.6,
+          "spread022Pct": 51,
+          "gainPp": 4.4
+        },
+        "60": {
+          "spread032Pct": 31.5,
+          "spread022Pct": 35.1,
+          "gainPp": 3.6
+        },
+        "75": {
+          "spread032Pct": 23.9,
+          "spread022Pct": 28.7,
+          "gainPp": 4.8
+        }
+      }
+    },
+    {
+      "id": "z84m",
+      "weapon": "Z84M",
+      "weaponClass": "LMGs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 72,
+          "spread022Pct": 74.3,
+          "gainPp": 2.3
+        },
+        "30": {
+          "spread032Pct": 52.9,
+          "spread022Pct": 55.6,
+          "gainPp": 2.7
+        },
+        "40": {
+          "spread032Pct": 40.4,
+          "spread022Pct": 43.1,
+          "gainPp": 2.7
+        },
+        "60": {
+          "spread032Pct": 27.4,
+          "spread022Pct": 29.5,
+          "gainPp": 2.1
+        },
+        "75": {
+          "spread032Pct": 20.7,
+          "spread022Pct": 24.2,
+          "gainPp": 3.5
+        }
+      }
+    },
+    {
+      "id": "vssm",
+      "weapon": "VSSM",
+      "weaponClass": "DMRs",
+      "byRange": {
+        "20": {
+          "spread032Pct": 69.6,
+          "spread022Pct": 72.1,
+          "gainPp": 2.5
+        },
+        "30": {
+          "spread032Pct": 50.6,
+          "spread022Pct": 53.5,
+          "gainPp": 2.9
+        },
+        "40": {
+          "spread032Pct": 38.8,
+          "spread022Pct": 41.5,
+          "gainPp": 2.7
+        },
+        "60": {
+          "spread032Pct": 26.6,
+          "spread022Pct": 28.7,
+          "gainPp": 2.1
+        },
+        "75": {
+          "spread032Pct": 20.2,
+          "spread022Pct": 23.7,
+          "gainPp": 3.5
+        }
+      }
+    }
+  ],
+  "ftkTables": [
+    {
+      "id": "b36a4",
+      "weapon": "B36A4",
+      "buildName": "B36A4",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 15.2,
+          "strafeFrames": 15.2,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 16.1,
+          "strafeFrames": 16.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 24.8,
+          "strafeFrames": 27.6,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "40": {
+          "stillFrames": 31.8,
+          "strafeFrames": 36,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 89,
+          "strafeKillDisplay": "89%"
+        },
+        "60": {
+          "stillFrames": 43.5,
+          "strafeFrames": 47.4,
+          "stillKillPct": 57,
+          "stillKillDisplay": "57%",
+          "strafeKillPct": 43,
+          "strafeKillDisplay": "43%"
+        },
+        "75": {
+          "stillFrames": 47.6,
+          "strafeFrames": 51.2,
+          "stillKillPct": 29,
+          "stillKillDisplay": "29%",
+          "strafeKillPct": 21,
+          "strafeKillDisplay": "21%"
+        }
+      }
+    },
+    {
+      "id": "ef88",
+      "weapon": "EF88",
+      "buildName": "EF88",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 16.3,
+          "strafeFrames": 16.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17.3,
+          "strafeFrames": 17.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 25.1,
+          "strafeFrames": 27.8,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "40": {
+          "stillFrames": 31.1,
+          "strafeFrames": 35.8,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 93,
+          "strafeKillDisplay": "93%"
+        },
+        "60": {
+          "stillFrames": 44.6,
+          "strafeFrames": 49.9,
+          "stillKillPct": 71,
+          "stillKillDisplay": "71%",
+          "strafeKillPct": 54,
+          "strafeKillDisplay": "54%"
+        },
+        "75": {
+          "stillFrames": 50.5,
+          "strafeFrames": 55.1,
+          "stillKillPct": 41,
+          "stillKillDisplay": "41%",
+          "strafeKillPct": 28,
+          "strafeKillDisplay": "28%"
+        }
+      }
+    },
+    {
+      "id": "l85a3",
+      "weapon": "L85A3",
+      "buildName": "L85A3",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 17.1,
+          "strafeFrames": 17.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17.8,
+          "strafeFrames": 18,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 24.4,
+          "strafeFrames": 26.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "40": {
+          "stillFrames": 28.8,
+          "strafeFrames": 33.5,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "60": {
+          "stillFrames": 41.7,
+          "strafeFrames": 48.7,
+          "stillKillPct": 85,
+          "stillKillDisplay": "85%",
+          "strafeKillPct": 67,
+          "strafeKillDisplay": "67%"
+        },
+        "75": {
+          "stillFrames": 49.1,
+          "strafeFrames": 55.2,
+          "stillKillPct": 60,
+          "stillKillDisplay": "60%",
+          "strafeKillPct": 39,
+          "strafeKillDisplay": "39%"
+        }
+      }
+    },
+    {
+      "id": "sor-556",
+      "weapon": "SOR-556",
+      "buildName": "SOR-556 Mk2",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 19,
+          "strafeFrames": 19,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 19.7,
+          "strafeFrames": 19.7,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 26.1,
+          "strafeFrames": 27.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 27.6,
+          "strafeFrames": 31.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "60": {
+          "stillFrames": 34.7,
+          "strafeFrames": 45.9,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 87,
+          "strafeKillDisplay": "87%"
+        },
+        "75": {
+          "stillFrames": 43,
+          "strafeFrames": 56,
+          "stillKillPct": 89,
+          "stillKillDisplay": "89%",
+          "strafeKillPct": 64,
+          "strafeKillDisplay": "64%"
+        }
+      }
+    },
+    {
+      "id": "mk-24",
+      "weapon": "Mk 24",
+      "buildName": "Mk 24",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 17.3,
+          "strafeFrames": 17.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 18.7,
+          "strafeFrames": 19,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 22.7,
+          "strafeFrames": 24,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "40": {
+          "stillFrames": 29.3,
+          "strafeFrames": 31.6,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 94,
+          "strafeKillDisplay": "94%"
+        },
+        "60": {
+          "stillFrames": 43,
+          "strafeFrames": 45.6,
+          "stillKillPct": 74,
+          "stillKillDisplay": "74%",
+          "strafeKillPct": 66,
+          "strafeKillDisplay": "66%"
+        },
+        "75": {
+          "stillFrames": 49.7,
+          "strafeFrames": 51.5,
+          "stillKillPct": 50,
+          "stillKillDisplay": "50%",
+          "strafeKillPct": 41,
+          "strafeKillDisplay": "41%"
+        }
+      }
+    },
+    {
+      "id": "ak4d",
+      "weapon": "AK4D",
+      "buildName": "AK4D",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 14,
+          "strafeFrames": 14,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 14.8,
+          "strafeFrames": 15,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 25.5,
+          "strafeFrames": 28.7,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "40": {
+          "stillFrames": 31.8,
+          "strafeFrames": 38.3,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 94,
+          "strafeKillDisplay": "94%"
+        },
+        "60": {
+          "stillFrames": 48.6,
+          "strafeFrames": 56.6,
+          "stillKillPct": 81,
+          "stillKillDisplay": "81%",
+          "strafeKillPct": 65,
+          "strafeKillDisplay": "65%"
+        },
+        "75": {
+          "stillFrames": 57.5,
+          "strafeFrames": 64.1,
+          "stillKillPct": 58,
+          "stillKillDisplay": "58%",
+          "strafeKillPct": 40,
+          "strafeKillDisplay": "40%"
+        }
+      }
+    },
+    {
+      "id": "tr-7",
+      "weapon": "TR-7",
+      "buildName": "TR-7",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 11.3,
+          "strafeFrames": 11.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 15.3,
+          "strafeFrames": 16.1,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "30": {
+          "stillFrames": 34,
+          "strafeFrames": 37.3,
+          "stillKillPct": 85,
+          "stillKillDisplay": "85%",
+          "strafeKillPct": 79,
+          "strafeKillDisplay": "79%"
+        },
+        "40": {
+          "stillFrames": 42.2,
+          "strafeFrames": 44.8,
+          "stillKillPct": 58,
+          "stillKillDisplay": "58%",
+          "strafeKillPct": 49,
+          "strafeKillDisplay": "49%"
+        },
+        "60": {
+          "stillFrames": 50.3,
+          "strafeFrames": 52.1,
+          "stillKillPct": 20,
+          "stillKillDisplay": "20%",
+          "strafeKillPct": 14,
+          "strafeKillDisplay": "14%"
+        },
+        "75": {
+          "stillFrames": 53.9,
+          "strafeFrames": 55.5,
+          "stillKillPct": 9,
+          "stillKillDisplay": "9%",
+          "strafeKillPct": 6,
+          "strafeKillDisplay": "6%"
+        }
+      }
+    },
+    {
+      "id": "m433",
+      "weapon": "M433",
+      "buildName": "M433",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 13.6,
+          "strafeFrames": 13.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 16,
+          "strafeFrames": 16.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 29.9,
+          "strafeFrames": 33.1,
+          "stillKillPct": 92,
+          "stillKillDisplay": "92%",
+          "strafeKillPct": 88,
+          "strafeKillDisplay": "88%"
+        },
+        "40": {
+          "stillFrames": 37.5,
+          "strafeFrames": 40.9,
+          "stillKillPct": 74,
+          "stillKillDisplay": "74%",
+          "strafeKillPct": 60,
+          "strafeKillDisplay": "60%"
+        },
+        "60": {
+          "stillFrames": 46.5,
+          "strafeFrames": 48.7,
+          "stillKillPct": 27,
+          "stillKillDisplay": "27%",
+          "strafeKillPct": 17,
+          "strafeKillDisplay": "17%"
+        },
+        "75": {
+          "stillFrames": 50.3,
+          "strafeFrames": 52,
+          "stillKillPct": 11,
+          "stillKillDisplay": "11%",
+          "strafeKillPct": 6,
+          "strafeKillDisplay": "6%"
+        }
+      }
+    },
+    {
+      "id": "vcr-2",
+      "weapon": "VCR-2",
+      "buildName": "VCR-2",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 12.6,
+          "strafeFrames": 12.7,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 15.8,
+          "strafeFrames": 16.8,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 29.9,
+          "strafeFrames": 32.7,
+          "stillKillPct": 89,
+          "stillKillDisplay": "89%",
+          "strafeKillPct": 83,
+          "strafeKillDisplay": "83%"
+        },
+        "40": {
+          "stillFrames": 36.6,
+          "strafeFrames": 39.3,
+          "stillKillPct": 65,
+          "stillKillDisplay": "65%",
+          "strafeKillPct": 52,
+          "strafeKillDisplay": "52%"
+        },
+        "60": {
+          "stillFrames": 44.1,
+          "strafeFrames": 45.7,
+          "stillKillPct": 20,
+          "stillKillDisplay": "20%",
+          "strafeKillPct": 12,
+          "strafeKillDisplay": "12%"
+        },
+        "75": {
+          "stillFrames": 47.3,
+          "strafeFrames": 48.5,
+          "stillKillPct": 8,
+          "stillKillDisplay": "8%",
+          "strafeKillPct": 4,
+          "strafeKillDisplay": "4%"
+        }
+      }
+    },
+    {
+      "id": "kord-6p67",
+      "weapon": "KORD 6P67",
+      "buildName": "KORD 6P67",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 16.4,
+          "strafeFrames": 16.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17.6,
+          "strafeFrames": 18,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 24.5,
+          "strafeFrames": 26.9,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 97,
+          "strafeKillDisplay": "97%"
+        },
+        "40": {
+          "stillFrames": 30.1,
+          "strafeFrames": 33.6,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 88,
+          "strafeKillDisplay": "88%"
+        },
+        "60": {
+          "stillFrames": 39.3,
+          "strafeFrames": 42.8,
+          "stillKillPct": 59,
+          "stillKillDisplay": "59%",
+          "strafeKillPct": 40,
+          "strafeKillDisplay": "40%"
+        },
+        "75": {
+          "stillFrames": 43.1,
+          "strafeFrames": 46.8,
+          "stillKillPct": 31,
+          "stillKillDisplay": "31%",
+          "strafeKillPct": 17,
+          "strafeKillDisplay": "17%"
+        }
+      }
+    },
+    {
+      "id": "m16-burst",
+      "weapon": "M16 burst",
+      "buildName": "M16A4, burst",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 16.1,
+          "strafeFrames": 16.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17,
+          "strafeFrames": 17.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 25.1,
+          "strafeFrames": 27.4,
+          "stillKillPct": 97,
+          "stillKillDisplay": "97%",
+          "strafeKillPct": 97,
+          "strafeKillDisplay": "97%"
+        },
+        "40": {
+          "stillFrames": 30.5,
+          "strafeFrames": 35.2,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 92,
+          "strafeKillDisplay": "92%"
+        },
+        "60": {
+          "stillFrames": 45.9,
+          "strafeFrames": 50.3,
+          "stillKillPct": 71,
+          "stillKillDisplay": "71%",
+          "strafeKillPct": 60,
+          "strafeKillDisplay": "60%"
+        },
+        "75": {
+          "stillFrames": 53,
+          "strafeFrames": 56.3,
+          "stillKillPct": 38,
+          "stillKillDisplay": "38%",
+          "strafeKillPct": 31,
+          "strafeKillDisplay": "31%"
+        }
+      }
+    },
+    {
+      "id": "m16-auto",
+      "weapon": "M16 auto",
+      "buildName": "M16A4, full auto",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 14.4,
+          "strafeFrames": 14.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 16.1,
+          "strafeFrames": 17.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 28.5,
+          "strafeFrames": 33.1,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 90,
+          "strafeKillDisplay": "90%"
+        },
+        "40": {
+          "stillFrames": 36.9,
+          "strafeFrames": 42.2,
+          "stillKillPct": 79,
+          "stillKillDisplay": "79%",
+          "strafeKillPct": 66,
+          "strafeKillDisplay": "66%"
+        },
+        "60": {
+          "stillFrames": 47,
+          "strafeFrames": 51.2,
+          "stillKillPct": 27,
+          "stillKillDisplay": "27%",
+          "strafeKillPct": 19,
+          "strafeKillDisplay": "19%"
+        },
+        "75": {
+          "stillFrames": 50.7,
+          "strafeFrames": 54.8,
+          "stillKillPct": 9,
+          "stillKillDisplay": "9%",
+          "strafeKillPct": 6,
+          "strafeKillDisplay": "6%"
+        }
+      }
+    },
+    {
+      "id": "nvo-228e",
+      "weapon": "NVO-228E",
+      "buildName": "NVO-228E",
+      "weaponClass": "ARs",
+      "distances": {
+        "10": {
+          "stillFrames": 16.9,
+          "strafeFrames": 16.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 18.1,
+          "strafeFrames": 18.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 27.6,
+          "strafeFrames": 30.4,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 97,
+          "strafeKillDisplay": "97%"
+        },
+        "40": {
+          "stillFrames": 33.8,
+          "strafeFrames": 40,
+          "stillKillPct": 94,
+          "stillKillDisplay": "94%",
+          "strafeKillPct": 90,
+          "strafeKillDisplay": "90%"
+        },
+        "60": {
+          "stillFrames": 48.8,
+          "strafeFrames": 55.5,
+          "stillKillPct": 72,
+          "stillKillDisplay": "72%",
+          "strafeKillPct": 49,
+          "strafeKillDisplay": "49%"
+        },
+        "75": {
+          "stillFrames": 56.7,
+          "strafeFrames": 61.6,
+          "stillKillPct": 44,
+          "stillKillDisplay": "44%",
+          "strafeKillPct": 24,
+          "strafeKillDisplay": "24%"
+        }
+      }
+    },
+    {
+      "id": "m4a1",
+      "weapon": "M4A1",
+      "buildName": "M4A1",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 16.2,
+          "strafeFrames": 16.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 18.5,
+          "strafeFrames": 19.7,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 32.5,
+          "strafeFrames": 34.8,
+          "stillKillPct": 89,
+          "stillKillDisplay": "89%",
+          "strafeKillPct": 83,
+          "strafeKillDisplay": "83%"
+        },
+        "40": {
+          "stillFrames": 38.9,
+          "strafeFrames": 41.1,
+          "stillKillPct": 59,
+          "stillKillDisplay": "59%",
+          "strafeKillPct": 46,
+          "strafeKillDisplay": "46%"
+        },
+        "60": {
+          "stillFrames": 45.1,
+          "strafeFrames": 47.2,
+          "stillKillPct": 15,
+          "stillKillDisplay": "15%",
+          "strafeKillPct": 9,
+          "strafeKillDisplay": "9%"
+        },
+        "75": {
+          "stillFrames": 48,
+          "strafeFrames": 49.9,
+          "stillKillPct": 5,
+          "stillKillDisplay": "5%",
+          "strafeKillPct": 3,
+          "strafeKillDisplay": "3%"
+        }
+      }
+    },
+    {
+      "id": "brod-3",
+      "weapon": "BROD 3",
+      "buildName": "BROD 3",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 17.6,
+          "strafeFrames": 17.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 19.1,
+          "strafeFrames": 20,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 31.7,
+          "strafeFrames": 34.7,
+          "stillKillPct": 94,
+          "stillKillDisplay": "94%",
+          "strafeKillPct": 90,
+          "strafeKillDisplay": "90%"
+        },
+        "40": {
+          "stillFrames": 39.4,
+          "strafeFrames": 42.3,
+          "stillKillPct": 74,
+          "stillKillDisplay": "74%",
+          "strafeKillPct": 60,
+          "strafeKillDisplay": "60%"
+        },
+        "60": {
+          "stillFrames": 47.3,
+          "strafeFrames": 50.1,
+          "stillKillPct": 25,
+          "stillKillDisplay": "25%",
+          "strafeKillPct": 15,
+          "strafeKillDisplay": "15%"
+        },
+        "75": {
+          "stillFrames": 50.8,
+          "strafeFrames": 53.5,
+          "stillKillPct": 9,
+          "stillKillDisplay": "9%",
+          "strafeKillPct": 5,
+          "strafeKillDisplay": "5%"
+        }
+      }
+    },
+    {
+      "id": "qbz-192",
+      "weapon": "QBZ-192",
+      "buildName": "QBZ-192",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 18.7,
+          "strafeFrames": 18.7,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 19.8,
+          "strafeFrames": 20.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 28,
+          "strafeFrames": 29.3,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 95,
+          "strafeKillDisplay": "95%"
+        },
+        "40": {
+          "stillFrames": 35.4,
+          "strafeFrames": 39.2,
+          "stillKillPct": 88,
+          "stillKillDisplay": "88%",
+          "strafeKillPct": 83,
+          "strafeKillDisplay": "83%"
+        },
+        "60": {
+          "stillFrames": 44.4,
+          "strafeFrames": 49.1,
+          "stillKillPct": 45,
+          "stillKillDisplay": "45%",
+          "strafeKillPct": 31,
+          "strafeKillDisplay": "31%"
+        },
+        "75": {
+          "stillFrames": 48,
+          "strafeFrames": 52.7,
+          "stillKillPct": 19,
+          "stillKillDisplay": "19%",
+          "strafeKillPct": 12,
+          "strafeKillDisplay": "12%"
+        }
+      }
+    },
+    {
+      "id": "grt-burst",
+      "weapon": "GRT burst",
+      "buildName": "GRT-BC, burst",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 19.4,
+          "strafeFrames": 19.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 20.6,
+          "strafeFrames": 21,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 29,
+          "strafeFrames": 31.9,
+          "stillKillPct": 94,
+          "stillKillDisplay": "94%",
+          "strafeKillPct": 95,
+          "strafeKillDisplay": "95%"
+        },
+        "40": {
+          "stillFrames": 36.7,
+          "strafeFrames": 40.4,
+          "stillKillPct": 89,
+          "stillKillDisplay": "89%",
+          "strafeKillPct": 88,
+          "strafeKillDisplay": "88%"
+        },
+        "60": {
+          "stillFrames": 47.2,
+          "strafeFrames": 52.5,
+          "stillKillPct": 51,
+          "stillKillDisplay": "51%",
+          "strafeKillPct": 39,
+          "strafeKillDisplay": "39%"
+        },
+        "75": {
+          "stillFrames": 50,
+          "strafeFrames": 57.2,
+          "stillKillPct": 17,
+          "stillKillDisplay": "17%",
+          "strafeKillPct": 14,
+          "strafeKillDisplay": "14%"
+        }
+      }
+    },
+    {
+      "id": "grt-auto",
+      "weapon": "GRT auto",
+      "buildName": "GRT-BC, full auto",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 17.3,
+          "strafeFrames": 17.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 18.7,
+          "strafeFrames": 19.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 30.7,
+          "strafeFrames": 33.8,
+          "stillKillPct": 95,
+          "stillKillDisplay": "95%",
+          "strafeKillPct": 91,
+          "strafeKillDisplay": "91%"
+        },
+        "40": {
+          "stillFrames": 38.2,
+          "strafeFrames": 41.3,
+          "stillKillPct": 76,
+          "stillKillDisplay": "76%",
+          "strafeKillPct": 62,
+          "strafeKillDisplay": "62%"
+        },
+        "60": {
+          "stillFrames": 45.9,
+          "strafeFrames": 48.8,
+          "stillKillPct": 28,
+          "stillKillDisplay": "28%",
+          "strafeKillPct": 16,
+          "strafeKillDisplay": "16%"
+        },
+        "75": {
+          "stillFrames": 49.2,
+          "strafeFrames": 51.7,
+          "stillKillPct": 11,
+          "stillKillDisplay": "11%",
+          "strafeKillPct": 5,
+          "strafeKillDisplay": "5%"
+        }
+      }
+    },
+    {
+      "id": "m277",
+      "weapon": "M277",
+      "buildName": "M277",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 15.4,
+          "strafeFrames": 15.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17.7,
+          "strafeFrames": 18.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 23.8,
+          "strafeFrames": 26.1,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 95,
+          "strafeKillDisplay": "95%"
+        },
+        "40": {
+          "stillFrames": 31.8,
+          "strafeFrames": 35,
+          "stillKillPct": 87,
+          "stillKillDisplay": "87%",
+          "strafeKillPct": 83,
+          "strafeKillDisplay": "83%"
+        },
+        "60": {
+          "stillFrames": 43.6,
+          "strafeFrames": 46.4,
+          "stillKillPct": 46,
+          "stillKillDisplay": "46%",
+          "strafeKillPct": 41,
+          "strafeKillDisplay": "41%"
+        },
+        "75": {
+          "stillFrames": 49,
+          "strafeFrames": 50.8,
+          "stillKillPct": 22,
+          "stillKillDisplay": "22%",
+          "strafeKillPct": 20,
+          "strafeKillDisplay": "20%"
+        }
+      }
+    },
+    {
+      "id": "m417-a2",
+      "weapon": "M417 A2",
+      "buildName": "M417 A2",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 17,
+          "strafeFrames": 17,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 18.4,
+          "strafeFrames": 18.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 29.4,
+          "strafeFrames": 32.4,
+          "stillKillPct": 95,
+          "stillKillDisplay": "95%",
+          "strafeKillPct": 94,
+          "strafeKillDisplay": "94%"
+        },
+        "40": {
+          "stillFrames": 37.9,
+          "strafeFrames": 43.1,
+          "stillKillPct": 88,
+          "stillKillDisplay": "88%",
+          "strafeKillPct": 82,
+          "strafeKillDisplay": "82%"
+        },
+        "60": {
+          "stillFrames": 52.4,
+          "strafeFrames": 56.7,
+          "stillKillPct": 46,
+          "stillKillDisplay": "46%",
+          "strafeKillPct": 34,
+          "strafeKillDisplay": "34%"
+        },
+        "75": {
+          "stillFrames": 57.9,
+          "strafeFrames": 62,
+          "stillKillPct": 19,
+          "stillKillDisplay": "19%",
+          "strafeKillPct": 14,
+          "strafeKillDisplay": "14%"
+        }
+      }
+    },
+    {
+      "id": "sor-300sc",
+      "weapon": "SOR-300SC",
+      "buildName": "SOR-300SC",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 18.6,
+          "strafeFrames": 18.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 19.8,
+          "strafeFrames": 19.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 28.4,
+          "strafeFrames": 30.2,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "40": {
+          "stillFrames": 39.8,
+          "strafeFrames": 45.2,
+          "stillKillPct": 95,
+          "stillKillDisplay": "95%",
+          "strafeKillPct": 93,
+          "strafeKillDisplay": "93%"
+        },
+        "60": {
+          "stillFrames": 53.9,
+          "strafeFrames": 61.9,
+          "stillKillPct": 74,
+          "stillKillDisplay": "74%",
+          "strafeKillPct": 53,
+          "strafeKillDisplay": "53%"
+        },
+        "75": {
+          "stillFrames": 61.2,
+          "strafeFrames": 68.7,
+          "stillKillPct": 44,
+          "stillKillDisplay": "44%",
+          "strafeKillPct": 24,
+          "strafeKillDisplay": "24%"
+        }
+      }
+    },
+    {
+      "id": "sg-553r",
+      "weapon": "SG 553R",
+      "buildName": "SG 553R",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 15.8,
+          "strafeFrames": 15.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17.8,
+          "strafeFrames": 18.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 30.8,
+          "strafeFrames": 34.4,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 94,
+          "strafeKillDisplay": "94%"
+        },
+        "40": {
+          "stillFrames": 48.8,
+          "strafeFrames": 52.7,
+          "stillKillPct": 72,
+          "stillKillDisplay": "72%",
+          "strafeKillPct": 56,
+          "strafeKillDisplay": "56%"
+        },
+        "60": {
+          "stillFrames": 59.5,
+          "strafeFrames": 61.7,
+          "stillKillPct": 22,
+          "stillKillDisplay": "22%",
+          "strafeKillPct": 12,
+          "strafeKillDisplay": "12%"
+        },
+        "75": {
+          "stillFrames": 63.9,
+          "strafeFrames": 65.2,
+          "stillKillPct": 8,
+          "stillKillDisplay": "8%",
+          "strafeKillPct": 3,
+          "strafeKillDisplay": "3%"
+        }
+      }
+    },
+    {
+      "id": "nsw4",
+      "weapon": "NSW4",
+      "buildName": "NSW4",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 16.9,
+          "strafeFrames": 17,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 18.2,
+          "strafeFrames": 18.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 28.2,
+          "strafeFrames": 30.9,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 95,
+          "strafeKillDisplay": "95%"
+        },
+        "40": {
+          "stillFrames": 44.2,
+          "strafeFrames": 48.6,
+          "stillKillPct": 87,
+          "stillKillDisplay": "87%",
+          "strafeKillPct": 81,
+          "strafeKillDisplay": "81%"
+        },
+        "60": {
+          "stillFrames": 56,
+          "strafeFrames": 60.1,
+          "stillKillPct": 40,
+          "stillKillDisplay": "40%",
+          "strafeKillPct": 28,
+          "strafeKillDisplay": "28%"
+        },
+        "75": {
+          "stillFrames": 60.2,
+          "strafeFrames": 64.1,
+          "stillKillPct": 15,
+          "stillKillDisplay": "15%",
+          "strafeKillPct": 10,
+          "strafeKillDisplay": "10%"
+        }
+      }
+    },
+    {
+      "id": "ak-205",
+      "weapon": "AK-205",
+      "buildName": "AK-205",
+      "weaponClass": "Carbines",
+      "distances": {
+        "10": {
+          "stillFrames": 24.9,
+          "strafeFrames": 24.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 25.8,
+          "strafeFrames": 25.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 31.2,
+          "strafeFrames": 31.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 32.6,
+          "strafeFrames": 33.3,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "60": {
+          "stillFrames": 36,
+          "strafeFrames": 38,
+          "stillKillPct": 91,
+          "stillKillDisplay": "91%",
+          "strafeKillPct": 92,
+          "strafeKillDisplay": "92%"
+        },
+        "75": {
+          "stillFrames": 38,
+          "strafeFrames": 43.9,
+          "stillKillPct": 90,
+          "stillKillDisplay": "90%",
+          "strafeKillPct": 85,
+          "strafeKillDisplay": "85%"
+        }
+      }
+    },
+    {
+      "id": "sgx",
+      "weapon": "SGX",
+      "buildName": "SGX",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 18.9,
+          "strafeFrames": 18.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 21.8,
+          "strafeFrames": 22.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 33,
+          "strafeFrames": 35.9,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 93,
+          "strafeKillDisplay": "93%"
+        },
+        "40": {
+          "stillFrames": 47.6,
+          "strafeFrames": 50.4,
+          "stillKillPct": 71,
+          "stillKillDisplay": "71%",
+          "strafeKillPct": 55,
+          "strafeKillDisplay": "55%"
+        },
+        "60": {
+          "stillFrames": 57.3,
+          "strafeFrames": 59.7,
+          "stillKillPct": 20,
+          "stillKillDisplay": "20%",
+          "strafeKillPct": 10,
+          "strafeKillDisplay": "10%"
+        },
+        "75": {
+          "stillFrames": 62.8,
+          "strafeFrames": 65,
+          "stillKillPct": 6,
+          "stillKillDisplay": "6%",
+          "strafeKillPct": 3,
+          "strafeKillDisplay": "3%"
+        }
+      }
+    },
+    {
+      "id": "pw5a3",
+      "weapon": "PW5A3",
+      "buildName": "PW5A3",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 19.2,
+          "strafeFrames": 19.2,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 20.8,
+          "strafeFrames": 21,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 28.7,
+          "strafeFrames": 30.9,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "40": {
+          "stillFrames": 40.7,
+          "strafeFrames": 44.6,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 88,
+          "strafeKillDisplay": "88%"
+        },
+        "60": {
+          "stillFrames": 51.9,
+          "strafeFrames": 55.8,
+          "stillKillPct": 55,
+          "stillKillDisplay": "55%",
+          "strafeKillPct": 36,
+          "strafeKillDisplay": "36%"
+        },
+        "75": {
+          "stillFrames": 56.4,
+          "strafeFrames": 60.7,
+          "stillKillPct": 25,
+          "stillKillDisplay": "25%",
+          "strafeKillPct": 14,
+          "strafeKillDisplay": "14%"
+        }
+      }
+    },
+    {
+      "id": "pp-19",
+      "weapon": "PP-19",
+      "buildName": "PP-19",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 20.4,
+          "strafeFrames": 20.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 21.8,
+          "strafeFrames": 21.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 28.8,
+          "strafeFrames": 30.2,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "40": {
+          "stillFrames": 37.6,
+          "strafeFrames": 41.6,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 94,
+          "strafeKillDisplay": "94%"
+        },
+        "60": {
+          "stillFrames": 47.8,
+          "strafeFrames": 55.2,
+          "stillKillPct": 79,
+          "stillKillDisplay": "79%",
+          "strafeKillPct": 55,
+          "strafeKillDisplay": "55%"
+        },
+        "75": {
+          "stillFrames": 53.6,
+          "strafeFrames": 60.9,
+          "stillKillPct": 51,
+          "stillKillDisplay": "51%",
+          "strafeKillPct": 24,
+          "strafeKillDisplay": "24%"
+        }
+      }
+    },
+    {
+      "id": "scw-10",
+      "weapon": "SCW-10",
+      "buildName": "SCW-10",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 14.3,
+          "strafeFrames": 14.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 16.5,
+          "strafeFrames": 17.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 30.2,
+          "strafeFrames": 33.6,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 88,
+          "strafeKillDisplay": "88%"
+        },
+        "40": {
+          "stillFrames": 46.4,
+          "strafeFrames": 49.3,
+          "stillKillPct": 54,
+          "stillKillDisplay": "54%",
+          "strafeKillPct": 39,
+          "strafeKillDisplay": "39%"
+        },
+        "60": {
+          "stillFrames": 58.7,
+          "strafeFrames": 59.7,
+          "stillKillPct": 4,
+          "stillKillDisplay": "4%",
+          "strafeKillPct": 2,
+          "strafeKillDisplay": "2%"
+        },
+        "75": {
+          "stillFrames": 62.2,
+          "strafeFrames": 62.3,
+          "stillKillPct": 1,
+          "stillKillDisplay": "1%",
+          "strafeKillPct": 0.5,
+          "strafeKillDisplay": "<1%"
+        }
+      }
+    },
+    {
+      "id": "rspr",
+      "weapon": "RSPR",
+      "buildName": "RSPR",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 15.6,
+          "strafeFrames": 15.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17.7,
+          "strafeFrames": 18.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 32.1,
+          "strafeFrames": 35.4,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 90,
+          "strafeKillDisplay": "90%"
+        },
+        "40": {
+          "stillFrames": 50.1,
+          "strafeFrames": 52.9,
+          "stillKillPct": 58,
+          "stillKillDisplay": "58%",
+          "strafeKillPct": 44,
+          "strafeKillDisplay": "44%"
+        },
+        "60": {
+          "stillFrames": 58.8,
+          "strafeFrames": 60.4,
+          "stillKillPct": 12,
+          "stillKillDisplay": "12%",
+          "strafeKillPct": 8,
+          "strafeKillDisplay": "8%"
+        },
+        "75": {
+          "stillFrames": 62.2,
+          "strafeFrames": 63.4,
+          "stillKillPct": 4,
+          "stillKillDisplay": "4%",
+          "strafeKillPct": 2,
+          "strafeKillDisplay": "2%"
+        }
+      }
+    },
+    {
+      "id": "kv9",
+      "weapon": "KV9",
+      "buildName": "KV9",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 14.4,
+          "strafeFrames": 14.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17.7,
+          "strafeFrames": 18.6,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 29.3,
+          "strafeFrames": 31.7,
+          "stillKillPct": 88,
+          "stillKillDisplay": "88%",
+          "strafeKillPct": 82,
+          "strafeKillDisplay": "82%"
+        },
+        "40": {
+          "stillFrames": 39.4,
+          "strafeFrames": 41.3,
+          "stillKillPct": 43,
+          "stillKillDisplay": "43%",
+          "strafeKillPct": 28,
+          "strafeKillDisplay": "28%"
+        },
+        "60": {
+          "stillFrames": 45.6,
+          "strafeFrames": 46.5,
+          "stillKillPct": 7,
+          "stillKillDisplay": "7%",
+          "strafeKillPct": 3,
+          "strafeKillDisplay": "3%"
+        },
+        "75": {
+          "stillFrames": 48.8,
+          "strafeFrames": 50,
+          "stillKillPct": 2,
+          "stillKillDisplay": "2%",
+          "strafeKillPct": 1,
+          "strafeKillDisplay": "1%"
+        }
+      }
+    },
+    {
+      "id": "cz3a1",
+      "weapon": "CZ3A1",
+      "buildName": "CZ3A1",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 15.9,
+          "strafeFrames": 16,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 19.9,
+          "strafeFrames": 20.9,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "30": {
+          "stillFrames": 32.8,
+          "strafeFrames": 35.1,
+          "stillKillPct": 85,
+          "stillKillDisplay": "85%",
+          "strafeKillPct": 80,
+          "strafeKillDisplay": "80%"
+        },
+        "40": {
+          "stillFrames": 43.8,
+          "strafeFrames": 45.5,
+          "stillKillPct": 40,
+          "stillKillDisplay": "40%",
+          "strafeKillPct": 27,
+          "strafeKillDisplay": "27%"
+        },
+        "60": {
+          "stillFrames": 50.4,
+          "strafeFrames": 51.2,
+          "stillKillPct": 6,
+          "stillKillDisplay": "6%",
+          "strafeKillPct": 3,
+          "strafeKillDisplay": "3%"
+        },
+        "75": {
+          "stillFrames": 54.2,
+          "strafeFrames": 54.8,
+          "stillKillPct": 1,
+          "stillKillDisplay": "1%",
+          "strafeKillPct": 1,
+          "strafeKillDisplay": "1%"
+        }
+      }
+    },
+    {
+      "id": "usg-90",
+      "weapon": "USG-90",
+      "buildName": "USG-90",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 20.3,
+          "strafeFrames": 20.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 21.7,
+          "strafeFrames": 22,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 29.4,
+          "strafeFrames": 31.6,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 95,
+          "strafeKillDisplay": "95%"
+        },
+        "40": {
+          "stillFrames": 35.8,
+          "strafeFrames": 38.6,
+          "stillKillPct": 89,
+          "stillKillDisplay": "89%",
+          "strafeKillPct": 85,
+          "strafeKillDisplay": "85%"
+        },
+        "60": {
+          "stillFrames": 44.7,
+          "strafeFrames": 47.9,
+          "stillKillPct": 51,
+          "stillKillDisplay": "51%",
+          "strafeKillPct": 35,
+          "strafeKillDisplay": "35%"
+        },
+        "75": {
+          "stillFrames": 48.9,
+          "strafeFrames": 52.2,
+          "stillKillPct": 22,
+          "stillKillDisplay": "22%",
+          "strafeKillPct": 12,
+          "strafeKillDisplay": "12%"
+        }
+      }
+    },
+    {
+      "id": "pw7a2",
+      "weapon": "PW7A2",
+      "buildName": "PW7A2",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 19.3,
+          "strafeFrames": 19.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 20.5,
+          "strafeFrames": 20.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 25.9,
+          "strafeFrames": 27.9,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "40": {
+          "stillFrames": 30.7,
+          "strafeFrames": 33.7,
+          "stillKillPct": 95,
+          "stillKillDisplay": "95%",
+          "strafeKillPct": 93,
+          "strafeKillDisplay": "93%"
+        },
+        "60": {
+          "stillFrames": 39.5,
+          "strafeFrames": 43.1,
+          "stillKillPct": 68,
+          "stillKillDisplay": "68%",
+          "strafeKillPct": 50,
+          "strafeKillDisplay": "50%"
+        },
+        "75": {
+          "stillFrames": 43,
+          "strafeFrames": 47,
+          "stillKillPct": 38,
+          "stillKillDisplay": "38%",
+          "strafeKillPct": 22,
+          "strafeKillDisplay": "22%"
+        }
+      }
+    },
+    {
+      "id": "umg-40",
+      "weapon": "UMG-40",
+      "buildName": "UMG-40",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 22.6,
+          "strafeFrames": 22.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 23.7,
+          "strafeFrames": 23.7,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 31,
+          "strafeFrames": 32.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "40": {
+          "stillFrames": 34.2,
+          "strafeFrames": 38.1,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "60": {
+          "stillFrames": 45.7,
+          "strafeFrames": 52.7,
+          "stillKillPct": 87,
+          "stillKillDisplay": "87%",
+          "strafeKillPct": 76,
+          "strafeKillDisplay": "76%"
+        },
+        "75": {
+          "stillFrames": 53.5,
+          "strafeFrames": 60.3,
+          "stillKillPct": 67,
+          "stillKillDisplay": "67%",
+          "strafeKillPct": 46,
+          "strafeKillDisplay": "46%"
+        }
+      }
+    },
+    {
+      "id": "sl9-burst",
+      "weapon": "SL9 burst",
+      "buildName": "SL9, burst",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 22.2,
+          "strafeFrames": 22.2,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 23.5,
+          "strafeFrames": 23.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 29.5,
+          "strafeFrames": 29.7,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 37.1,
+          "strafeFrames": 37.6,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "60": {
+          "stillFrames": 40.1,
+          "strafeFrames": 41.7,
+          "stillKillPct": 91,
+          "stillKillDisplay": "91%",
+          "strafeKillPct": 91,
+          "strafeKillDisplay": "91%"
+        },
+        "75": {
+          "stillFrames": 41.3,
+          "strafeFrames": 47,
+          "stillKillPct": 90,
+          "stillKillDisplay": "90%",
+          "strafeKillPct": 90,
+          "strafeKillDisplay": "90%"
+        }
+      }
+    },
+    {
+      "id": "sl9-auto",
+      "weapon": "SL9 auto",
+      "buildName": "SL9, full auto",
+      "weaponClass": "SMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 21.3,
+          "strafeFrames": 21.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 22.3,
+          "strafeFrames": 22.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 28.9,
+          "strafeFrames": 30.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "40": {
+          "stillFrames": 36.3,
+          "strafeFrames": 40.4,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "60": {
+          "stillFrames": 44.4,
+          "strafeFrames": 54.7,
+          "stillKillPct": 91,
+          "stillKillDisplay": "91%",
+          "strafeKillPct": 65,
+          "strafeKillDisplay": "65%"
+        },
+        "75": {
+          "stillFrames": 51.3,
+          "strafeFrames": 61.2,
+          "stillKillPct": 70,
+          "stillKillDisplay": "70%",
+          "strafeKillPct": 32,
+          "strafeKillDisplay": "32%"
+        }
+      }
+    },
+    {
+      "id": "drs-iar",
+      "weapon": "DRS-IAR",
+      "buildName": "DRS-IAR",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 14.3,
+          "strafeFrames": 14.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 15.2,
+          "strafeFrames": 15.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 23.9,
+          "strafeFrames": 26.4,
+          "stillKillPct": 97,
+          "stillKillDisplay": "97%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "40": {
+          "stillFrames": 29.7,
+          "strafeFrames": 34.3,
+          "stillKillPct": 92,
+          "stillKillDisplay": "92%",
+          "strafeKillPct": 87,
+          "strafeKillDisplay": "87%"
+        },
+        "60": {
+          "stillFrames": 41.5,
+          "strafeFrames": 46.1,
+          "stillKillPct": 61,
+          "stillKillDisplay": "61%",
+          "strafeKillPct": 42,
+          "strafeKillDisplay": "42%"
+        },
+        "75": {
+          "stillFrames": 47,
+          "strafeFrames": 50.5,
+          "stillKillPct": 33,
+          "stillKillDisplay": "33%",
+          "strafeKillPct": 20,
+          "strafeKillDisplay": "20%"
+        }
+      }
+    },
+    {
+      "id": "rpkm",
+      "weapon": "RPKM",
+      "buildName": "RPKM",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 19.6,
+          "strafeFrames": 19.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 20.4,
+          "strafeFrames": 20.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 27.4,
+          "strafeFrames": 27.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 30.3,
+          "strafeFrames": 32.3,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "60": {
+          "stillFrames": 41.6,
+          "strafeFrames": 46.7,
+          "stillKillPct": 94,
+          "stillKillDisplay": "94%",
+          "strafeKillPct": 89,
+          "strafeKillDisplay": "89%"
+        },
+        "75": {
+          "stillFrames": 51.5,
+          "strafeFrames": 56.8,
+          "stillKillPct": 81,
+          "stillKillDisplay": "81%",
+          "strafeKillPct": 68,
+          "strafeKillDisplay": "68%"
+        }
+      }
+    },
+    {
+      "id": "kts100",
+      "weapon": "KTS100",
+      "buildName": "KTS100 MK8",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 20.9,
+          "strafeFrames": 20.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 21.5,
+          "strafeFrames": 21.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 28.5,
+          "strafeFrames": 28.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 29.2,
+          "strafeFrames": 29.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "60": {
+          "stillFrames": 32.1,
+          "strafeFrames": 34.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "75": {
+          "stillFrames": 36,
+          "strafeFrames": 40.7,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        }
+      }
+    },
+    {
+      "id": "rpk-74m",
+      "weapon": "RPK-74M",
+      "buildName": "RPK-74M",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 20.6,
+          "strafeFrames": 20.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 21.2,
+          "strafeFrames": 21.2,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 27.1,
+          "strafeFrames": 27.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 28.2,
+          "strafeFrames": 29,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "60": {
+          "stillFrames": 32.6,
+          "strafeFrames": 35.1,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 95,
+          "strafeKillDisplay": "95%"
+        },
+        "75": {
+          "stillFrames": 37.3,
+          "strafeFrames": 41.9,
+          "stillKillPct": 92,
+          "stillKillDisplay": "92%",
+          "strafeKillPct": 88,
+          "strafeKillDisplay": "88%"
+        }
+      }
+    },
+    {
+      "id": "l110",
+      "weapon": "L110",
+      "buildName": "L110",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 15.2,
+          "strafeFrames": 15.2,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 15.9,
+          "strafeFrames": 16.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 22.9,
+          "strafeFrames": 25,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "40": {
+          "stillFrames": 26.3,
+          "strafeFrames": 31.3,
+          "stillKillPct": 97,
+          "stillKillDisplay": "97%",
+          "strafeKillPct": 94,
+          "strafeKillDisplay": "94%"
+        },
+        "60": {
+          "stillFrames": 37,
+          "strafeFrames": 45.8,
+          "stillKillPct": 86,
+          "stillKillDisplay": "86%",
+          "strafeKillPct": 64,
+          "strafeKillDisplay": "64%"
+        },
+        "75": {
+          "stillFrames": 44.5,
+          "strafeFrames": 51.9,
+          "stillKillPct": 66,
+          "stillKillDisplay": "66%",
+          "strafeKillPct": 35,
+          "strafeKillDisplay": "35%"
+        }
+      }
+    },
+    {
+      "id": "m123k",
+      "weapon": "M123K",
+      "buildName": "M123K",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 13.3,
+          "strafeFrames": 13.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 14.6,
+          "strafeFrames": 15,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 23.8,
+          "strafeFrames": 26.5,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 97,
+          "strafeKillDisplay": "97%"
+        },
+        "40": {
+          "stillFrames": 29.8,
+          "strafeFrames": 34.2,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 88,
+          "strafeKillDisplay": "88%"
+        },
+        "60": {
+          "stillFrames": 41,
+          "strafeFrames": 45.1,
+          "stillKillPct": 64,
+          "stillKillDisplay": "64%",
+          "strafeKillPct": 44,
+          "strafeKillDisplay": "44%"
+        },
+        "75": {
+          "stillFrames": 46.3,
+          "strafeFrames": 49.4,
+          "stillKillPct": 37,
+          "stillKillDisplay": "37%",
+          "strafeKillPct": 20,
+          "strafeKillDisplay": "20%"
+        }
+      }
+    },
+    {
+      "id": "m250",
+      "weapon": "M250",
+      "buildName": "M250",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 16.1,
+          "strafeFrames": 16.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 17.1,
+          "strafeFrames": 17.7,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 19.9,
+          "strafeFrames": 22.1,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "40": {
+          "stillFrames": 24.7,
+          "strafeFrames": 29.1,
+          "stillKillPct": 97,
+          "stillKillDisplay": "97%",
+          "strafeKillPct": 94,
+          "strafeKillDisplay": "94%"
+        },
+        "60": {
+          "stillFrames": 36.9,
+          "strafeFrames": 43.6,
+          "stillKillPct": 83,
+          "stillKillDisplay": "83%",
+          "strafeKillPct": 68,
+          "strafeKillDisplay": "68%"
+        },
+        "75": {
+          "stillFrames": 44.6,
+          "strafeFrames": 49.9,
+          "stillKillPct": 62,
+          "stillKillDisplay": "62%",
+          "strafeKillPct": 43,
+          "strafeKillDisplay": "43%"
+        }
+      }
+    },
+    {
+      "id": "m-60",
+      "weapon": "M/60",
+      "buildName": "M/60",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 14,
+          "strafeFrames": 14,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 14.8,
+          "strafeFrames": 14.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 24.5,
+          "strafeFrames": 27.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "40": {
+          "stillFrames": 29.5,
+          "strafeFrames": 36.3,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "60": {
+          "stillFrames": 45,
+          "strafeFrames": 55.8,
+          "stillKillPct": 88,
+          "stillKillDisplay": "88%",
+          "strafeKillPct": 72,
+          "strafeKillDisplay": "72%"
+        },
+        "75": {
+          "stillFrames": 55.4,
+          "strafeFrames": 63.9,
+          "stillKillPct": 71,
+          "stillKillDisplay": "71%",
+          "strafeKillPct": 47,
+          "strafeKillDisplay": "47%"
+        }
+      }
+    },
+    {
+      "id": "m240l",
+      "weapon": "M240L",
+      "buildName": "M240L",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 12.8,
+          "strafeFrames": 12.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 14.1,
+          "strafeFrames": 14.7,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 23.5,
+          "strafeFrames": 26.9,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 97,
+          "strafeKillDisplay": "97%"
+        },
+        "40": {
+          "stillFrames": 29.9,
+          "strafeFrames": 36.9,
+          "stillKillPct": 96,
+          "stillKillDisplay": "96%",
+          "strafeKillPct": 91,
+          "strafeKillDisplay": "91%"
+        },
+        "60": {
+          "stillFrames": 45.4,
+          "strafeFrames": 52.8,
+          "stillKillPct": 74,
+          "stillKillDisplay": "74%",
+          "strafeKillPct": 55,
+          "strafeKillDisplay": "55%"
+        },
+        "75": {
+          "stillFrames": 53.1,
+          "strafeFrames": 59.2,
+          "stillKillPct": 50,
+          "stillKillDisplay": "50%",
+          "strafeKillPct": 31,
+          "strafeKillDisplay": "31%"
+        }
+      }
+    },
+    {
+      "id": "m121-a2",
+      "weapon": "M121 A2",
+      "buildName": "M121 A2",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 11.9,
+          "strafeFrames": 11.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 13.3,
+          "strafeFrames": 13.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 23,
+          "strafeFrames": 26.4,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "40": {
+          "stillFrames": 30,
+          "strafeFrames": 36.5,
+          "stillKillPct": 93,
+          "stillKillDisplay": "93%",
+          "strafeKillPct": 87,
+          "strafeKillDisplay": "87%"
+        },
+        "60": {
+          "stillFrames": 44.2,
+          "strafeFrames": 50.2,
+          "stillKillPct": 65,
+          "stillKillDisplay": "65%",
+          "strafeKillPct": 47,
+          "strafeKillDisplay": "47%"
+        },
+        "75": {
+          "stillFrames": 50.7,
+          "strafeFrames": 55.7,
+          "stillKillPct": 40,
+          "stillKillDisplay": "40%",
+          "strafeKillPct": 25,
+          "strafeKillDisplay": "25%"
+        }
+      }
+    },
+    {
+      "id": "z84m",
+      "weapon": "Z84M",
+      "buildName": "Z84M",
+      "weaponClass": "LMGs",
+      "distances": {
+        "10": {
+          "stillFrames": 11.2,
+          "strafeFrames": 11.3,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 14.5,
+          "strafeFrames": 15.2,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 29.9,
+          "strafeFrames": 32.7,
+          "stillKillPct": 95,
+          "stillKillDisplay": "95%",
+          "strafeKillPct": 93,
+          "strafeKillDisplay": "93%"
+        },
+        "40": {
+          "stillFrames": 39,
+          "strafeFrames": 42,
+          "stillKillPct": 83,
+          "stillKillDisplay": "83%",
+          "strafeKillPct": 76,
+          "strafeKillDisplay": "76%"
+        },
+        "60": {
+          "stillFrames": 50.3,
+          "strafeFrames": 52.3,
+          "stillKillPct": 43,
+          "stillKillDisplay": "43%",
+          "strafeKillPct": 32,
+          "strafeKillDisplay": "32%"
+        },
+        "75": {
+          "stillFrames": 54.9,
+          "strafeFrames": 56.4,
+          "stillKillPct": 23,
+          "stillKillDisplay": "23%",
+          "strafeKillPct": 15,
+          "strafeKillDisplay": "15%"
+        }
+      }
+    },
+    {
+      "id": "lmr27",
+      "weapon": "LMR27",
+      "buildName": "LMR27",
+      "weaponClass": "DMRs",
+      "distances": {
+        "10": {
+          "stillFrames": 24,
+          "strafeFrames": 24,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 24.8,
+          "strafeFrames": 24.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 25.6,
+          "strafeFrames": 26,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 26.5,
+          "strafeFrames": 27.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "60": {
+          "stillFrames": 28.9,
+          "strafeFrames": 33.7,
+          "stillKillPct": 91,
+          "stillKillDisplay": "91%",
+          "strafeKillPct": 93,
+          "strafeKillDisplay": "93%"
+        },
+        "75": {
+          "stillFrames": 33.5,
+          "strafeFrames": 40.7,
+          "stillKillPct": 90,
+          "stillKillDisplay": "90%",
+          "strafeKillPct": 89,
+          "strafeKillDisplay": "89%"
+        }
+      }
+    },
+    {
+      "id": "grt-cps",
+      "weapon": "GRT-CPS",
+      "buildName": "GRT-CPS",
+      "weaponClass": "DMRs",
+      "distances": {
+        "10": {
+          "stillFrames": 28.8,
+          "strafeFrames": 28.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 29.6,
+          "strafeFrames": 29.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 31.5,
+          "strafeFrames": 31.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 32.4,
+          "strafeFrames": 34.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "60": {
+          "stillFrames": 35.1,
+          "strafeFrames": 38.3,
+          "stillKillPct": 91,
+          "stillKillDisplay": "91%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "75": {
+          "stillFrames": 35.5,
+          "strafeFrames": 42.6,
+          "stillKillPct": 90,
+          "stillKillDisplay": "90%",
+          "strafeKillPct": 93,
+          "strafeKillDisplay": "93%"
+        }
+      }
+    },
+    {
+      "id": "svk-8-6",
+      "weapon": "SVK-8.6",
+      "buildName": "SVK-8.6",
+      "weaponClass": "DMRs",
+      "distances": {
+        "10": {
+          "stillFrames": 24.9,
+          "strafeFrames": 24.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 25.8,
+          "strafeFrames": 25.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 26.8,
+          "strafeFrames": 27.1,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "40": {
+          "stillFrames": 27.8,
+          "strafeFrames": 29.8,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "60": {
+          "stillFrames": 31.4,
+          "strafeFrames": 37,
+          "stillKillPct": 98,
+          "stillKillDisplay": "98%",
+          "strafeKillPct": 98,
+          "strafeKillDisplay": "98%"
+        },
+        "75": {
+          "stillFrames": 32.4,
+          "strafeFrames": 42.8,
+          "stillKillPct": 94,
+          "stillKillDisplay": "94%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        }
+      }
+    },
+    {
+      "id": "vssm-auto",
+      "weapon": "VSSM auto",
+      "buildName": "VSSM, full auto",
+      "weaponClass": "DMRs",
+      "distances": {
+        "10": {
+          "stillFrames": 15.1,
+          "strafeFrames": 15.2,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 19.7,
+          "strafeFrames": 21.4,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "30": {
+          "stillFrames": 34.8,
+          "strafeFrames": 38.8,
+          "stillKillPct": 89,
+          "stillKillDisplay": "89%",
+          "strafeKillPct": 79,
+          "strafeKillDisplay": "79%"
+        },
+        "40": {
+          "stillFrames": 45.9,
+          "strafeFrames": 49.5,
+          "stillKillPct": 57,
+          "stillKillDisplay": "57%",
+          "strafeKillPct": 36,
+          "strafeKillDisplay": "36%"
+        },
+        "60": {
+          "stillFrames": 54.7,
+          "strafeFrames": 56.7,
+          "stillKillPct": 16,
+          "stillKillDisplay": "16%",
+          "strafeKillPct": 7,
+          "strafeKillDisplay": "7%"
+        },
+        "75": {
+          "stillFrames": 58.6,
+          "strafeFrames": 60.8,
+          "stillKillPct": 6,
+          "stillKillDisplay": "6%",
+          "strafeKillPct": 2,
+          "strafeKillDisplay": "2%"
+        }
+      }
+    },
+    {
+      "id": "m39-emr",
+      "weapon": "M39 EMR",
+      "buildName": "M39 EMR",
+      "weaponClass": "DMRs",
+      "distances": {
+        "10": {
+          "stillFrames": 27.4,
+          "strafeFrames": 27.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 28.2,
+          "strafeFrames": 28.5,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 29.7,
+          "strafeFrames": 30.3,
+          "stillKillPct": 95,
+          "stillKillDisplay": "95%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "40": {
+          "stillFrames": 32.9,
+          "strafeFrames": 32.5,
+          "stillKillPct": 90,
+          "stillKillDisplay": "90%",
+          "strafeKillPct": 92,
+          "strafeKillDisplay": "92%"
+        },
+        "60": {
+          "stillFrames": 31.2,
+          "strafeFrames": 46.5,
+          "stillKillPct": 90,
+          "stillKillDisplay": "90%",
+          "strafeKillPct": 90,
+          "strafeKillDisplay": "90%"
+        },
+        "75": {
+          "stillFrames": 25.3,
+          "strafeFrames": 65.5,
+          "stillKillPct": 61,
+          "stillKillDisplay": "61%",
+          "strafeKillPct": 78,
+          "strafeKillDisplay": "78%"
+        }
+      }
+    },
+    {
+      "id": "svdm",
+      "weapon": "SVDM",
+      "buildName": "SVDM",
+      "weaponClass": "DMRs",
+      "distances": {
+        "10": {
+          "stillFrames": 23.4,
+          "strafeFrames": 23.4,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 24.1,
+          "strafeFrames": 24.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 25.5,
+          "strafeFrames": 28.1,
+          "stillKillPct": 94,
+          "stillKillDisplay": "94%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "40": {
+          "stillFrames": 30.8,
+          "strafeFrames": 34.3,
+          "stillKillPct": 90,
+          "stillKillDisplay": "90%",
+          "strafeKillPct": 92,
+          "strafeKillDisplay": "92%"
+        },
+        "60": {
+          "stillFrames": 38.3,
+          "strafeFrames": 47.8,
+          "stillKillPct": 81,
+          "stillKillDisplay": "81%",
+          "strafeKillPct": 76,
+          "strafeKillDisplay": "76%"
+        },
+        "75": {
+          "stillFrames": 23.2,
+          "strafeFrames": 53.3,
+          "stillKillPct": 37,
+          "stillKillDisplay": "37%",
+          "strafeKillPct": 50,
+          "strafeKillDisplay": "50%"
+        }
+      }
+    },
+    {
+      "id": "mk-1-mod-0",
+      "weapon": "Mk 1 Mod 0",
+      "buildName": "Mk 1 Mod 0",
+      "weaponClass": "DMRs",
+      "distances": {
+        "10": {
+          "stillFrames": 27.6,
+          "strafeFrames": 27.6,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "20": {
+          "stillFrames": 28.7,
+          "strafeFrames": 28.9,
+          "stillKillPct": 100,
+          "stillKillDisplay": "100%",
+          "strafeKillPct": 100,
+          "strafeKillDisplay": "100%"
+        },
+        "30": {
+          "stillFrames": 30.5,
+          "strafeFrames": 31.7,
+          "stillKillPct": 99,
+          "stillKillDisplay": "99%",
+          "strafeKillPct": 99,
+          "strafeKillDisplay": "99%"
+        },
+        "40": {
+          "stillFrames": 32.2,
+          "strafeFrames": 35.3,
+          "stillKillPct": 91,
+          "stillKillDisplay": "91%",
+          "strafeKillPct": 96,
+          "strafeKillDisplay": "96%"
+        },
+        "60": {
+          "stillFrames": 43.2,
+          "strafeFrames": 49,
+          "stillKillPct": 90,
+          "stillKillDisplay": "90%",
+          "strafeKillPct": 90,
+          "strafeKillDisplay": "90%"
+        },
+        "75": {
+          "stillFrames": 48.2,
+          "strafeFrames": 60.6,
+          "stillKillPct": 87,
+          "stillKillDisplay": "87%",
+          "strafeKillPct": 80,
+          "strafeKillDisplay": "80%"
+        }
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "ars-b36a4",
+      "name": "B36A4",
+      "weaponClass": "ARs",
+      "rpm": 720,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Slim Handstop",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "The fastest of the four 26.05 damage ARs that take ST. Three headshots kill through 75 m. More importantly, through 21 m you can hit two heads and a chest and still kill in three. I wouldn’t give that up for more recoil reduction.",
+      "ftkId": "b36a4"
+    },
+    {
+      "id": "ars-ef88",
+      "name": "EF88",
+      "weaponClass": "ARs",
+      "rpm": 675,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Cryo",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd",
+        "Mag Catch"
+      ],
+      "altVariants": [],
+      "notes": "At 40 m Cryo beats Light Extended for kills in eight shots whether you stand still (86% vs 77%) or strafe (73% vs 69%). Light Extended gets you 905 m/s instead of 724 and 0.13° moving spread. I’d take Cryo and put the five points in Mag Catch.",
+      "ftkId": "ef88"
+    },
+    {
+      "id": "ars-l85a3",
+      "name": "L85A3",
+      "weaponClass": "ARs",
+      "rpm": 635,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Slim Handstop",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "At 60 m the L85 kills in 15 rounds 76% of the time against 62% for the AUG and 50% for the B36. At 20 m it’s 26 ms slower than the B36. I’d take it over either for sustained fire at range.",
+      "ftkId": "l85a3"
+    },
+    {
+      "id": "ars-sor-556-mk2",
+      "name": "SOR-556 Mk2",
+      "weaponClass": "ARs",
+      "rpm": 568,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Slim Handstop",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Alt setup",
+          "note": "The 20 gives you 200 ms ADS and 0."
+        }
+      ],
+      "notes": "I’d happily magdump this at 60 m. With the 30 I get 92% in 15 shots. The 20 gives you 200 ms ADS and 0.13° moving spread. Strafing at 60 m, that takes you from 61% to 81% by shot eight. For single fire, run Extended, the 20 and Match Trigger, and drop the handstop. At 400 RPM that averages 669 ms at 75 m against 808 ms on the 30-round auto.",
+      "ftkId": "sor-556"
+    },
+    {
+      "id": "ars-mk-24",
+      "name": "Mk 24",
+      "weaponClass": "ARs",
+      "rpm": 635,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.13,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Alloy Vertical",
+        "Violet",
+        "Hollow Point",
+        "20 rd"
+      ],
+      "altVariants": [],
+      "notes": "Same ROF as the L85, but the Mk 24 keeps its 4BTK through 75 m. HP gives it a 1.8× headshot multiplier. I’d keep Alloy and Violet over Rubberized alone. At 40 m Rubberized wins standing still, 88% to 86% in eight shots. Strafing, Alloy wins 81% to 74%. Alloy pulls ahead once you strafe in 23% of attempts.",
+      "ftkId": "mk-24"
+    },
+    {
+      "id": "ars-ak4d",
+      "name": "AK4D",
+      "weaponClass": "ARs",
+      "rpm": 514,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Slim Handstop",
+        "Violet",
+        "Hollow Point",
+        "20 rd"
+      ],
+      "altVariants": [],
+      "notes": "3BTK through 21 m like the TR-7, with considerably less difficulty landing the third shot. With HP two headshots kill through 21 m and two heads and a chest kill through 75 m. I’d use this if you can live with 20 rounds.",
+      "ftkId": "ak4d"
+    },
+    {
+      "id": "ars-tr-7",
+      "name": "TR-7",
+      "weaponClass": "ARs",
+      "rpm": 720,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Rubberized Vertical",
+        "Standard",
+        "20 rd"
+      ],
+      "altVariants": [],
+      "notes": "3BTK at 720 RPM through 21 m. At 15 m it averages 218 ms against 240 for the AK4D. By 20 m the AK4D is already quicker, 248 ms against 262, because it lands the third shot more consistently.",
+      "ftkId": "tr-7"
+    },
+    {
+      "id": "ars-m433",
+      "name": "M433",
+      "weaponClass": "ARs",
+      "rpm": 831,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Rubberized Vertical",
+        "Standard",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "At 30 m Stippled wins if you stand still. Rubberized takes the lead at 31% strafing and Alloy at 47%, going by kills in eight shots. At 50% strafing I get 63.8% with Alloy and 63.6% with Rubberized. I’d use either. M433 at 30 m. Kills by shot eight with Hybrid Suppressor L, Standard ammo and 30 rounds.",
+      "ftkId": "m433"
+    },
+    {
+      "id": "ars-vcr-2",
+      "name": "VCR-2",
+      "weaponClass": "ARs",
+      "rpm": 900,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Rubberized Vertical",
+        "Standard",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "Same build and damage model as the M433. The extra 69 RPM save 17 ms on a four-shot kill. At 40 m the VCR kills in 15 rounds 58% of the time against 67% for the M433. I prefer the M433.",
+      "ftkId": "vcr-2"
+    },
+    {
+      "id": "ars-kord-6p67",
+      "name": "KORD 6P67",
+      "weaponClass": "ARs",
+      "rpm": 900,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Standard Suppressor",
+        "Cryo",
+        "Alloy Vertical",
+        "Violet",
+        "Hollow Point",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "With two headshots, HP gets you a 4BTK through 21 m and a 5BTK through 75 m. Heavy and Ribbed Stubby give identical results to Cryo and Alloy Vertical on this gun. Pick whichever viewmodel you prefer.",
+      "ftkId": "kord-6p67"
+    },
+    {
+      "id": "ars-m16a4-burst",
+      "name": "M16A4, burst",
+      "weaponClass": "ARs",
+      "rpm": 771,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Ribbed Stubby",
+        "Violet",
+        "Standard",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "With the next burst buffered, the fourth shot comes 33 ms later than it does on full auto. At 40 m burst kills in 15 shots 93% of the time against 72% for auto.",
+      "ftkId": "m16-burst"
+    },
+    {
+      "id": "ars-m16a4-full-auto",
+      "name": "M16A4, full auto",
+      "weaponClass": "ARs",
+      "rpm": 771,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.32,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Cryo",
+        "Lightweight",
+        "30 rd",
+        "Full Auto"
+      ],
+      "altVariants": [],
+      "notes": "I wouldn’t bother. You’re spending 25 points to save 8 ms at 20 m. At 40 m the burst M16 kills in eight shots 77% of the time against 40% for full auto. If you want a 771 RPM automatic with the same damage model, play Support and use the DRS.",
+      "ftkId": "m16-auto"
+    },
+    {
+      "id": "ars-nvo-228e",
+      "name": "NVO-228E",
+      "weaponClass": "ARs",
+      "rpm": 655,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Cryo",
+        "Alloy Vertical",
+        "Violet",
+        "Standard",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "Same damage and ROF as the M417. The 30-round mag is the reason to use the NVO. The 20 gets you 200 ms ADS and 0.13° moving spread. Strafing at 40 m it kills in eight shots 76% of the time against 65% with the 30. I’d still take the TR-7 for the 3BTK out to 21 m instead of 9.",
+      "ftkId": "nvo-228e"
+    },
+    {
+      "id": "carbines-m4a1",
+      "name": "M4A1",
+      "weaponClass": "Carbines",
+      "rpm": 900,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Alloy Vertical",
+        "Hollow Point",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "From 10–21 m HP gives you a three-headshot kill. One head and three chests still only do 98.53 damage. Two heads and two chests already kill with Standard ammo. I’d take HP if you start on the head regularly and Violet if you generally aim center mass.",
+      "ftkId": "m4a1"
+    },
+    {
+      "id": "carbines-brod-3",
+      "name": "BROD 3",
+      "weaponClass": "Carbines",
+      "rpm": 831,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Alloy Vertical",
+        "Hollow Point",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "69 RPM slower than the M4. The recoil magnitude is similar, but you get less horizontal variation. At 40 m the BROD kills in 15 rounds 67% of the time against 53% for the M4.",
+      "ftkId": "brod-3"
+    },
+    {
+      "id": "carbines-qbz-192",
+      "name": "QBZ-192",
+      "weaponClass": "Carbines",
+      "rpm": 771,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Cryo",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "From 10–21 m both HP and ST kill in three headshots. One head and three chests do 103.49 with ST and 98.53 with HP. Drop Alloy and swap Basic for Cryo to fit ST. At 40 m both builds kill in eight shots about 65% of the time standing still. Strafing, ST wins 49% to 41%.",
+      "ftkId": "qbz-192"
+    },
+    {
+      "id": "carbines-grt-bc-burst",
+      "name": "GRT-BC, burst",
+      "weaponClass": "Carbines",
+      "rpm": 831,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Standard Suppressor",
+        "Light",
+        "Alloy Vertical",
+        "Hollow Point",
+        "30 rd",
+        "Burst Mode"
+      ],
+      "altVariants": [],
+      "notes": "Three headshots kill in one burst from 10–21 m. At 20 m starting on the head, I get 57% one-burst kills strafing against 44% with Long, Extended and Folding Stubby. Standing still it’s 81% against 86%. If six full bursts are enough, keep Standard Suppressor and HP and run Extended, 6H64 Vertical, Violet and the 20. At 40 m that gets 76.4% by shot eight against 61.5% with the 30.",
+      "ftkId": "grt-burst"
+    },
+    {
+      "id": "carbines-grt-bc-full-auto",
+      "name": "GRT-BC, full auto",
+      "weaponClass": "Carbines",
+      "rpm": 831,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Long Suppressor",
+        "Extended",
+        "Ribbed Stubby",
+        "Violet",
+        "Hollow Point",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "At 20 m full auto averages 318 ms against 347 for burst. At 40 m burst kills in 15 shots 89% of the time against 69% for auto. For 704 m/s on burst, use this build with Standard ammo and Burst Mode. You lose the three-headshot kill at 10–21 m.",
+      "ftkId": "grt-auto"
+    },
+    {
+      "id": "carbines-m277",
+      "name": "M277",
+      "weaponClass": "Carbines",
+      "rpm": 720,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Ribbed Stubby",
+        "Violet",
+        "Standard",
+        "20 rd"
+      ],
+      "altVariants": [],
+      "notes": "The best damage model of the 4BTK carbines. At 30 m the M277 averages 416 ms, the M4 560 ms. Heavy Extended and Ribbed Stubby also beat Light and Rubberized Vertical at 40 m. Main drawbacks are the 20-round mag and 200 ms sprint-out.",
+      "ftkId": "m277"
+    },
+    {
+      "id": "carbines-m417-a2",
+      "name": "M417 A2",
+      "weaponClass": "Carbines",
+      "rpm": 655,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Cryo",
+        "Alloy Vertical",
+        "Violet",
+        "Standard",
+        "20 rd"
+      ],
+      "altVariants": [],
+      "notes": "HP does very little in the 10–21 m range. Two heads and an arm with Standard ammo already do 100.027 damage. Switching from Basic and Rubberized to Cryo and Alloy raises the 40 m kill rate from 78% to 85%.",
+      "ftkId": "m417-a2"
+    },
+    {
+      "id": "carbines-sor-300sc",
+      "name": "SOR-300SC",
+      "weaponClass": "Carbines",
+      "rpm": 600,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Cryo",
+        "Violet",
+        "Hollow Point",
+        "30 rd",
+        "Rail Cover"
+      ],
+      "altVariants": [],
+      "notes": "One of the better uses of HP. Two heads and a chest do 98.99 damage with Standard ammo and 107.85 with HP from 10–21 m. I’d use it over the SG 553R if I expected to do much shooting past that. It also has a 133 ms sprint-out.",
+      "ftkId": "sor-300sc"
+    },
+    {
+      "id": "carbines-sg-553r",
+      "name": "SG 553R",
+      "weaponClass": "Carbines",
+      "rpm": 720,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Rubberized Vertical",
+        "Standard",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "Same chest damage as the SOR, 120 RPM faster, substantially worse past 30 m. Keep Rubberized. The extra moving accuracy you could get with Violet doesn’t do much for a gun this inaccurate at range.",
+      "ftkId": "sg-553r"
+    },
+    {
+      "id": "carbines-nsw4",
+      "name": "NSW4",
+      "weaponClass": "Carbines",
+      "rpm": 655,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Standard Suppressor",
+        "Heavy",
+        "Ribbed Stubby",
+        "Violet",
+        "Supersonic",
+        "30 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Alt setup",
+          "note": "For 0.13° at 200 ms ADS, use Hybrid L, Heavy, Alloy Vertical, Violet, Supersonic and the regular 20."
+        }
+      ],
+      "notes": "Two heads and a chest kill at 10–21 m with Supersonic. Strafing at 40 m, Standard and Ribbed Stubby get 39% by shot eight against 33% with Hybrid L and Folding Stubby. Standing still it’s 55% against 65%. Cryo and Alloy Vertical give the same stats as Heavy and Ribbed Stubby here. For 0.13° at 200 ms ADS, use Hybrid L, Heavy, Alloy Vertical, Violet, Supersonic and the regular 20.",
+      "ftkId": "nsw4"
+    },
+    {
+      "id": "carbines-ak-205",
+      "name": "AK-205",
+      "weaponClass": "Carbines",
+      "rpm": 720,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.13,
+      "attachments": [
+        "Lightened Suppressor",
+        "Light",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "By far the most accurate of these at range, with correspondingly awful close-range damage. Three headshots with ST only do 95.8 damage at 10–21 m. One head and four chests kill, and four headshots kill through 75 m. As a result I’d run ST even if all I did was shoot people in the chest and occasionally hit the head by accident. M4A1 against AK-205. Mean time on kills and chance of killing in 15 shots. At 25 m the M4 is still faster. At 30 m the AK is both faster and more reliable.",
+      "ftkId": "ak-205"
+    },
+    {
+      "id": "smgs-sgx",
+      "name": "SGX",
+      "weaponClass": "SMGs",
+      "rpm": 831,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Short",
+        "120 mW Blue",
+        "Flashlight",
+        "Hollow Point",
+        "30 rd",
+        "Rail Cover"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Short",
+            "50 mW Green",
+            "Flashlight",
+            "Standard",
+            "30 rd",
+            "Rail Cover"
+          ]
+        }
+      ],
+      "notes": "I’d hipfire this one. Short and Rail Cover give you 0.595° moving hipfire and 83 ms sprint-out. Hipfiring on the move at 20 m, I get 81.6% by shot eight against 68.1% with Extended, Slim Angled and Standard ammo.",
+      "ftkId": "sgx"
+    },
+    {
+      "id": "smgs-pw5a3",
+      "name": "PW5A3",
+      "weaponClass": "SMGs",
+      "rpm": 771,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Cryo",
+        "120 mW Blue",
+        "Synthetic Tip",
+        "30 rd",
+        "Mag Catch"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Basic",
+            "120 mW Blue",
+            "Hollow Point",
+            "30 rd"
+          ]
+        }
+      ],
+      "notes": "Three headshots at 10–21 m do 111.62 damage with Synthetic Tip and 97.36 with HP. At 20 m I get 348 ms against 362 suppressed. On either this or the PP-19, swapping Cryo and Mag Catch for Extended and Slim Angled saves about 10 ms at 20 m.",
+      "ftkId": "pw5a3"
+    },
+    {
+      "id": "smgs-pp-19",
+      "name": "PP-19",
+      "weaponClass": "SMGs",
+      "rpm": 720,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Cryo",
+        "120 mW Blue",
+        "Synthetic Tip",
+        "30 rd",
+        "Mag Catch"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Basic",
+            "120 mW Blue",
+            "Hollow Point",
+            "30 rd"
+          ]
+        }
+      ],
+      "notes": "I’d give up the 51 RPM for the PP-19 at 40 m. Strafing, I get the kill by shot eight 64.5% of the time against 40.5% with the PW5. With Extended and Slim Angled it’s 54% and 32%. On either suppressed build you can swap Basic and HP for Cryo and Standard ammo.",
+      "ftkId": "pp-19"
+    },
+    {
+      "id": "smgs-scw-10",
+      "name": "SCW-10",
+      "weaponClass": "SMGs",
+      "rpm": 800,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Extended",
+        "Slim Angled",
+        "120 mW Blue",
+        "Flashlight",
+        "Standard",
+        "15 rd",
+        "Mag Catch"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Light",
+            "50 mW Green",
+            "Flashlight",
+            "Standard",
+            "15 rd"
+          ]
+        }
+      ],
+      "notes": "3BTK through 9 m at 800 RPM. The 20-round mag doubles sprint-out from 100 to 200 ms. I’d keep the 15 and take Mag Catch. At 20 m I get 283 ms against 298 suppressed.",
+      "ftkId": "scw-10"
+    },
+    {
+      "id": "smgs-rspr",
+      "name": "RSPR",
+      "weaponClass": "SMGs",
+      "rpm": 720,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Extended",
+        "Slim Angled",
+        "120 mW Blue",
+        "Flashlight",
+        "Standard",
+        "20 rd",
+        "Rail Cover"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Light",
+            "50 mW Green",
+            "Flashlight",
+            "Standard",
+            "20 rd"
+          ]
+        }
+      ],
+      "notes": "Same 3BTK range and 0.76° moving hipfire as the SCW. You give up 80 RPM for five more rounds, 566 m/s instead of 498 and an 83 ms sprint-out.",
+      "ftkId": "rspr"
+    },
+    {
+      "id": "smgs-kv9",
+      "name": "KV9",
+      "weaponClass": "SMGs",
+      "rpm": 1080,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Extended",
+        "Slim Angled",
+        "120 mW Blue",
+        "Flashlight",
+        "Standard",
+        "17 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Light",
+            "50 mW Green",
+            "Flashlight",
+            "Standard",
+            "17 rd"
+          ]
+        }
+      ],
+      "notes": "The 17-round mag lasts less than a second. I’d still take it over the 23, which doubles sprint-out from 100 to 200 ms. This one comes to 95 points.",
+      "ftkId": "kv9"
+    },
+    {
+      "id": "smgs-cz3a1",
+      "name": "CZ3A1",
+      "weaponClass": "SMGs",
+      "rpm": 982,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Extended",
+        "Slim Angled",
+        "120 mW Blue",
+        "Flashlight",
+        "Standard",
+        "30 rd",
+        "Mag Catch"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Light",
+            "50 mW Green",
+            "Flashlight",
+            "Standard",
+            "30 rd"
+          ]
+        }
+      ],
+      "notes": "At 20 m I’d take the KV9, 302 ms to 340. If there are two of them I’d take the CZ.",
+      "ftkId": "cz3a1"
+    },
+    {
+      "id": "smgs-usg-90",
+      "name": "USG-90",
+      "weaponClass": "SMGs",
+      "rpm": 900,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Cryo",
+        "120 mW Blue",
+        "Flashlight",
+        "Hollow Point",
+        "50 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Light",
+            "120 mW Blue",
+            "Standard",
+            "50 rd"
+          ]
+        }
+      ],
+      "notes": "5BTK even at point blank. I’d take Flash Hider and Flashlight over Flash Comp. Hipfiring on the move at 15 m I get the kill by shot eight 93.5% of the time against 89.4% with Flash Comp. At 30 m ADSed it’s 78.0% against 79.5%.",
+      "ftkId": "usg-90"
+    },
+    {
+      "id": "smgs-pw7a2",
+      "name": "PW7A2",
+      "weaponClass": "SMGs",
+      "rpm": 947,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Long Suppressor",
+        "Heavy",
+        "Slim Angled",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Unsuppressed",
+          "attachments": [
+            "Flash Hider",
+            "Cryo",
+            "Alloy Vertical",
+            "Violet",
+            "Synthetic Tip",
+            "30 rd",
+            "Mag Catch"
+          ]
+        }
+      ],
+      "notes": "Six chest hits even at point blank, but four headshots kill through 75 m with ST. Heavy and Slim Angled keep the 100 ms sprint-out. Strafing at 40 m I get 53% by shot eight against 47% with Basic and Alloy. I’d use it as a carbine. Moving hipfire starts at 2.255°.",
+      "ftkId": "pw7a2"
+    },
+    {
+      "id": "smgs-umg-40",
+      "name": "UMG-40",
+      "weaponClass": "SMGs",
+      "rpm": 635,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Standard Suppressor",
+        "Heavy Extended",
+        "Slim Angled",
+        "Violet",
+        "Synthetic Tip",
+        "25 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Unsuppressed",
+          "attachments": [
+            "Flash Comp",
+            "Heavy Extended",
+            "Slim Angled",
+            "Violet",
+            "Synthetic Tip",
+            "25 rd"
+          ]
+        }
+      ],
+      "notes": "At 60 m the UMG kills in 15 shots 82% of the time against 59% for the PW7. Heavy Extended keeps 584 m/s and averages 816 ms against 844 with Heavy. Sprint-out goes from 100 to 133 ms. If I only correct sideways drift after I see it, I’d take Long Suppressor and Extended. At 60 m that wins 59% to 50%.",
+      "ftkId": "umg-40"
+    },
+    {
+      "id": "smgs-sl9-burst",
+      "name": "SL9, burst",
+      "weaponClass": "SMGs",
+      "rpm": 771,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.13,
+      "attachments": [
+        "Long Suppressor",
+        "Light",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd",
+        "Burst Mode"
+      ],
+      "altVariants": [
+        {
+          "label": "Unsuppressed",
+          "attachments": [
+            "Flash Hider",
+            "Light",
+            "50 mW Blue",
+            "Synthetic Tip",
+            "30 rd",
+            "Burst Mode"
+          ]
+        }
+      ],
+      "notes": "I’d use burst for the same reason I’d use the PW7 or UMG. Even buffering every pair, moving spread resets to 0.13° between bursts in the sim. Strafing at 60 m I get 81.7% by shot eight against 21.9% on auto. The Flash Hider build still gets 80.7% and cuts moving hipfire spread from 2.255° to 0.98°.",
+      "ftkId": "sl9-burst"
+    },
+    {
+      "id": "smgs-sl9-full-auto",
+      "name": "SL9, full auto",
+      "weaponClass": "SMGs",
+      "rpm": 675,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Flash Hider",
+        "Extended",
+        "Factory Angled",
+        "120 mW Blue",
+        "Synthetic Tip",
+        "30 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Suppressed",
+          "attachments": [
+            "CQB Suppressor",
+            "Basic",
+            "50 mW Green",
+            "Synthetic Tip",
+            "30 rd",
+            "Mag Catch"
+          ]
+        }
+      ],
+      "notes": "I’d run the auto build more as a traditional SMG. Extended and Factory Angled give you 608 m/s, 0.76° moving hipfire and 100 ms sprint-out. Swap both for Light and Mag Catch if you strafe at range. At 40 m on the move I get 86.4% by shot eight with Light, 81.9% with Cryo and 75.7% with Extended.",
+      "ftkId": "sl9-auto"
+    },
+    {
+      "id": "lmgs-drs-iar",
+      "name": "DRS-IAR",
+      "weaponClass": "LMGs",
+      "rpm": 771,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Ribbed Stubby",
+        "Violet",
+        "Standard",
+        "30 rd"
+      ],
+      "altVariants": [],
+      "notes": "The closest thing to a 771 RPM assault rifle on Support. 300 ms base ADS, 250 on Support. Its 4BTK ends at 21 m. I’d keep Standard ammo and the Ribbed Stubby as long as Synthetic Tip is unavailable.",
+      "ftkId": "drs-iar"
+    },
+    {
+      "id": "lmgs-rpkm",
+      "name": "RPKM",
+      "weaponClass": "LMGs",
+      "rpm": 554,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.13,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd",
+        "Aftermarket Buffer"
+      ],
+      "altVariants": [],
+      "notes": "3BTK through 9 m. The more useful result is that ST lets you kill in three headshots through 75 m. It has the same ADS movement speed as the 30-round RPK-74M. The spare five points go to Aftermarket Buffer.",
+      "ftkId": "rpkm"
+    },
+    {
+      "id": "lmgs-kts100-mk8",
+      "name": "KTS100 MK8",
+      "weaponClass": "LMGs",
+      "rpm": 514,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.13,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Slim Handstop",
+        "Violet",
+        "Synthetic Tip",
+        "45 rd"
+      ],
+      "altVariants": [],
+      "notes": "I used to run Long Suppressor and Alloy Vertical. Hybrid Suppressor L and Slim Handstop keep the 45, ST, 0.13° moving spread and 1,010 m/s. Recoil goes from 0.452° to 0.487°. At 40 m the difference is under 1 ms. This one takes 250 ms to ADS before Support and 200 after.",
+      "ftkId": "kts100"
+    },
+    {
+      "id": "lmgs-rpk-74m",
+      "name": "RPK-74M",
+      "weaponClass": "LMGs",
+      "rpm": 686,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.13,
+      "attachments": [
+        "Long Suppressor",
+        "Heavy Extended",
+        "Alloy Vertical",
+        "Violet",
+        "Synthetic Tip",
+        "30 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Alt setup",
+          "note": "Keep Heavy Extended and swap Alloy Vertical for Folding Stubby to fit the 45-round mag."
+        }
+      ],
+      "notes": "Keep Heavy Extended and swap Alloy Vertical for Folding Stubby to fit the 45-round mag. Same recoil, same 1,010 m/s and same 250 ms ADS. The 30 has 0.13° moving spread against 0.32° and strafes 25% faster.",
+      "ftkId": "rpk-74m"
+    },
+    {
+      "id": "lmgs-l110",
+      "name": "L110",
+      "weaponClass": "LMGs",
+      "rpm": 720,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Ribbed Stubby",
+        "Violet",
+        "Standard",
+        "100 rd"
+      ],
+      "altVariants": [],
+      "notes": "My pick of the 100-rounders. At 20 m it loses 20 ms to the M123K. By 40 m it’s 54 ms quicker and by 60 m the kill rate is 75% against 54%.",
+      "ftkId": "l110"
+    },
+    {
+      "id": "lmgs-m123k",
+      "name": "M123K",
+      "weaponClass": "LMGs",
+      "rpm": 831,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Ribbed Stubby",
+        "Violet",
+        "Standard",
+        "100 rd"
+      ],
+      "altVariants": [],
+      "notes": "A 100-round M433 with a 350 ms sprint-out. At 20 m it averages 247 ms once you’re ADSed. If you sprint into somebody, you spend longer waiting to fire than it takes to kill them.",
+      "ftkId": "m123k"
+    },
+    {
+      "id": "lmgs-m250",
+      "name": "M250",
+      "weaponClass": "LMGs",
+      "rpm": 675,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Ribbed Stubby",
+        "Violet",
+        "Standard",
+        "50 rd"
+      ],
+      "altVariants": [],
+      "notes": "4BTK at every distance tested. At 30 m this averages 350 ms against 399 for the L110. I’d take the M250 for single targets and the L110 if I wanted twice the ammunition.",
+      "ftkId": "m250"
+    },
+    {
+      "id": "lmgs-m-60",
+      "name": "M/60",
+      "weaponClass": "LMGs",
+      "rpm": 514,
+      "adsMs": 250,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Slim Handstop",
+        "Violet",
+        "Hollow Point",
+        "50 rd"
+      ],
+      "altVariants": [],
+      "notes": "Worth using HP. Two heads kill through 21 m, two heads and a chest through 75 m. The 50-round belt and Slim Handstop give this one 250 ms ADS and faster ADS movement than the other belt guns here.",
+      "ftkId": "m-60"
+    },
+    {
+      "id": "lmgs-m240l",
+      "name": "M240L",
+      "weaponClass": "LMGs",
+      "rpm": 600,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Standard Suppressor",
+        "Heavy Extended",
+        "Stippled Stubby",
+        "Violet",
+        "Standard",
+        "75 rd"
+      ],
+      "altVariants": [],
+      "notes": "I’d take the lower recoil on a gun that strafes this slowly. Standard and Stippled cut it from 0.718° to 0.639° and save 25 ms standing still at 40 m. If you strafe a lot, Long Suppressor and Ribbed Stubby give you 0.13° moving spread and save 46 ms on the move at 40 m.",
+      "ftkId": "m240l"
+    },
+    {
+      "id": "lmgs-m121-a2",
+      "name": "M121 A2",
+      "weaponClass": "LMGs",
+      "rpm": 655,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Heavy Extended",
+        "Ribbed Stubby",
+        "Violet",
+        "Standard",
+        "50 rd"
+      ],
+      "altVariants": [],
+      "notes": "Same 3BTK range as the M240L at 655 RPM against 600. The M121 is 13 ms faster at 20 m. At 60 m it kills in 15 shots 56% of the time against 65% for the M240L.",
+      "ftkId": "m121-a2"
+    },
+    {
+      "id": "lmgs-z84m",
+      "name": "Z84M",
+      "weaponClass": "LMGs",
+      "rpm": 720,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Standard Suppressor",
+        "Heavy",
+        "Stippled Stubby",
+        "Violet",
+        "Standard",
+        "100 rd Agility"
+      ],
+      "altVariants": [],
+      "notes": "720 RPM, 3BTK through 21 m, 100 rounds. At 40 m standing still, Standard and Stippled beat Long Suppressor and Ribbed Stubby 51% to 45% for kills in eight shots. Strafing, both get 41%. I’d still take the M240L for ADS.",
+      "ftkId": "z84m"
+    },
+    {
+      "id": "lmgs-z84m-hipfire",
+      "name": "Z84M, hipfire",
+      "weaponClass": "LMGs",
+      "rpm": 720,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.32,
+      "attachments": [
+        "No muzzle",
+        "Short",
+        "Canted Vertical",
+        "50 mW Green",
+        "Flashlight",
+        "Standard",
+        "100 rd",
+        "Rail Cover"
+      ],
+      "altVariants": [],
+      "notes": "This is the one I’d actually use. Moving hipfire spread drops from 9.25° to 0.98° and sprint-out from 300 to 167 ms. ADS is still 300 ms. You lose the suppressor and 121 m/s of velocity. Moving ADS spread goes from 0.22° to 0.32°.",
+      "ftkId": null
+    },
+    {
+      "id": "dmrs-lmr27",
+      "name": "LMR27",
+      "weaponClass": "DMRs",
+      "rpm": 450,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Ribbed Stubby",
+        "Standard",
+        "10 rd"
+      ],
+      "altVariants": [],
+      "notes": "Before travel time, four chest hits at 450 RPM take the same 400 ms as two at 150 RPM on the SVK. Missing once costs 133 ms instead of 400. The downside is having ten rounds in a gun that needs four of them to kill.",
+      "ftkId": "lmr27"
+    },
+    {
+      "id": "dmrs-grt-cps",
+      "name": "GRT-CPS",
+      "weaponClass": "DMRs",
+      "rpm": 360,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Basic",
+        "Slim Handstop",
+        "Synthetic Tip",
+        "15 rd"
+      ],
+      "altVariants": [],
+      "notes": "Same chest damage as the LMR, 90 RPM slower. The reason to use it is the 15-round mag with ST. At 22–75 m one head and two chests do 103.125 damage. The LMR with Standard ammo needs two of the three to hit the head at that distance.",
+      "ftkId": "grt-cps"
+    },
+    {
+      "id": "dmrs-svk-8-6",
+      "name": "SVK-8.6",
+      "weaponClass": "DMRs",
+      "rpm": 150,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Basic",
+        "Ribbed Stubby",
+        "Violet",
+        "Standard",
+        "10 rd"
+      ],
+      "altVariants": [],
+      "notes": "Two chest hits kill at every range. At 150 RPM a miss costs 400 ms, so I’d keep Standard ammo and take the two recoil tiers from Ribbed Stubby. At 100 m the SVK still kills within ten shots 92% of the time.",
+      "ftkId": "svk-8-6"
+    },
+    {
+      "id": "dmrs-vssm-full-auto",
+      "name": "VSSM, full auto",
+      "weaponClass": "DMRs",
+      "rpm": 800,
+      "adsMs": 200,
+      "movingSpreadDeg": 0.32,
+      "attachments": [
+        "Suppressed (20 pt)",
+        "Slim Handstop",
+        "Long-Range",
+        "20 rd",
+        "Full Auto"
+      ],
+      "altVariants": [],
+      "notes": "Full Auto gives you the same 800 RPM as the SCW-10 with five more rounds in the mag. The SCW aims 33 ms faster and kills 45 ms faster at 20 m even if you start ADSed.",
+      "ftkId": "vssm-auto"
+    },
+    {
+      "id": "dmrs-m39-emr",
+      "name": "M39 EMR",
+      "weaponClass": "DMRs",
+      "rpm": 257,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Long Suppressor",
+        "Basic",
+        "Alloy Vertical",
+        "Violet",
+        "Hollow Point",
+        "20 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Alt setup",
+          "note": "If you can live with 15 rounds, changing just the mag gets you 0."
+        }
+      ],
+      "notes": "I’d give up 50 ms of ADS for Alloy Vertical. Strafing at 60 m I get the kill in four shots or fewer 66% of the time against 52% with Folding Stubby. Standing still they’re identical. If you can live with 15 rounds, changing just the mag gets you 0.13°, 250 ms ADS and 78% on the same test.",
+      "ftkId": "m39-emr"
+    },
+    {
+      "id": "dmrs-svdm",
+      "name": "SVDM",
+      "weaponClass": "DMRs",
+      "rpm": 300,
+      "adsMs": 300,
+      "movingSpreadDeg": 0.32,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Extended",
+        "Ribbed Stubby",
+        "Hollow Point",
+        "10 rd"
+      ],
+      "altVariants": [],
+      "notes": "At 60 m strafing I get the kill by shot four 44% of the time against 33% with Long Suppressor, Basic and Canted Stubby. I’d stop at 0.32°. Long Suppressor, Light and Alloy Vertical get you 0.22° and 45%, but standing still your chance of killing in ten shots drops from 81% to 68%.",
+      "ftkId": "svdm"
+    },
+    {
+      "id": "dmrs-mk-1-mod-0",
+      "name": "Mk 1 Mod 0",
+      "weaponClass": "DMRs",
+      "rpm": 257,
+      "adsMs": 167,
+      "movingSpreadDeg": 0.22,
+      "attachments": [
+        "Hybrid Suppressor L",
+        "Light",
+        "Ribbed Stubby",
+        "Standard",
+        "10 rd"
+      ],
+      "altVariants": [
+        {
+          "label": "Alt setup",
+          "note": "If you’re already ADSed you can get the same recoil and moving spread with Light Extended, Alloy Vertical and Rail Cover at 200 ms ADS."
+        }
+      ],
+      "notes": "The Mk 1 still does 41.5 damage at 100 m. I’d use Light with Ribbed if you ADS into fights. If you’re already ADSed you can get the same recoil and moving spread with Light Extended, Alloy Vertical and Rail Cover at 200 ms ADS.",
+      "ftkId": "mk-1-mod-0"
+    }
+  ],
+  "featuredComparisons": [
+    {
+      "id": "ars-m433-250-ms-ads",
+      "weaponClass": "ARs",
+      "title": "M433 Builds at 30 m (Moving Spread vs Recoil)",
+      "caption": "M433 at 30 m. Kills by shot eight with Hybrid Suppressor L, Standard ammo and 30 rounds.",
+      "headers": [
+        "M433, 250 ms ADS",
+        "Moving",
+        "Still, by 8",
+        "Strafe, by 8"
+      ],
+      "rows": [
+        [
+          "Extended, Stippled Stubby, Violet",
+          "0.32°",
+          "73.1%",
+          "50.2%"
+        ],
+        [
+          "Light, Rubberized Vertical",
+          "0.22°",
+          "69.9%",
+          "57.4%"
+        ],
+        [
+          "Light, Alloy Vertical, Violet",
+          "0.13°",
+          "66.4%",
+          "61.3%"
+        ]
+      ]
+    },
+    {
+      "id": "carbines-20-m-m4a1",
+      "weaponClass": "Carbines",
+      "title": "M4A1 / BROD 3: Hollow Point vs Standard + Violet (20 m)",
+      "caption": "Keep Alloy Vertical and Light. Replacing HP with Standard ammo and Violet takes moving spread from 0.22° to 0.13°. Here’s how often each setup kills by shots three and five at 20 m while strafing on the M4A1.",
+      "headers": [
+        "20 m, M4A1",
+        "By shot 3",
+        "By shot 5",
+        "Mean time"
+      ],
+      "rows": [
+        [
+          "Standard + Violet, chest start",
+          "0.0%",
+          "81.2%",
+          "323 ms"
+        ],
+        [
+          "HP, chest start",
+          "0.0%",
+          "73.9%",
+          "332 ms"
+        ],
+        [
+          "Standard + Violet, head start",
+          "0.0%",
+          "36.3%",
+          "438 ms"
+        ],
+        [
+          "HP, head start",
+          "42.5%",
+          "68.6%",
+          "296 ms"
+        ]
+      ]
+    },
+    {
+      "id": "carbines-mean-ms-kill",
+      "weaponClass": "Carbines",
+      "title": "M4A1 vs AK-205 (20–40 m)",
+      "caption": "M4A1 against AK-205. Mean time on kills and chance of killing in 15 shots. At 25 m the M4 is still faster. At 30 m the AK is both faster and more reliable.",
+      "headers": [
+        "Mean ms / kill %",
+        "20 m",
+        "25 m",
+        "30 m",
+        "40 m"
+      ],
+      "rows": [
+        [
+          "M4A1",
+          "319 / 99.5%",
+          "488 / 94.4%",
+          "560 / 85.7%",
+          "664 / 52.6%"
+        ],
+        [
+          "AK-205",
+          "429 / 100.0%",
+          "512 / 100.0%",
+          "521 / 100.0%",
+          "549 / 99.2%"
+        ]
+      ]
+    },
+    {
+      "id": "smgs-pp-19",
+      "weaponClass": "SMGs",
+      "title": "PP-19: 30 Rounds vs 20 Fast (Strafing)",
+      "caption": "Strafing throughout. Percentages count all attempts. Mean time is for kills within 15 shots.",
+      "headers": [
+        "PP-19",
+        "By shot 8",
+        "By shot 15",
+        "Mean time"
+      ],
+      "rows": [
+        [
+          "30 m, 30 rd",
+          "96.5%",
+          "98.8%",
+          "503 ms"
+        ],
+        [
+          "30 m, 20 Fast",
+          "98.2%",
+          "99.4%",
+          "488 ms"
+        ],
+        [
+          "40 m, 30 rd",
+          "64.5%",
+          "94.4%",
+          "694 ms"
+        ],
+        [
+          "40 m, 20 Fast",
+          "77.4%",
+          "95.9%",
+          "653 ms"
+        ]
+      ]
+    },
+    {
+      "id": "lmgs-40-m-full-auto",
+      "weaponClass": "LMGs",
+      "title": "RPK-74M: 30 vs 45 Rounds (40 m Full Auto)",
+      "caption": "40 m, full auto. Mean time on kills and percentage of all attempts that kill by shot eight. Mixed aim starts 90% on the chest and 10% on the head.",
+      "headers": [
+        "40 m, full auto",
+        "45 rounds",
+        "By 8",
+        "30 rounds",
+        "By 8"
+      ],
+      "rows": [
+        [
+          "Still, mixed aim",
+          "469 ms",
+          "99.5%",
+          "469 ms",
+          "99.5%"
+        ],
+        [
+          "Strafing, mixed aim",
+          "562 ms",
+          "85.1%",
+          "483 ms",
+          "98.1%"
+        ],
+        [
+          "Strafing, chest start",
+          "549 ms",
+          "91.6%",
+          "484 ms",
+          "100.0%"
+        ],
+        [
+          "Strafing, head start",
+          "761 ms",
+          "26.4%",
+          "474 ms",
+          "81.7%"
+        ]
+      ]
+    },
+    {
+      "id": "dmrs-setup",
+      "weaponClass": "DMRs",
+      "title": "LMR27 & GRT-CPS at 75 m (Max RPM)",
+      "caption": "75 m at max RPM. Mean time on successful kills and chance of killing before the mag runs dry.",
+      "headers": [
+        "Setup",
+        "ADS",
+        "Mean time",
+        "Kill %"
+      ],
+      "rows": [
+        [
+          "LMR27, Ribbed",
+          "200 ms",
+          "617 ms",
+          "89.5%"
+        ],
+        [
+          "LMR27, ST + Violet",
+          "250 ms",
+          "546 ms",
+          "89.7%"
+        ],
+        [
+          "GRT-CPS, Basic",
+          "167 ms",
+          "652 ms",
+          "91.4%"
+        ],
+        [
+          "GRT-CPS, Extended",
+          "200 ms",
+          "566 ms",
+          "90.2%"
+        ]
+      ]
+    },
+    {
+      "id": "dmrs-mk-1-257-rpm",
+      "weaponClass": "DMRs",
+      "title": "Mk 1 Mod 0 at 257 RPM (75 m)",
+      "caption": "All three use Hybrid Suppressor L, Standard ammo and ten rounds. Mean time on kills and chance of killing before the mag runs dry at 75 m.",
+      "headers": [
+        "Mk 1, 257 RPM",
+        "ADS",
+        "Mean time",
+        "Kill %"
+      ],
+      "rows": [
+        [
+          "Light Extended, Alloy, Rail Cover",
+          "200 ms",
+          "874 ms",
+          "83.9%"
+        ],
+        [
+          "Light, Ribbed",
+          "167 ms",
+          "902 ms",
+          "83.9%"
+        ],
+        [
+          "Light Extended, Slim Handstop, Violet",
+          "167 ms",
+          "824 ms",
+          "72.4%"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+## v5.16.0 — ROZE 2.1.3.0 Weapon Build & FTK Explorer
+
+Baseline progress: **78 complete (69.64%)**, 30 active, 4 pending (185 approved requirements / 112 sessions / 12 checkpoints preserved; CP13 AI & Discord tracked separately). Added the provenance-tagged ROZE 2.1.3.0 community simulation build explorer inside Weapon Intelligence Lab and indexed it for AI Concierge citations without waiving Weapon Data Policy or Sym.gg redistribution gates.
+
 ## v5.15.0 — CP07 Manual Workbench, CP11 Player Stats Architecture, CP08/CP09/CP12 Progress
 
 Baseline progress: **78 complete (69.64%)**, 30 active, 4 pending (185 approved requirements / 112 sessions / 12 checkpoints preserved; CP13 AI & Discord tracked separately). Remaining unclosed sessions are gated strictly on owner-supplied media/captures (`S76/S77`, `S83/S84`), third-party dataset licensing/patch verification (`S58–S61/S68/S70`), EA public stat-sharing/provider indexing (`S93/S94/S96`), BF6 runtime validation (`CP03`/`CP06`), member consent (`CP10`), manual audible screen-reader/OS-shortcut checks (`S104/S106`), and final `v6` acceptance (`S110–S112`).

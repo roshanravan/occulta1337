@@ -18,7 +18,7 @@ export const STARTER_CHIPS = {
     'What is OCCULTA Doctrine?',
     'What does GTFO mean?',
     'What are ELR-40 exact TTK and damage stats?',
-    'How do I analyze 1% low FPS?'
+    'Compare M4A1 vs AK-205 in ROZE 2.1.3.0 builds'
   ],
   tactics: [
     'Explain Mobile Overwatch & Controlled Aggression',
@@ -27,9 +27,9 @@ export const STARTER_CHIPS = {
     'What Strategy Board drills are available?'
   ],
   pc: [
+    'Compare M4A1 vs AK-205 in ROZE 2.1.3.0 builds',
     'How do I test CPU vs GPU bottlenecks?',
     'How does the 1% low frame analyzer calculate results?',
-    'What hardware is in the OCCULTA1337 battlestation?',
     'Why do most gear cards use illustrations instead of photos?'
   ],
   slang: [
@@ -81,7 +81,11 @@ export function tokenize(text) {
 export function detectGatedTopic(query) {
   const q = String(query || '').toLowerCase()
 
-  const asksNumericalWeaponStat = (
+  // Allow grounded ROZE 2.1.3.0 community simulation/build queries to retrieve cited ROZE entries with caveats
+  const isRozeSimQuery = /\b(roze|enders|2\.1\.3\.0|ftk|frames\s+to\s+kill|moving\s+spread|0\.32|0\.22|20\s+fast|30\s+vs\s+45|roze\s+build)\b/.test(q) &&
+    !/\b(sym\.gg\s+(data|export|dump|values)|elr-?40\s+exact)\b/.test(q)
+
+  const asksNumericalWeaponStat = !isRozeSimQuery && (
     /\b(exact|actual|verified|current|patch|in-game|real)\b/.test(q) ||
     /\b(elr-?40|m277|pw5a3|m4a1|grt-?bc|brod\s*3|sor-?300sc|svk-?8\.6|vcr-?2|drs-?iar|ak-?205|pp-?19|l115|m44|usg-?90)\b/.test(q)
   ) && /\b(ttk|dps|stk|rpm|damage|recoil|spread|velocity|bullet speed|drop-?off|falloff|stats?)\b/.test(q)

@@ -3,7 +3,7 @@
   "approvedItems": 185,
   "totalSessions": 112,
   "current": "S106",
-  "microCheckpoint": "v5.15.0 (78/112 complete, 30 active, 4 pending)",
+  "microCheckpoint": "v5.16.0 ROZE 2.1.3.0 Weapon Build & FTK Explorer (78/112 baseline complete, 30 active, 4 pending)",
   "sessions": [
     {
       "id": "S01",
@@ -1575,9 +1575,12 @@
       "implementation": "Audited Skhmt/bf6stats (MIT, Nov 2025 stale), bdeland/bf6_guns (MIT, Oct 2025 stale), raymdl/BF6-Weapon-Analyzer (Dec 2026, no license), and Sym.gg (reference-only). Prepared unsent outreach drafts.",
       "files": [
         "assets/weapon-lab.mjs",
+        "data/roze-builds-2.1.3.0.json",
         "docs/development/CP07_OUTREACH_DRAFTS.md",
         "docs/development/RESEARCH_REGISTER.md",
-        "docs/development/WEAPON_EVIDENCE.json"
+        "docs/development/WEAPON_EVIDENCE.json",
+        "docs/research/roze-bf6-2.1.3.0-builds.md",
+        "tools/build_roze_dataset.mjs"
       ],
       "research": [
         "RESEARCH_REGISTER.md \u2022 S11\u2013S15 and S58 follow-up"
@@ -1589,7 +1592,8 @@
       ],
       "tests": [
         "Reviewed source attribution and limitations. Fieldcraft integrity test passed.",
-        "Reviewed provenance and version limitations. No new live mechanic or statistic published."
+        "Reviewed provenance and version limitations. No new live mechanic or statistic published.",
+        "ROZE 2.1.3.0 dataset provenance & licensing flags verified in tests/roze-builds.test.mjs"
       ],
       "remaining": "Obtain documented permissions and a matching independent measurement. Do not populate live statistics.",
       "blockers": [],
@@ -1645,13 +1649,15 @@
       "objective": "Database",
       "implementation": "",
       "files": [
+        "assets/roze-explorer.mjs",
         "assets/weapon-lab.mjs",
+        "data/roze-builds-2.1.3.0.json",
         "docs/development/CP07_OUTREACH_DRAFTS.md"
       ],
       "research": [],
       "commits": [],
       "tests": [],
-      "remaining": "Normalized manual sheet schema (occulta.weapon-sheet.v1) implemented; live preset DB gated pending rights.",
+      "remaining": "Community ROZE 2.1.3.0 sim reference integrated with explicit unlicensed-upstream caveats; canonical verified preset DB still gated pending rights.",
       "blockers": [],
       "completionCriteria": "Verify Database against CP07 in APPROVED_SCOPE.md and record evidence."
     },
@@ -1829,11 +1835,15 @@
       "implementation": "",
       "files": [
         "assets/weapon-lab.mjs",
-        "docs/development/CP07_OUTREACH_DRAFTS.md"
+        "docs/development/CP07_OUTREACH_DRAFTS.md",
+        "tests/browser/roze-explorer.spec.mjs",
+        "tests/roze-builds.test.mjs"
       ],
       "research": [],
       "commits": [],
-      "tests": [],
+      "tests": [
+        "ROZE Explorer filter, strafe-slider math, comparison UI, a11y and offline tests verified"
+      ],
       "remaining": "Manual workbench QA passed; full preset QA deferred until licensed Season 5 data exists.",
       "blockers": [],
       "completionCriteria": "Verify Weapon QA against CP07 in APPROVED_SCOPE.md and record evidence."
@@ -3032,7 +3042,7 @@
     }
   ],
   "integrationRegression": "b347901 passed 85 Node and 70 browser tests. Native v5.9.0 to v5.10.0 upgrade passed locally in persistent Chromium.",
-  "executionStatus": "v5.15.0 verified locally and deploying to origin/main",
+  "executionStatus": "v5.16.0 verified locally and deploying to origin/main",
   "nextAction": "Review docs/ANTIGRAVITY_IMPROVEMENTS_FOR_REVIEW.md for external/owner decisions (hosted Worker deploy, Discord bot activation, CP09/S84 hardware photos, CP08 missing loadout screenshots, S104 manual screen-reader speech, S106 OS-installed PWA check).",
   "releaseEvidence": "DEVELOPMENT_STATUS.md",
   "productionCommit": "55c61a0ffa8cc5665000ace10925be88a5c26382",
@@ -3057,7 +3067,7 @@
         "id": "AI-03",
         "title": "Website knowledge retrieval",
         "status": "completed",
-        "evidence": "tools/build_knowledge_index.mjs, data/occulta-knowledge-index.json (221 entries), assets/concierge-rag.mjs"
+        "evidence": "tools/build_knowledge_index.mjs, data/occulta-knowledge-index.json (284 entries incl. ROZE 2.1.3.0 builds/FTK/comparisons), assets/concierge-rag.mjs"
       },
       {
         "id": "AI-04",

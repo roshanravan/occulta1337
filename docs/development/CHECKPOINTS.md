@@ -1,3 +1,7 @@
+## v5.16.0 — ROZE 2.1.3.0 Weapon Build & FTK Explorer
+
+Shipped `v5.16.0` (`occulta-hq-v5.16.0`, 107 cached public files) integrating the provenance-tagged ROZE 2.1.3.0 dataset (`data/roze-builds-2.1.3.0.json`), interactive Weapon Build & FTK Explorer (`assets/roze-explorer.mjs`), and AI Concierge citations. Baseline progress remains **78 complete (69.64%)**, 30 active, 4 pending (185 items / 112 sessions / 12 checkpoints preserved; CP13 tracked separately).
+
 ## v5.15.0 — CP07 Workbench, CP11 GameTools Architecture, CP08/CP09/CP12 Advances
 
 Shipped `v5.15.0` (`occulta-hq-v5.15.0`, 105 cached public files) after repairing the `52067543361` CRLF CI failure (`6501238`). Baseline progress: **78 complete (69.64%)**, 30 active, 4 pending (185 items / 112 sessions / 12 checkpoints preserved; CP13 tracked separately).

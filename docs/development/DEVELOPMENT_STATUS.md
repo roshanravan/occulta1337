@@ -1,3 +1,11 @@
+## v5.16.0 — ROZE Data-Optimized Weapon Builds & FTK Explorer (BF6 MP 2.1.3.0)
+
+Released on `main` (2026-12-29). Baseline progress remains **78 of 112 complete (69.64%)**, 30 active, 4 pending across all 185 approved items and 12 checkpoints (CP13 tracked separately under `cp13Extension`).
+
+- **CP07 (`S58–S61, S68, S70` active — community sim reference added):** Ingested `docs/research/roze-bf6-2.1.3.0-builds.md` into `data/roze-builds-2.1.3.0.json` via `tools/build_roze_dataset.mjs` (55 builds, 54 FTK rows, 45 moving-ADS hitrate rows, 7 comparison tables) and shipped `assets/roze-explorer.mjs` inside `#weapon-intelligence` with live Strafe % slider (attempt-weighted kill rate, kill-weighted mean FTK), moving-ADS delta highlighting, and side-by-side comparison mode. Third-party licensing caveats (`raymdl/BF6-Weapon-Analyzer` unlicensed upstream) and Sym.gg reference-only gates remain explicitly intact.
+- **CP13 AI Concierge:** Rebuilt `data/occulta-knowledge-index.json` (284 entries) so offline AI Concierge cites ROZE 2.1.3.0 builds, moving spread, and FTK comparisons with patch/sim caveats while preserving strict refusal guardrails.
+- **Cache migration:** Upgraded to `occulta-hq-v5.16.0` (107 core assets), preserving all localStorage/IndexedDB records and unrelated caches.
+
 ## v5.15.0 — CP07 Weapon Lab workbench, CP11 GameTools architecture, CP08/CP09 updates & CP12 AX-tree/PWA verification
 
 Released on `main` (2026-12-27) following the `6501238` cross-platform CRLF CI fix (`Quality checks`, `Browser quality checks`, and `pages build and deployment` all verified green). Baseline progress: **78 of 112 complete (69.64%)**, 30 active, 4 pending across all 185 approved items and 12 checkpoints. CP13 AI & Discord extension remains tracked separately under `cp13Extension`.

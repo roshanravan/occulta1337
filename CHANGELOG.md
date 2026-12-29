@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.16.0 - ROZE Data-Optimized Weapon Builds & FTK Explorer (BF6 MP 2.1.3.0)
+
+- **Provenance-tagged ROZE dataset (`data/roze-builds-2.1.3.0.json`):** Deterministically ingested `docs/research/roze-bf6-2.1.3.0-builds.md` (*ROZE Data-Optimized Weapon Builds, made for Enders*, BF6 MP 2.1.3.0 hotfixes through Dec 8, 2026; upstream `raymdl/BF6-Weapon-Analyzer` commit `2a6aaa7`) via `tools/build_roze_dataset.mjs` — 9 moving-spread range rows, 45 moving-ADS weapons, 54 FTK rows (10–75 m), 55 build cards across ARs/Carbines/SMGs/LMGs/DMRs, and 7 documented variant comparison tables. Preserves third-party licensing caveats and Sym.gg reference-only gates.
+- **Interactive Weapon Build & FTK Explorer (`assets/roze-explorer.mjs`):** Added class/search filtering, 0.32° vs 0.22° moving-ADS hitrate table with `+pp` gain deltas, stationary vs. strafing FTK matrix with a live **Strafe % slider** (weighting kill rates by attempts and mean FTK by successful kills), build cards with alt variants & notes, and side-by-side comparison mode with quick presets (`M4A1 vs AK-205`, `M433`, `PP-19 30 vs 20 Fast`, `RPK-74M 30 vs 45`, etc.).
+- **AI Concierge integration:** Indexed ROZE 2.1.3.0 builds, moving-spread findings, and comparison tables into `data/occulta-knowledge-index.json` (284 total grounded entries) with patch/simulation caveats while preserving strict refusal gates on general unverified stats & Sym.gg.
+- **Offline PWA:** Upgraded service worker cache namespace to `occulta-hq-v5.16.0` (107 core assets) with verified cache migration and localStorage preservation.
+
 ## 5.15.0 - CP07 Weapon Lab workbench, CP11 GameTools player stats & CP09/CP12 upgrades
 
 - **CI determinism fix (`6501238`):** Normalized CRLF/LF line endings in `tools/build_knowledge_index.mjs` with cross-platform regression tests, turning GitHub Actions `Quality checks` green (94/94 → expanded to 103/103).

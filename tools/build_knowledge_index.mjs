@@ -39,6 +39,7 @@ export function buildKnowledgeIndex() {
   const siteVersion = versionMatch ? versionMatch[1] : '5.14.0'
 
   const weaponCatalog = readJson('data/weapon-catalog.json')
+  const rozeDataset = readJson('data/roze-builds-2.1.3.0.json')
   const mapCatalog = readJson('data/map-catalog.json')
   const legacyLoadouts = readJson('data/loadouts.json')
   const personalLoadouts = readJson('data/personal-loadouts.json')
@@ -182,6 +183,63 @@ export function buildKnowledgeIndex() {
     verified: false,
     caveat: 'Numerical weapon statistics are intentionally gated/disabled pending independent patch-matched verification and redistribution rights. Use manual calculators in #utilities.'
   })
+
+  // 6b. ROZE Data-Optimized Weapon Builds (BF6 MP 2.1.3.0 community sim reference)
+  const rozeCaveat = 'BF6 MP 2.1.3.0 community simulation reference (ROZE, made for Enders; hotfixes through Dec 8, 2026; upstream raymdl/BF6-Weapon-Analyzer). Omits tracking, sway, cover, reloads, aim assist, and network delay; newer patches or non-sim movement may differ. Sym.gg redistribution remains gated.'
+  const spreadSummaryText = rozeDataset.movingSpreadSummary
+    .map(r => `${r.rangeM}m: ${r.spread032Pct}% vs ${r.spread022Pct}% (+${r.gainPp} pp, ${r.gunsImproved}/${r.totalGuns} improved)`)
+    .join('; ')
+  add({
+    id: 'roze-moving-spread-methodology',
+    domain: 'weapons',
+    title: 'ROZE 2.1.3.0 Moving Spread (0.32° vs 0.22°) & FTK Methodology',
+    summary: `Across all 45 automatics in BF6 MP 2.1.3.0, lowering moving ADS spread from 0.32° to 0.22° improves strafing hitrate by +2.3 pp at 20m, +4.0 pp at 30m, +5.2 pp at 40–50m, and +5.8 pp at 75m (45/45 guns improved from 20–75m).`,
+    content: `Source: ${rozeDataset.provenance.source} (${rozeDataset.provenance.patchBaseline}). Upstream sim: ${rozeDataset.provenance.upstreamSimReference}. Moving spread summary (100,000 eight-round bursts/gun): ${spreadSummaryText}. FTK test conditions: 60 Hz mean frames to kill, 15 shots or 1 magazine, 100k stationary + 100k strafing sims, 100 HP stationary target, 90% chest / 10% head start. Custom strafe split weights kill rates by attempts and mean FTK by successful kills.`,
+    keywords: ['roze', 'enders', '2.1.3.0', 'moving spread', '0.32', '0.22', 'ftk', 'frames to kill', 'strafing', 'stationary', 'methodology', 'sim', 'hitrate', 'raymdl'],
+    sourceFile: 'data/roze-builds-2.1.3.0.json',
+    anchor: '#roze-explorer',
+    view: 'tools',
+    caveat: rozeCaveat
+  })
+
+  const ftkById = new Map(rozeDataset.ftkTables.map(r => [r.id, r]))
+  for (const b of rozeDataset.builds) {
+    const ftkRow = b.ftkId ? ftkById.get(b.ftkId) : null
+    const ftkSnippet = ftkRow
+      ? ` FTK @60Hz (still/strafe): 20m ${ftkRow.distances['20'].stillFrames}/${ftkRow.distances['20'].strafeFrames}f (${ftkRow.distances['20'].stillKillDisplay}/${ftkRow.distances['20'].strafeKillDisplay}), 40m ${ftkRow.distances['40'].stillFrames}/${ftkRow.distances['40'].strafeFrames}f (${ftkRow.distances['40'].stillKillDisplay}/${ftkRow.distances['40'].strafeKillDisplay}), 60m ${ftkRow.distances['60'].stillFrames}/${ftkRow.distances['60'].strafeFrames}f (${ftkRow.distances['60'].stillKillDisplay}/${ftkRow.distances['60'].strafeKillDisplay}).`
+      : ''
+    const altText = (b.altVariants || []).length
+      ? ' Alt variants: ' + b.altVariants.map(v => `${v.label}: ${v.attachments ? v.attachments.join(' / ') : v.note}`).join('; ') + '.'
+      : ''
+    add({
+      id: `roze-build-${b.id}`,
+      domain: 'weapons',
+      title: `ROZE 2.1.3.0 Build: ${b.name} (${b.weaponClass})`,
+      summary: `${b.rpm} RPM · ${b.adsMs} ms ADS · ${b.movingSpreadDeg.toFixed(2)}° moving spread — ${b.attachments.join(' / ')}`,
+      content: `Build (${b.weaponClass}, BF6 MP 2.1.3.0): ${b.attachments.join(' / ')}.${ftkSnippet}${altText} Notes: ${b.notes}`,
+      keywords: ['roze', 'enders', '2.1.3.0', 'build', 'ftk', b.name, b.weaponClass, ...b.attachments],
+      sourceFile: 'data/roze-builds-2.1.3.0.json',
+      anchor: '#roze-explorer',
+      view: 'tools',
+      caveat: rozeCaveat
+    })
+  }
+
+  for (const fc of rozeDataset.featuredComparisons) {
+    const rowPreview = fc.rows.map(r => r.join(' | ')).join('; ')
+    add({
+      id: `roze-compare-${fc.id}`,
+      domain: 'weapons',
+      title: `ROZE 2.1.3.0 Comparison: ${fc.title}`,
+      summary: `${fc.caption || fc.title} — ${fc.headers.join(' / ')}`,
+      content: `Comparison (${fc.weaponClass}, BF6 MP 2.1.3.0): ${fc.caption} Rows: ${rowPreview}`,
+      keywords: ['roze', 'enders', '2.1.3.0', 'compare', 'comparison', 'ftk', fc.title, fc.weaponClass],
+      sourceFile: 'data/roze-builds-2.1.3.0.json',
+      anchor: '#roze-explorer',
+      view: 'tools',
+      caveat: rozeCaveat
+    })
+  }
 
   // 7. Hardware & Battlestation Gear (24 audited items)
   const gearSummaryLines = gearAudit.items.map(it => {
