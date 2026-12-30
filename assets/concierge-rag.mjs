@@ -59,11 +59,23 @@ export const STARTER_CHIPS = {
 }
 
 const STOPWORDS = new Set([
+  'is', 'in', 'of', 'to', 'on', 'at', 'by', 'it', 'as', 'be', 'do', 'an', 'or', 'my', 'me', 'we', 'so', 'if', 'up', 'no',
   'the', 'and', 'for', 'with', 'that', 'this', 'from', 'what', 'when', 'where', 'which', 'who', 'how',
   'are', 'was', 'were', 'been', 'have', 'has', 'had', 'does', 'did', 'can', 'could', 'should', 'would',
   'about', 'into', 'your', 'you', 'our', 'their', 'they', 'them', 'there', 'here', 'tell', 'show', 'give',
-  'get', 'use', 'using', 'into', 'onto', 'than', 'then', 'also', 'just', 'like', 'some', 'any', 'all'
+  'get', 'use', 'using', 'onto', 'than', 'then', 'also', 'just', 'like', 'some', 'any', 'all'
 ])
+
+const BRAND_TOKENS = new Set(['occulta', 'occulta1337'])
+const PC_GEAR_INTENT_RE = /\b(dpi|edpi|sens|sensitivity|cm\/360|yaw|mouse|keyboard|monitor|headset|polling|peripherals?|pc\s+gear|pc\s+settings?|battlestation|rig|hardware)\b/i
+
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+function hasWordMatch(text, tok) {
+  return new RegExp(`(^|[^a-z0-9])${escapeRegExp(tok)}([^a-z0-9]|$)`, 'i').test(text)
+}
 
 export function tokenize(text) {
   return String(text || '')
@@ -149,13 +161,16 @@ export function searchKnowledge(query, index, { mode = 'all', limit = 4 } = {}) 
   if (!raw || !entries.length) return []
 
   const tokens = tokenize(raw)
+  const hasSpecificTokens = tokens.some(t => !BRAND_TOKENS.has(t))
+  const isPcGearIntent = PC_GEAR_INTENT_RE.test(raw)
   const scored = []
 
   for (const entry of entries) {
     const titleLower = entry.title.toLowerCase()
     const summaryLower = entry.summary.toLowerCase()
     const contentLower = entry.content.toLowerCase()
-    const kwText = (entry.keywords || []).join(' ')
+    const keywords = entry.keywords || []
+    const kwText = keywords.join(' ')
 
     let score = 0
     if (titleLower.includes(raw)) score += 30
@@ -168,15 +183,31 @@ export function searchKnowledge(query, index, { mode = 'all', limit = 4 } = {}) 
       if (term === raw || raw.includes(term) && term.length >= 3) score += 45
     }
 
+    let specificHits = 0
     for (const tok of tokens) {
-      if (titleLower.includes(tok)) score += 10
-      if ((entry.keywords || []).some(k => k === tok)) score += 14
-      else if (kwText.includes(tok)) score += 7
-      if (summaryLower.includes(tok)) score += 5
-      if (contentLower.includes(tok)) score += 2
+      const weight = hasSpecificTokens && BRAND_TOKENS.has(tok) ? 0.25 : 1
+      let tokScore = 0
+      if (hasWordMatch(titleLower, tok)) tokScore += 12
+      else if (tok.length >= 3 && titleLower.includes(tok)) tokScore += 5
+
+      if (keywords.some(k => k === tok)) tokScore += 16
+      else if (hasWordMatch(kwText, tok)) tokScore += 10
+      else if (tok.length >= 3 && kwText.includes(tok)) tokScore += 5
+
+      if (hasWordMatch(summaryLower, tok)) tokScore += 6
+      else if (tok.length >= 3 && summaryLower.includes(tok)) tokScore += 2
+
+      if (hasWordMatch(contentLower, tok)) tokScore += 3
+      else if (tok.length >= 3 && contentLower.includes(tok)) tokScore += 1
+
+      if (tokScore > 0) {
+        score += tokScore * weight
+        if (!BRAND_TOKENS.has(tok)) specificHits++
+      }
     }
 
     if (score <= 0) continue
+    if (isPcGearIntent && entry.domain === 'pc' && specificHits > 0) score += 12
     if (mode && mode !== 'all' && entry.domain === mode) score += 8
     scored.push({ entry, score })
   }

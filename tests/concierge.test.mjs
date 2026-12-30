@@ -52,6 +52,33 @@ test('knowledge retrieval preserves GTFO objective callout and OCCULTA Doctrine 
   assert.ok(doctrine.citations.length >= 1)
 })
 
+test('mouse DPI, sensitivity, and PC gear queries rank PC & Gear entries above Roadmap Status', () => {
+  const queries = [
+    'what is occulta dpi',
+    'occulta mouse sensitivity and cm/360',
+    'what mouse and pc gear does occulta use?',
+    'how do I calculate eDPI from mouse DPI?'
+  ]
+  for (const query of queries) {
+    for (const mode of ['all', 'pc']) {
+      const ranked = searchKnowledge(query, diskIndex, { mode, limit: 5 })
+      assert.ok(ranked.length >= 1, `expected matches for "${query}" (${mode})`)
+      assert.equal(ranked[0].domain, 'pc', `expected PC & Gear entry #1 for "${query}" (${mode}), got ${ranked[0].id}`)
+      assert.notEqual(ranked[0].id, 'roadmap-and-blockers', `roadmap must not outrank PC & Gear for "${query}" (${mode})`)
+      const roadmapPos = ranked.findIndex(e => e.id === 'roadmap-and-blockers')
+      if (roadmapPos !== -1) {
+        assert.ok(roadmapPos > 0, `roadmap should never be #1 for "${query}" (${mode})`)
+      }
+    }
+  }
+
+  const dpiAnswer = composeLocalAnswer('what is occulta dpi', diskIndex, { mode: 'all' })
+  assert.equal(dpiAnswer.gated, false)
+  assert.equal(dpiAnswer.citations[0].id, 'pc-settings-sensitivity')
+  assert.match(dpiAnswer.answer, /awaiting submission/i)
+  assert.match(dpiAnswer.answer, /Razer Viper V4 Pro/i)
+})
+
 test('explicit unverified/gated refusals fire for weapon stats, live Player API, seat conflict, private archives, and hardware photos', () => {
   const cases = [
     ['What are ELR-40 exact TTK and damage stats?', 'weapon_stats_unverified'],

@@ -141,6 +141,19 @@ export function buildKnowledgeIndex() {
   }
 
   // 5. PC Gaming Tools, Calculators & Optimization Playbook
+  add({
+    id: 'pc-settings-sensitivity',
+    domain: 'pc',
+    title: 'PC Settings, Mouse DPI & Sensitivity Transfer (PC & Gear)',
+    summary: 'Personal OCCULTA1337 mouse DPI, in-game sensitivity, FOV, and keybindings are awaiting submission (no personal values are assumed). Hardware mouse: Razer Viper V4 Pro on Razer Sphex V3 Large; use Mouse Sensitivity Transfer (cm/360) in #settings and the eDPI calculator in #utilities.',
+    content: 'PC Gaming Configuration Workshop (#settings): Personal OCCULTA1337 settings (mouse DPI, in-game sensitivity, FOV, keybindings, graphics preset) are awaiting submission and are never fabricated. Listed input hardware: Razer Viper V4 Pro mouse, Razer Sphex V3 Large mouse mat, ROG Falchion Ace 75 HE keyboard, and ASUS ROG Swift PG32UCDM 4K 240 Hz display. Utilities use your own inputs: Mouse Sensitivity Transfer preserves cm/360 using verified game yaw coefficients, Performance Laboratory (#utilities) computes eDPI, Input & Display Timing Reference (#pc-timing-reference) converts mouse polling and display refresh rates, and PC Configuration Profiles (#pc-profiles) save local setups.',
+    keywords: ['dpi', 'mouse dpi', 'edpi', 'sensitivity', 'sens', 'mouse sensitivity', 'cm/360', 'yaw', 'mouse', 'pc gear', 'pc settings', 'settings', 'keybindings', 'fov', 'polling', 'polling rate', 'viper v4 pro', 'sphex v3', 'falchion ace 75 he', 'peripherals', 'personal settings'],
+    sourceFile: 'index.html',
+    anchor: '#settings',
+    view: 'tools',
+    caveat: 'Personal OCCULTA1337 mouse DPI, sensitivity, and graphics settings are awaiting submission; utilities use your own measured inputs only.'
+  })
+
   const playbookText = extractBlockById(html, 'article', 'pc-optimization-playbook')
   add({
     id: 'pc-optimization-playbook',
@@ -148,7 +161,7 @@ export function buildKnowledgeIndex() {
     title: 'PC Optimization Playbook & Frame Pacing Guide',
     summary: 'Reversible PC optimization experiments covering CPU vs GPU limits, NVIDIA Reflex / G-SYNC, Windows 11 windowed optimizations & 240 Hz display setup, mouse/keyboard/audio, and 3-trial benchmarking.',
     content: playbookText.slice(0, 1500),
-    keywords: ['pc optimization', 'playbook', 'fps', 'frame pacing', 'cpu', 'gpu', 'bottleneck', 'nvidia reflex', 'gsync', 'freesync', 'hdr', '240hz', 'presentmon', 'thermals', 'benchmark'],
+    keywords: ['pc optimization', 'playbook', 'fps', 'frame pacing', 'cpu', 'gpu', 'bottleneck', 'nvidia reflex', 'gsync', 'freesync', 'hdr', '240hz', 'presentmon', 'thermals', 'benchmark', 'dpi', 'mouse', 'sensitivity', 'polling', 'keyboard', 'audio', 'pc settings'],
     sourceFile: 'index.html',
     anchor: '#pc-optimization-playbook',
     view: 'tools',
@@ -161,7 +174,7 @@ export function buildKnowledgeIndex() {
     title: 'PC Gaming Calculators & Frame-Time Analyzer',
     summary: 'Eight independent arithmetic calculators (Theoretical TTK, STK, DPS, Frame Time, eDPI, K/D, KPM, Magazine Efficiency), sensitivity transfer (cm/360), and 1% low frame-time analyzer.',
     content: 'All calculators use manually entered inputs only. Constant-rate theoretical TTK = (shots - 1) * 60000 / RPM. Frame-time analyzer accepts up to 200,000 positive millisecond frame durations and computes 1% low FPS as 1000 divided by the mean duration of the slowest ceil(N * 0.01) frames (requires at least 100 samples). Sensitivity transfer preserves physical cm/360 using verified game yaw coefficients.',
-    keywords: ['calculator', 'calculators', 'ttk', 'stk', 'dps', 'frame time', '1% low', 'edpi', 'sensitivity', 'cm/360', 'kd', 'kpm', 'magazine', 'polling rate', 'refresh rate'],
+    keywords: ['calculator', 'calculators', 'ttk', 'stk', 'dps', 'frame time', '1% low', 'dpi', 'mouse dpi', 'edpi', 'mouse', 'sensitivity', 'sens', 'cm/360', 'yaw', 'kd', 'kpm', 'magazine', 'polling', 'polling rate', 'refresh rate'],
     sourceFile: 'assets/math.mjs',
     anchor: '#utilities',
     view: 'tools',
@@ -252,7 +265,7 @@ export function buildKnowledgeIndex() {
     title: 'OCCULTA1337 Battlestation & 24-Item Gear Gallery',
     summary: `PowerSpec G913 (AMD Ryzen 9 9900X3D, PNY GeForce RTX 5080 PCI 196E:1433, MSI MAG X870E TOMAHAWK WIFI MS-7E59, 64 GB DDR5, SK hynix Platinum P41 2 TB SHPP41-2000GM, Crucial P3 4 TB CT4000P3SSD8), ASUS ROG Swift PG32UCDM 4K 240 Hz OLED, Razer Viper V4 Pro, Beyerdynamic MMX 330 PRO, Razer Kraken V4, TYPE S AD1 Plus (${gearAudit.items.length} audited entries).`,
     content: `Audited equipment gallery (${gearAudit.items.length} items, checked ${gearAudit.checked}): ${gearSummaryLines.join('; ')}. Local non-PII hardware inspection confirmed SK hynix Platinum P41 2 TB (SHPP41-2000GM), Crucial P3 4 TB (CT4000P3SSD8), AMD Ryzen 9 9900X3D, MSI MS-7E59, and PNY RTX 5080 PCI 196E:1433. Media policy: 1 public-domain controller photo (Xbox One) and labeled local SVG illustrations for remaining items because manufacturer product photos lack verified redistribution permission (CP09/S84). Never substitute generic stock photos claiming they depict the owner's exact hardware.`,
-    keywords: ['hardware', 'gear', 'rig', 'battlestation', 'powerspec g913', '9900x3d', 'rtx 5080', 'pg32ucdm', 'x870e', 'sk hynix', 'platinum p41', 'shpp41-2000gm', 'ct4000p3ssd8', 'viper v4 pro', 'falchion ace 75 he', 'mmx 330 pro', 'kraken v4', 'ad1 plus', 'stream deck pedal', 'xbox', 'photos', 'illustrations'],
+    keywords: ['hardware', 'gear', 'pc gear', 'rig', 'battlestation', 'peripherals', 'mouse', 'keyboard', 'monitor', 'headset', 'dpi', 'razer', 'rog', 'powerspec g913', '9900x3d', 'rtx 5080', 'pg32ucdm', 'x870e', 'sk hynix', 'platinum p41', 'shpp41-2000gm', 'ct4000p3ssd8', 'viper v4 pro', 'falchion ace 75 he', 'mmx 330 pro', 'kraken v4', 'ad1 plus', 'stream deck pedal', 'xbox', 'photos', 'illustrations'],
     sourceFile: 'docs/development/GEAR_AUDIT.json',
     anchor: '#gallery',
     view: 'profile',
