@@ -105,7 +105,7 @@ function injectStyles() {
   const style = document.createElement('style')
   style.id = STYLE_ID
   style.textContent = `
-#roze-explorer{margin-top:20px;border-top:2px solid var(--accent,#ff9140)}
+#roze-explorer{margin:12px 0 20px;border-top:2px solid var(--accent,#ff9140)}
 .roze-meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
 .roze-pill{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;border:1px solid var(--line,#303b43);background:var(--bg,#101417);font:600 .75rem/1.4 ui-monospace,monospace;color:var(--accent,#ff9140)}
 a.roze-pill{text-decoration:underline;text-underline-offset:.18em}
@@ -149,18 +149,24 @@ a.roze-pill:hover,a.roze-pill:focus-visible{border-color:var(--accent,#ff9140)}
 
 function mountRozeExplorer() {
   const section = document.getElementById('weapon-intelligence')
-  if (!section || document.getElementById('roze-explorer')) return
+  if (!section) return
+  const existing = document.getElementById('roze-explorer')
+  if (existing?.dataset.rozeMounted === 'true') return
   injectStyles()
 
-  const root = document.createElement('article')
+  const root = existing || document.createElement('article')
   root.className = 'card'
   root.id = 'roze-explorer'
+  root.dataset.rozeMounted = 'true'
+  root.setAttribute('aria-labelledby', 'roze-explorer-heading')
+  root.replaceChildren()
 
   const tag = document.createElement('div')
   tag.className = 'tag'
   tag.textContent = 'BF6 MP 2.1.3.0 / COMMUNITY SIM REFERENCE'
 
   const h3 = document.createElement('h3')
+  h3.id = 'roze-explorer-heading'
   h3.textContent = 'ROZE Data-Optimized Weapon Builds & FTK Explorer'
 
   const meta = document.createElement('div')
@@ -267,10 +273,10 @@ function mountRozeExplorer() {
 
   root.append(tag, h3, meta, caveat, condDetails, bar, tabBar, status, panelBuilds, panelFtk, panelMoving, panelCompare)
 
-  // Insert right after the Research protocol / Catalog status area so Weapon Lab stays cohesive
-  const workbench = document.getElementById('weapon-lab-workbench')
-  if (workbench) section.insertBefore(root, workbench)
-  else section.append(root)
+  // Always promote to the very first card/entry inside #weapon-intelligence
+  const firstEntry = [...section.children].find(el => el !== root && el.matches('.grid, article.card'))
+  if (firstEntry) section.insertBefore(root, firstEntry)
+  else if (!root.parentElement) section.append(root)
 
   const state = {
     data: null,

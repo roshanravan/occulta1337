@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.16.1 - Promote ROZE Weapon Builds & FTK Explorer to #1 in Tools & Weapon Lab
+
+- **Top-of-Tools & Weapon Lab placement:** Promoted **ROZE Data-Optimized Weapon Builds & FTK Explorer** (`#roze-explorer`) to the very first card inside `#weapon-intelligence` and placed Weapon Intelligence Lab first in the Tools view (`#weapon-intelligence` before `#utilities`), with `ROZE Builds` first in `#hq-nav-links`, `.hq-jump`, `#quick-nav`, and `#production-shortcuts`.
+- **Source attribution & accessibility:** Preserved the `Original Doc (ROZE / Made for Enders)` credit link, provenance pills, `aria-labelledby="roze-explorer-heading"`, keyboard Tab order, `#hq-search` top ranking, and 320px–3440px responsive layout.
+- **Offline PWA:** Bumped service worker cache namespace to `occulta-hq-v5.16.1` (107 core assets) while preserving all `localStorage` and IndexedDB data across upgrades.
+
 ## 5.16.0 - ROZE Data-Optimized Weapon Builds & FTK Explorer (BF6 MP 2.1.3.0)
 
 - **Provenance-tagged ROZE dataset (`data/roze-builds-2.1.3.0.json`):** Deterministically ingested `docs/research/roze-bf6-2.1.3.0-builds.md` (*ROZE Data-Optimized Weapon Builds, made for Enders*, BF6 MP 2.1.3.0 hotfixes through Dec 8, 2026; upstream `raymdl/BF6-Weapon-Analyzer` commit `2a6aaa7`) via `tools/build_roze_dataset.mjs` — 9 moving-spread range rows, 45 moving-ADS weapons, 54 FTK rows (10–75 m), 55 build cards across ARs/Carbines/SMGs/LMGs/DMRs, and 7 documented variant comparison tables. Preserves third-party licensing caveats and Sym.gg reference-only gates.

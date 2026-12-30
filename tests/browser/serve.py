@@ -69,12 +69,7 @@ class Handler(SimpleHTTPRequestHandler):
             worker = Path('sw.js').read_text(encoding='utf8')
             if self.path == '/migration/previous.mjs' or (self.path == '/upgrade/sw.js' and Handler.previous):
                 if self.path == '/upgrade/sw.js':
-                    worker = worker.replace('occulta-hq-v5.16.0', 'occulta-hq-v5.15.0')
-                    for new_entry in (
-                        ",'./data/roze-builds-2.1.3.0.json'",
-                        ",'./assets/roze-explorer.mjs'",
-                    ):
-                        worker = worker.replace(new_entry, '')
+                    worker = worker.replace('occulta-hq-v5.16.1', 'occulta-hq-v5.16.0')
                 else:
                     worker = worker.replace("'./assets/gear/ad1-plus.svg',", "")
                     worker = worker.replace("fetch(e.request,e.request.mode==='navigate'?{cache:'reload'}:undefined)", "fetch(e.request)")
@@ -92,7 +87,7 @@ class Handler(SimpleHTTPRequestHandler):
                         "'./assets/player-stats.mjs',",
                     ):
                         worker = worker.replace(new_entry, '')
-                    worker = worker.replace('occulta-hq-v5.16.0', 'occulta-hq-v5.9.0')
+                    worker = worker.replace('occulta-hq-v5.16.1', 'occulta-hq-v5.9.0')
                     worker = worker.replace(",{cache:'reload'}))", "))")
             if self.path.endswith('.mjs'):
                 worker = 'export function bindWorker(self){' + worker + '}'

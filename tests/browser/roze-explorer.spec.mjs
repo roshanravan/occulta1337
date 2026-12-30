@@ -54,6 +54,59 @@ test('ROZE Explorer filters builds, adjusts FTK with Strafe % slider, displays m
   await expect(explorer.locator('#roze-panel-compare')).toContainText('M433 Builds at 30 m')
 })
 
+test('ROZE Explorer is promoted first in Tools nav, launcher, Weapon Lab, keyboard order, and HQ search across 320px-3440px', async ({ page }) => {
+  await page.goto('/occulta1337/?view=tools')
+  await expect(page.locator('#roze-status')).toContainText('55 ROZE 2.1.3.0 builds')
+
+  // First link in top nav, quick nav tools target, focused views, and section shortcuts
+  await expect(page.locator('#hq-nav-links a').first()).toHaveAttribute('href', '#roze-explorer')
+  await expect(page.locator('#hq-nav-links a').first()).toHaveText('ROZE Builds')
+  await expect(page.locator('#quick-nav a[data-destination="tools"]')).toHaveAttribute('href', './?view=tools#roze-explorer')
+  await expect(page.locator('#production-shortcuts a').first()).toHaveAttribute('href', '?view=tools#roze-explorer')
+  await expect(page.locator('.hq-jump').first().locator('a').first()).toHaveAttribute('href', '?view=tools#roze-explorer')
+  await expect(page.locator('.hq-jump').nth(1).locator('a').first()).toHaveAttribute('href', '#roze-explorer')
+
+  // First section in Tools view and first card inside #weapon-intelligence, with ARIA label
+  const order = await page.evaluate(() => {
+    const sections = [...document.querySelectorAll('main > section[id]:not([hidden])')].map(s => s.id)
+    const lab = document.getElementById('weapon-intelligence')
+    const firstLabEntry = [...lab.children].find(el => el.matches('.grid, article.card'))
+    const explorer = document.getElementById('roze-explorer')
+    return {
+      sections,
+      firstLabEntryId: firstLabEntry?.id || null,
+      ariaLabelledBy: explorer?.getAttribute('aria-labelledby') || null,
+      headingText: document.getElementById('roze-explorer-heading')?.textContent || null
+    }
+  })
+  expect(order.sections.indexOf('weapon-intelligence')).toBeLessThan(order.sections.indexOf('utilities'))
+  expect(order.firstLabEntryId).toBe('roze-explorer')
+  expect(order.ariaLabelledBy).toBe('roze-explorer-heading')
+  expect(order.headingText).toBe('ROZE Data-Optimized Weapon Builds & FTK Explorer')
+
+  // Keyboard Tab order inside #weapon-intelligence hits ROZE Explorer first
+  await page.locator('#weapon-intelligence h2').evaluate(el => { el.tabIndex = -1; el.focus() })
+  await page.keyboard.press('Tab')
+  await expect(page.locator('#roze-source-doc-link')).toBeFocused()
+
+  // #hq-search ranks ROZE Explorer #1 for ROZE / FTK / weapon builds queries
+  const search = page.locator('#hq-search')
+  for (const term of ['ROZE', 'FTK', 'weapon builds']) {
+    await search.fill(term)
+    const firstResult = page.locator('#hq-search-results a').first()
+    await expect(firstResult).toBeVisible()
+    await expect(firstResult).toHaveAttribute('href', '#roze-explorer')
+    await expect(firstResult).toContainText('ROZE Data-Optimized Weapon Builds & FTK Explorer')
+  }
+  await search.press('Escape')
+
+  // Responsive layout across 320px to 3440px
+  for (const width of [320, 768, 1440, 3440]) {
+    await page.setViewportSize({ width, height: 900 })
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2)).toBe(true)
+  }
+})
+
 test('ROZE Explorer works offline at 320px and 1440px and AI Concierge cites ROZE 2.1.3.0 builds', async ({ page, context }) => {
   await page.goto('/occulta1337/')
   await page.evaluate(async () => { await navigator.serviceWorker.ready })

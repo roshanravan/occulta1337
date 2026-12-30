@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedFromVersion": "5.16.0",
+  "generatedFromVersion": "5.16.1",
   "canonicalUrl": "https://roshanravan.omg.lol/occulta1337/",
   "fallbackUrl": "https://roshanravan.github.io/occulta1337/",
   "entryCount": 284,
@@ -6228,7 +6228,7 @@
       "domain": "hq",
       "title": "OCCULTA1337 Roadmap Status, Player API Gate & CP13 AI/Discord Plan",
       "summary": "Baseline roadmap tracks 185 requirements across 112 sessions and 12 checkpoints (78 complete, 30 active, 4 pending), plus CP13 AI & Discord extension.",
-      "content": "Current website version: 5.16.0. Baseline progress: 78/112 sessions complete. Open external blockers: CP11 GameTools /bf6/gameevents/ returns live Season 5 windows (integrated opt-in), while /bf6/stats/?name=occulta1337 returns HTTP 404 (Player not found; manual EA snapshots and direct EA/Tracker.gg links remain active); CP07 Weapon Lab manual comparison & attachment workbench is live while external numerical presets remain gated (Skhmt & bdeland stale from Oct/Nov 2025; raymdl has no license; Sym.gg reference-only); CP09/S84 resolved 2 TB SSD to SK hynix Platinum P41 2 TB (SHPP41-2000GM) while 23 hardware items remain labeled illustrations pending owner photos or rights; CP08 missing slots (Engineer 3, Recon 2, Support 2-3); CP03 18 unverified community candidates kept unpublished; CP13 grounded OCCULTA AI Concierge is live offline-first with Discord Bridge disabled by default.",
+      "content": "Current website version: 5.16.1. Baseline progress: 78/112 sessions complete. Open external blockers: CP11 GameTools /bf6/gameevents/ returns live Season 5 windows (integrated opt-in), while /bf6/stats/?name=occulta1337 returns HTTP 404 (Player not found; manual EA snapshots and direct EA/Tracker.gg links remain active); CP07 Weapon Lab manual comparison & attachment workbench is live while external numerical presets remain gated (Skhmt & bdeland stale from Oct/Nov 2025; raymdl has no license; Sym.gg reference-only); CP09/S84 resolved 2 TB SSD to SK hynix Platinum P41 2 TB (SHPP41-2000GM) while 23 hardware items remain labeled illustrations pending owner photos or rights; CP08 missing slots (Engineer 3, Recon 2, Support 2-3); CP03 18 unverified community candidates kept unpublished; CP13 grounded OCCULTA AI Concierge is live offline-first with Discord Bridge disabled by default.",
       "keywords": [
         "roadmap",
         "status",
