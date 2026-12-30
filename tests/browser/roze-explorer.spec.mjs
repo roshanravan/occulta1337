@@ -5,6 +5,12 @@ test('ROZE Explorer filters builds, adjusts FTK with Strafe % slider, displays m
   const explorer = page.locator('#roze-explorer')
   await expect(explorer).toBeVisible()
   await expect(explorer.locator('#roze-status')).toContainText('55 ROZE 2.1.3.0 builds')
+  const sourceDocLink = explorer.locator('#roze-source-doc-link')
+  await expect(sourceDocLink).toBeVisible()
+  await expect(sourceDocLink).toHaveText('Original Doc (ROZE / Made for Enders)')
+  await expect(sourceDocLink).toHaveAttribute('href', 'https://docs.google.com/document/d/1w4TlREPJtB2onm7HinKaBMspNcmcKlv6XJIHCpoP5Jc/edit')
+  await expect(sourceDocLink).toHaveAttribute('target', '_blank')
+  await expect(sourceDocLink).toHaveAttribute('rel', 'noopener noreferrer')
 
   // Class filter + search + Escape clear
   await explorer.locator('[data-roze-class="SMGs"]').click()

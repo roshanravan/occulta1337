@@ -5,6 +5,7 @@
  */
 
 export const ROZE_DATA_URL = './data/roze-builds-2.1.3.0.json'
+export const ROZE_SOURCE_DOC_URL = 'https://docs.google.com/document/d/1w4TlREPJtB2onm7HinKaBMspNcmcKlv6XJIHCpoP5Jc/edit'
 export const ROZE_CLASSES = Object.freeze(['All', 'ARs', 'Carbines', 'SMGs', 'LMGs', 'DMRs'])
 export const ROZE_DISTANCES = Object.freeze(['10', '20', '30', '40', '60', '75'])
 export const ROZE_MOVING_DISTANCES = Object.freeze(['20', '30', '40', '60', '75'])
@@ -107,6 +108,8 @@ function injectStyles() {
 #roze-explorer{margin-top:20px;border-top:2px solid var(--accent,#ff9140)}
 .roze-meta{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
 .roze-pill{display:inline-flex;align-items:center;padding:3px 9px;border-radius:999px;border:1px solid var(--line,#303b43);background:var(--bg,#101417);font:600 .75rem/1.4 ui-monospace,monospace;color:var(--accent,#ff9140)}
+a.roze-pill{text-decoration:underline;text-underline-offset:.18em}
+a.roze-pill:hover,a.roze-pill:focus-visible{border-color:var(--accent,#ff9140)}
 .roze-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;padding:12px;border:1px solid var(--line,#303b43);border-radius:8px;background:var(--bg,#101417);margin:12px 0}
 .roze-group{display:flex;flex-wrap:wrap;gap:6px}
 .roze-group button{min-height:40px;padding:6px 11px;border-radius:6px;border:1px solid var(--line,#303b43);background:var(--panel,#171e24);color:inherit;font-size:.84rem;cursor:pointer}
@@ -165,14 +168,25 @@ function mountRozeExplorer() {
   for (const label of [
     'Source: ROZE (made for Enders)',
     'Patch: BF6 MP 2.1.3.0 (through Dec 8, 2026)',
-    'Upstream sim: raymdl/BF6-Weapon-Analyzer',
-    '60 Hz · 15 shots/1 mag · 100k still / 100k strafe'
+    'Upstream sim: raymdl/BF6-Weapon-Analyzer'
   ]) {
     const span = document.createElement('span')
     span.className = 'roze-pill'
     span.textContent = label
     meta.append(span)
   }
+  const sourceDocLink = document.createElement('a')
+  sourceDocLink.className = 'roze-pill'
+  sourceDocLink.id = 'roze-source-doc-link'
+  sourceDocLink.href = ROZE_SOURCE_DOC_URL
+  sourceDocLink.target = '_blank'
+  sourceDocLink.rel = 'noopener noreferrer'
+  sourceDocLink.textContent = 'Original Doc (ROZE / Made for Enders)'
+  meta.append(sourceDocLink)
+  const simPill = document.createElement('span')
+  simPill.className = 'roze-pill'
+  simPill.textContent = '60 Hz · 15 shots/1 mag · 100k still / 100k strafe'
+  meta.append(simPill)
 
   const caveat = document.createElement('p')
   caveat.className = 'small'
